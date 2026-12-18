@@ -1,10 +1,6 @@
-<img src="logo/ReservoirRx_mark.png" width="180" alt="ReservoirRx">
+# <img align="left" src="logo/ReservoirRx_mark.png" width="80" alt=""> ReservoirRx: Feedback Cycles and Memory in Biological Networks
 
-# ReservoirRx
-
-Code for the paper
-
-> Yirik MA. *ReservoirRx: Feedback Cycles and Memory in Biological Networks.* (2026)
+**Mehmet Aziz Yirik** · 2026
 
 The paper analyses what wiring contributes to information processing across
 biological levels, using connectomes, chemical reaction networks, gene regulatory
