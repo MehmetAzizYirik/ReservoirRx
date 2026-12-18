@@ -1,4 +1,4 @@
-<img src="logo/ReservoirRx_logo.png" width="420" alt="ReservoirRx">
+<img src="logo/ReservoirRx_mark.png" width="180" alt="ReservoirRx">
 
 # ReservoirRx
 
