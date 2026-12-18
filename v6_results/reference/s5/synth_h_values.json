@@ -1,0 +1,38 @@
+{
+  "original": {
+    "network": "signor_tca",
+    "nodes": 32,
+    "links": 43,
+    "window": 25,
+    "r2_pathway": 0.8885216940981828,
+    "r2_present_level": 0.3370679300262869,
+    "r2_two_inputs_now_and_25_steps_ago": 0.3741188947519676,
+    "r2_last_50_inputs": 0.9999999999999998,
+    "r2_last_32_inputs": 0.924823542605591,
+    "random_summary": {
+      "n": 20,
+      "min": 0.6406576554098162,
+      "median": 0.8569609179848052,
+      "max": 0.9753871040026395,
+      "above": 6
+    }
+  },
+  "corrected": {
+    "network": "signor_tca",
+    "nodes": 32,
+    "links": 43,
+    "window": 25,
+    "r2_pathway": 0.8959130902077027,
+    "r2_present_level": 0.35338376685312134,
+    "r2_two_inputs_now_and_25_steps_ago": 0.4054270441293808,
+    "r2_last_50_inputs": 0.9999999999999998,
+    "r2_last_32_inputs": 0.928584058308278,
+    "random_summary": {
+      "n": 20,
+      "min": 0.6562860007143394,
+      "median": 0.8633440943233668,
+      "max": 0.9762101318014285,
+      "above": 4
+    }
+  }
+}

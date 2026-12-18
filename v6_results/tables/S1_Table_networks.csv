@@ -1,0 +1,68 @@
+network,class,organism,source,licence,citation_key,nodes_used,links,self_loops,negative_link_fraction,fraction_nodes_on_cycle,largest_SCC,sizes_entered
+celegans_cook2019,brain,Caenorhabditis elegans,"WormWiring, Cook 2019 SI 5","not stated (rebuilt, not redistributed)",cook2019,302,3671,0,0.0,0.97,275,16 32 64 128
+fly_brain,brain,Drosophila melanogaster,conn2res (FlyCircuit),see conn2res,chiang2011,49,1950,0,0.0,1.0,49,16 32
+fly_larva_winding2023,brain,Drosophila melanogaster larva,Winding 2023 Data S1 (Europe PMC),CC BY,winding2023,2000,82360,0,0.0,0.98,1957,16 32 64 128
+human_brain,brain,Homo sapiens,conn2res consensus (Griffa 2019),see conn2res,griffa2019,197,2058,0,0.0,1.0,197,16 32 64 128
+macaque_brain,brain,Macaca mulatta,conn2res (Modha & Singh 2010),see conn2res,modha2010,242,4090,0,0.0,1.0,242,16 32 64 128
+macaque_markov2014,brain,Macaca mulatta,bio2art / core-nets.org,"not stated (rebuilt, not redistributed)",markov2014,29,536,0,0.0,1.0,29,16
+marmoset_majka,brain,Callithrix jacchus,bio2art / marmosetbrain.org,CC BY-SA 4.0,majka2016,55,1862,0,0.0,1.0,55,16 32
+mouse_brain,brain,Mus musculus,"conn2res (Allen, Rubinov 2015)",see conn2res,rubinov2015,112,6542,0,0.0,1.0,112,16 32 64
+rat_brain,brain,Rattus norvegicus,conn2res (Bota 2015),see conn2res,bota2015,73,1923,0,0.0,1.0,73,16 32 64
+bigg_iJO1366_ecoli,crn,Escherichia coli,BiGG iJO1366,BiGG terms (free),orth2011,1805,7261,0,0.0,0.62,1120,16 32 64 128
+bigg_iMM904_yeast,crn,Saccharomyces cerevisiae,BiGG iMM904,BiGG terms (free),mo2009,1226,5036,0,0.0,0.6,734,16 32 64 128
+biomodel_egfr_signaling,crn,Rattus norvegicus (PC12),BioModels BIOMD0000000033 (Brown 2004),CC0,brown2004,32,48,0,0.0,0.719,13,16 32
+biomodel_glycolysis_yeast,crn,Saccharomyces cerevisiae,BioModels BIOMD0000000064 (Teusink 2000),CC0,teusink2000,25,46,0,0.0,0.52,13,16
+biomodel_mapk_kholodenko,crn,generic,BioModels BIOMD0000000010 (Kholodenko 2000),CC0,kholodenko2000,16,29,0,0.0,0.688,11,16
+biomodel_nfkb_proctor,crn,Saccharomyces cerevisiae,"BioModels BIOMD0000000297 (Ciliberto 2003, morphogenesis checkpoint; internal id kept for seeds)",CC0,ciliberto2003,19,41,0,0.0,0.842,10,16
+birtwistle2007_erbb,crn,Homo sapiens,BioModels BIOMD0000000175,CC0,birtwistle2007,118,379,0,0.0,0.458,54,16 32 64
+calzone2007,crn,generic,"BioModels BIOMD0000000183 (Stefan 2008, calmodulin; internal id kept for seeds)",CC0,stefan2008,67,536,0,0.0,1.0,67,16 32 64
+glycolysis,crn,Homo sapiens,hand-built from KEGG hsa00010,project,kanehisa2025,15,20,0,0.1,0.667,10,none (< 16 nodes)
+kegg_ecoli_glycolysis,crn,Escherichia coli,KEGG pathway map,KEGG licence (not redistributed),kanehisa2025,30,55,0,0.0,0.5,8,16
+kegg_ecoli_tca,crn,Escherichia coli,KEGG pathway map,KEGG licence (not redistributed),kanehisa2025,16,30,1,0.0,0.062,1,16
+levchenko2000_mapk_scaffold,crn,generic,BioModels BIOMD0000000014,CC0,levchenko2000,86,560,0,0.0,1.0,86,16 32 64
+sasagawa2005_mapk,crn,Rattus norvegicus (PC12),BioModels BIOMD0000000049,CC0,sasagawa2005,99,295,0,0.0,0.798,79,16 32 64
+schoeberl2002_egf_mapk,crn,Homo sapiens,BioModels BIOMD0000000019,CC0,schoeberl2002,94,224,0,0.0,0.851,80,16 32 64
+singh2006_il6,crn,Homo sapiens,BioModels BIOMD0000000151,CC0,singh2006,68,125,0,0.0,0.853,58,16 32 64
+grn_athaliana_atrm,grn,Arabidopsis thaliana,ATRM confirmed interactions,not stated (academic),jin2015,725,1382,23,0.303,0.114,54,16 32 64 128
+grn_bsubtilis_subtiwiki,grn,Bacillus subtilis,SubtiWiki v4,not stated (free export),pedreira2022,1512,2502,47,0.657,0.031,2,16 32 64 128
+grn_dmel_tflink,grn,Drosophila melanogaster,TFLink small-scale,non-commercial,liska2022,325,661,37,0.0,0.151,20,16 32 64 128
+grn_human_collectri,grn,Homo sapiens,CollecTRI via OmniPath,CC BY 4.0 (composite),mullerdott2023,2000,20469,211,0.192,0.15,294,16 32 64 128
+grn_mtb_turkarslan,grn,Mycobacterium tuberculosis,Turkarslan 2015 Table 3 (figshare),CC BY 4.0,turkarslan2015,749,941,0,0.639,0.003,2,16 32 64 128
+grn_yeast_yeastract,grn,Saccharomyces cerevisiae,YEASTRACT+ documented,terms of use (no republication),teixeira2023,2000,18176,31,0.291,0.031,61,16 32 64 128
+regulondb_full,grn,Escherichia coli,RegulonDB,RegulonDB terms (academic),salgado2024,2000,6127,130,0.495,0.081,69,16 32 64 128
+trrust_mouse,grn,Mus musculus,TRRUST v2,CC BY-SA 4.0,han2018,2000,5948,27,0.194,0.172,342,16 32 64 128
+signor_ag,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,36,46,0,0.217,0.194,7,16 32
+signor_ampk,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,21,29,0,0.31,0.524,11,16
+signor_cc,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,34,60,0,0.383,0.324,9,16 32
+signor_ds,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,24,30,0,0.167,0.083,2,16
+signor_egf,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,30,43,0,0.209,0.267,5,16
+signor_emt,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,35,65,0,0.446,0.286,10,16 32
+signor_g2-m_trans,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,28,48,0,0.417,0.179,5,16
+signor_gcr,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,19,27,0,0.37,0.211,4,16
+signor_gs,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,23,32,0,0.062,0.435,10,16
+signor_hedgehog,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,17,31,0,0.516,0.824,14,16
+signor_hpp,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,17,22,0,0.5,0.176,3,16
+signor_il1r,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,17,22,0,0.227,0.765,13,16
+signor_il6,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,19,23,1,0.174,0.368,3,16
+signor_inflammosome,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,29,38,0,0.0,0.207,6,16
+signor_insr,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,29,36,0,0.472,0.621,15,16
+signor_ioa,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,28,37,0,0.432,0.179,3,16
+signor_is,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,32,59,0,0.305,0.281,9,16 32
+signor_lr,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,26,36,0,0.306,0.231,4,16
+signor_m,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,32,36,0,0.167,0.094,3,16 32
+signor_m1m2,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,23,36,0,0.222,0.565,13,16
+signor_mcapo,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,22,31,0,0.355,0.227,5,16
+signor_ms,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,30,36,1,0.361,0.433,13,16
+signor_notch,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,21,30,1,0.267,0.238,5,16
+signor_notch_myogenesis,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,17,29,2,0.379,0.529,8,16
+signor_p38,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,31,54,11,0.093,0.452,7,16
+signor_p38_myogenesis,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,31,56,7,0.161,0.484,9,16
+signor_pi3k-akt,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,25,29,0,0.241,0.08,2,16
+signor_sapk-jnk,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,23,37,0,0.135,0.478,9,16
+signor_ta,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,23,34,0,0.206,0.217,5,16
+signor_tca,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,39,54,0,0.13,0.385,15,16 32
+signor_tgfb,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,27,45,0,0.356,0.074,2,16
+signor_tlr,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,25,38,3,0.158,0.12,1,16
+signor_vegf,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,26,28,1,0.036,0.038,1,16
+signor_wnt,signaling,Homo sapiens,SIGNOR 4.0 pathway,CC BY 4.0,losurdo2026,28,45,0,0.222,0.643,18,16
+repressilator,synthetic,synthetic,Elowitz & Leibler 2000,project,elowitz2000,12,30,0,0.967,0.917,11,none (< 16 nodes)

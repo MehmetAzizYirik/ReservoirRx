@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Results and logs (written to the repository root by the scripts)
+biorc_v6_*/
+figures/
+v6/logs/
+
+# Raw and non-redistributable data (fetched or built locally; see data/README.md)
+data/*/raw/
+data/grn/
+data/brain/
+data/conn2res/
+data/fly/male_cns_v1.0/
+data/crn/iJO1366.xml
+data/crn/iMM904.xml
+data/signaling/unlisted/
+data/signaling/kegg_overlap.json
+external/
+
+# Local download cache, if placed inside the repository
+.biorc_cache/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local verification outputs
+reproduced/

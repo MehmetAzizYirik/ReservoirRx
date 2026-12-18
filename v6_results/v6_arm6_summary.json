@@ -1,0 +1,1366 @@
+{
+ "n_networks": 37,
+ "classes": {
+  "brain": {
+   "n": 5,
+   "bio": {
+    "total": 36.96056997910967,
+    "memory": 8.67500809539643,
+    "nonlinear": 28.35205970692503,
+    "nonlinear_share": 0.7679381692360449
+   },
+   "bio_topo": {
+    "total": 48.24339012671205,
+    "memory": 11.990319468844959,
+    "nonlinear": 36.25307065786709,
+    "nonlinear_share": 0.7514619217813634
+   },
+   "rnd": {
+    "total": 47.58189490136741,
+    "memory": 12.474709986168351,
+    "nonlinear": 35.07730486990216,
+    "nonlinear_share": 0.7376617999484028
+   },
+   "bio_ei50": {
+    "total": 45.601361784103105,
+    "memory": 10.844460564367926,
+    "nonlinear": 34.756901219735184,
+    "nonlinear_share": 0.762189984244103
+   }
+  },
+  "crn": {
+   "n": 10,
+   "bio": {
+    "total": 46.94163176043855,
+    "memory": 10.64682265295298,
+    "nonlinear": 35.933650234733975,
+    "nonlinear_share": 0.7655245155506705
+   },
+   "bio_topo": {
+    "total": 47.210599045808024,
+    "memory": 11.641770720835138,
+    "nonlinear": 35.65460260883192,
+    "nonlinear_share": 0.7522284783515112
+   },
+   "rnd": {
+    "total": 47.93396494181064,
+    "memory": 12.365664394732017,
+    "nonlinear": 35.521210855230706,
+    "nonlinear_share": 0.7420410944143565
+   },
+   "bio_ei50": {
+    "total": 47.891044157682174,
+    "memory": 10.996894799003567,
+    "nonlinear": 36.431806201179455,
+    "nonlinear_share": 0.7586264378642155
+   }
+  },
+  "grn": {
+   "n": 10,
+   "bio": {
+    "total": 21.64280373907006,
+    "memory": 6.417007540581313,
+    "nonlinear": 15.225796198488748,
+    "nonlinear_share": 0.72495458842186
+   },
+   "bio_topo": {
+    "total": 23.791460492901727,
+    "memory": 6.317403130193476,
+    "nonlinear": 17.47405736270825,
+    "nonlinear_share": 0.7329270726525834
+   },
+   "rnd": {
+    "total": 29.863864376031493,
+    "memory": 7.6998920177154995,
+    "nonlinear": 22.163972358315995,
+    "nonlinear_share": 0.73462923131636
+   },
+   "bio_ei50": {
+    "total": 23.095892261424183,
+    "memory": 6.443532998619573,
+    "nonlinear": 16.65235926280461,
+    "nonlinear_share": 0.7210042842511803
+   }
+  },
+  "signaling": {
+   "n": 9,
+   "bio": {
+    "total": 36.48935944281856,
+    "memory": 9.10344247865671,
+    "nonlinear": 27.38591696416185,
+    "nonlinear_share": 0.7522679235301039
+   },
+   "bio_topo": {
+    "total": 40.497084022075555,
+    "memory": 9.573550763348885,
+    "nonlinear": 30.92353325872667,
+    "nonlinear_share": 0.763318258790038
+   },
+   "rnd": {
+    "total": 41.84644211890874,
+    "memory": 10.415547711465234,
+    "nonlinear": 31.43570137990191,
+    "nonlinear_share": 0.7458380357993457
+   },
+   "bio_ei50": {
+    "total": 36.969314632409564,
+    "memory": 9.22279204409515,
+    "nonlinear": 27.746522588314413,
+    "nonlinear_share": 0.7511489931544695
+   }
+  },
+  "synthetic": {
+   "n": 1,
+   "bio": {
+    "total": 48.46376382301057,
+    "memory": 11.206235880325522,
+    "nonlinear": 37.25752794268504,
+    "nonlinear_share": 0.7687708300731522
+   },
+   "bio_topo": {
+    "total": 47.9081166005309,
+    "memory": 12.060482505727254,
+    "nonlinear": 35.847634094803645,
+    "nonlinear_share": 0.7482580539266366
+   },
+   "rnd": {
+    "total": 48.33028962597532,
+    "memory": 12.636142398256732,
+    "nonlinear": 35.69414722771859,
+    "nonlinear_share": 0.7385461064676636
+   },
+   "bio_ei50": {
+    "total": 48.644472532599806,
+    "memory": 11.260361025059089,
+    "nonlinear": 37.384111507540716,
+    "nonlinear_share": 0.7685171523339513
+   }
+  },
+  "fly": {
+   "n": 2,
+   "bio": {
+    "total": 40.43900370193286,
+    "memory": 8.764475494405602,
+    "nonlinear": 31.67452820752726,
+    "nonlinear_share": 0.7813757251664835
+   },
+   "bio_topo": {
+    "total": 48.14252569595329,
+    "memory": 12.167104927641947,
+    "nonlinear": 35.97542076831134,
+    "nonlinear_share": 0.7472636613100834
+   },
+   "rnd": {
+    "total": 47.79669030391594,
+    "memory": 12.550940832907424,
+    "nonlinear": 35.24574947100852,
+    "nonlinear_share": 0.7374044563558837
+   },
+   "bio_ei50": {
+    "total": 44.859876759424466,
+    "memory": 9.75543245699301,
+    "nonlinear": 35.10444430243146,
+    "nonlinear_share": 0.7825323798536957
+   }
+  }
+ },
+ "tests": {
+  "kruskal_bio_total": 0.1152920993010475,
+  "kruskal_bio_memory": 0.04399956489904608,
+  "kruskal_bio_nonlinear_share": 0.1424090701768916,
+  "kruskal_bio_topo_total": 0.004752876247011899,
+  "kruskal_bio_topo_memory": 0.014230482118163506,
+  "kruskal_bio_topo_nonlinear_share": 0.007317434489736904,
+  "kruskal_rnd_total": 0.004795526339842966,
+  "kruskal_rnd_memory": 0.0020163916716832994,
+  "kruskal_rnd_nonlinear_share": 0.020649396141255032,
+  "kruskal_bio_ei50_total": 0.10111809623816019,
+  "kruskal_bio_ei50_memory": 0.03081514731695272,
+  "kruskal_bio_ei50_nonlinear_share": 0.10976071708186345,
+  "bio_ei50_minus_bio_total": {
+   "median": 0.48540084213229306,
+   "n_positive": 27,
+   "n": 36,
+   "wilcoxon_p": 0.00033473377698101103
+  },
+  "bio_ei50_minus_bio_memory": {
+   "median": 0.2318479619132563,
+   "n_positive": 31,
+   "n": 36,
+   "wilcoxon_p": 1.2977689038962126e-06
+  },
+  "bio_ei50_minus_bio_nonlinear": {
+   "median": 0.2577427372939205,
+   "n_positive": 25,
+   "n": 36,
+   "wilcoxon_p": 0.005999622109811753
+  },
+  "bio_topo_minus_rnd_total": {
+   "median": -0.26272300868766507,
+   "n_positive": 13,
+   "n": 36,
+   "wilcoxon_p": 0.02287787271779962
+  },
+  "bio_topo_minus_rnd_memory": {
+   "median": -0.7575625578301635,
+   "n_positive": 4,
+   "n": 36,
+   "wilcoxon_p": 2.297310857102275e-06
+  },
+  "bio_topo_minus_rnd_nonlinear": {
+   "median": 0.182348156139172,
+   "n_positive": 20,
+   "n": 36,
+   "wilcoxon_p": 0.8340569073625375
+  }
+ },
+ "per_network": {
+  "biomodel_ecoli_glycolysis": {
+   "domain": "crn",
+   "bio": {
+    "total": 48.084277185537516,
+    "memory": 10.96371680559307,
+    "nonlinear": 37.12056037994445,
+    "nonlinear_share": 0.7719895681640679,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.39105825223442,
+    "memory": 11.894858190112778,
+    "nonlinear": 35.496200062121645,
+    "nonlinear_share": 0.7490062761037426,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.47155070374473,
+    "memory": 12.62976910573914,
+    "nonlinear": 34.84178159800559,
+    "nonlinear_share": 0.7339507785503443,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.06310638849735,
+    "memory": 10.98801565492657,
+    "nonlinear": 37.075090733570775,
+    "nonlinear_share": 0.7713835729611461,
+    "nilpotent": 0
+   }
+  },
+  "biomodel_egfr_signaling": {
+   "domain": "crn",
+   "bio": {
+    "total": 43.801597269029344,
+    "memory": 10.263351921773943,
+    "nonlinear": 33.5382453472554,
+    "nonlinear_share": 0.7656854415893454,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.25856204896596,
+    "memory": 11.221903209801587,
+    "nonlinear": 36.036658839164375,
+    "nonlinear_share": 0.7625424320322263,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.94061816866166,
+    "memory": 12.4677926958415,
+    "nonlinear": 35.472825472820155,
+    "nonlinear_share": 0.7399325838482494,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.51987843481696,
+    "memory": 10.879983162002755,
+    "nonlinear": 36.639895272814215,
+    "nonlinear_share": 0.7710435396646306,
+    "nilpotent": 0
+   }
+  },
+  "biomodel_glycolysis_yeast": {
+   "domain": "crn",
+   "bio": {
+    "total": 46.861823615792346,
+    "memory": 10.329928500312894,
+    "nonlinear": 36.53189511547946,
+    "nonlinear_share": 0.7795662288987038,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.16263604265009,
+    "memory": 11.349630887107889,
+    "nonlinear": 35.8130051555422,
+    "nonlinear_share": 0.759351218688366,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.491782707095766,
+    "memory": 12.373613312145675,
+    "nonlinear": 35.11816939495009,
+    "nonlinear_share": 0.7394578049752398,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.15287287434702,
+    "memory": 10.571807421133798,
+    "nonlinear": 36.58106545321323,
+    "nonlinear_share": 0.7757971725433243,
+    "nilpotent": 0
+   }
+  },
+  "biomodel_mapk_kholodenko": {
+   "domain": "crn",
+   "bio": {
+    "total": 48.24044394137697,
+    "memory": 10.979715375473434,
+    "nonlinear": 37.260728565903534,
+    "nonlinear_share": 0.7723960544638382,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 46.74418895592699,
+    "memory": 11.773232665245487,
+    "nonlinear": 34.9709562906815,
+    "nonlinear_share": 0.7481348392557213,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 48.27526351948578,
+    "memory": 12.2516383740106,
+    "nonlinear": 36.02362514547517,
+    "nonlinear_share": 0.7462129156671434,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.3393499664164,
+    "memory": 11.005773943080564,
+    "nonlinear": 37.33357602333584,
+    "nonlinear_share": 0.77232267395555,
+    "nilpotent": 0
+   }
+  },
+  "biomodel_nfkb_proctor": {
+   "domain": "crn",
+   "bio": {
+    "total": 41.9139269242945,
+    "memory": 9.41894126485371,
+    "nonlinear": 32.49498565944079,
+    "nonlinear_share": 0.7752789596196432,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.471050886528495,
+    "memory": 11.640718952018153,
+    "nonlinear": 36.83033193451034,
+    "nonlinear_share": 0.7598418284912108,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 48.129171195367384,
+    "memory": 12.420933152052118,
+    "nonlinear": 35.70823804331527,
+    "nonlinear_share": 0.7419250561861395,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.537427813018255,
+    "memory": 11.452780599420208,
+    "nonlinear": 37.084647213598046,
+    "nonlinear_share": 0.7640422841618226,
+    "nilpotent": 0
+   }
+  },
+  "ecoli_carbon": {
+   "domain": "crn",
+   "bio": {
+    "total": 47.02143990508475,
+    "memory": 11.13017335856806,
+    "nonlinear": 35.89126654651668,
+    "nonlinear_share": 0.7632957778189076,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.2834009680471,
+    "memory": 11.642822489652124,
+    "nonlinear": 36.64057847839497,
+    "nonlinear_share": 0.758864904786697,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 48.25394344163864,
+    "memory": 12.323136741842786,
+    "nonlinear": 35.93080669979585,
+    "nonlinear_share": 0.7446190743613076,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.008360396870515,
+    "memory": 11.847954862200753,
+    "nonlinear": 36.16040553466977,
+    "nonlinear_share": 0.7532105915666083,
+    "nilpotent": 0
+   }
+  },
+  "ecoli_grn": {
+   "domain": "grn",
+   "bio": {
+    "total": 48.48422084671776,
+    "memory": 11.439927646208563,
+    "nonlinear": 37.044293200509195,
+    "nonlinear_share": 0.7640484378953774,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.104393649835984,
+    "memory": 11.60266976514088,
+    "nonlinear": 36.5017238846951,
+    "nonlinear_share": 0.7588022863441614,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.65117005148073,
+    "memory": 12.409631636172538,
+    "nonlinear": 35.2415384153082,
+    "nonlinear_share": 0.7395734118854672,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 49.4144731741769,
+    "memory": 11.286923480606351,
+    "nonlinear": 38.12754969357054,
+    "nonlinear_share": 0.7715866879563396,
+    "nilpotent": 0
+   }
+  },
+  "fly_brain": {
+   "domain": "brain",
+   "bio": {
+    "total": 36.514378298919425,
+    "memory": 8.162318591994401,
+    "nonlinear": 28.35205970692503,
+    "nonlinear_share": 0.7764628901750754,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.42593375867504,
+    "memory": 12.377406335293882,
+    "nonlinear": 36.04852742338115,
+    "nonlinear_share": 0.7444054172093977,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.58189490136741,
+    "memory": 12.5275316104148,
+    "nonlinear": 35.05436329095261,
+    "nonlinear_share": 0.7367164204707873,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 45.601361784103105,
+    "memory": 10.844460564367926,
+    "nonlinear": 34.756901219735184,
+    "nonlinear_share": 0.762189984244103,
+    "nilpotent": 0
+   }
+  },
+  "fly_positive": {
+   "domain": "fly",
+   "bio": {
+    "total": 35.135642598370424,
+    "memory": 8.188146422764564,
+    "nonlinear": 26.947496175605856,
+    "nonlinear_share": 0.7669561215554848,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.24806211521553,
+    "memory": 12.074830614465878,
+    "nonlinear": 36.17323150074966,
+    "nonlinear_share": 0.7497343917019633,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.47761494043975,
+    "memory": 12.505657288053847,
+    "nonlinear": 34.97195765238591,
+    "nonlinear_share": 0.7365988728847884,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 44.90997428240704,
+    "memory": 9.64259189454314,
+    "nonlinear": 35.267382387863904,
+    "nonlinear_share": 0.7852906386918037,
+    "nilpotent": 0
+   }
+  },
+  "fly_signed": {
+   "domain": "fly",
+   "bio": {
+    "total": 45.742364805495306,
+    "memory": 9.340804566046641,
+    "nonlinear": 36.40156023944866,
+    "nonlinear_share": 0.7957953287774822,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.036989276691045,
+    "memory": 12.259379240818017,
+    "nonlinear": 35.777610035873025,
+    "nonlinear_share": 0.7447929309182033,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 48.115765667392125,
+    "memory": 12.596224377761,
+    "nonlinear": 35.51954128963113,
+    "nonlinear_share": 0.738210039826979,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 44.80977923644189,
+    "memory": 9.868273019442878,
+    "nonlinear": 34.94150621699901,
+    "nonlinear_share": 0.7797741210155877,
+    "nilpotent": 0
+   }
+  },
+  "glycolysis": {
+   "domain": "crn",
+   "bio": {
+    "total": 47.12805771309327,
+    "memory": 11.152023790142007,
+    "nonlinear": 35.97603392295126,
+    "nonlinear_share": 0.763367634243842,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.04006213435663,
+    "memory": 12.067392918079646,
+    "nonlinear": 35.972669216276984,
+    "nonlinear_share": 0.7488056346736185,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 48.455008476189775,
+    "memory": 12.54297624140832,
+    "nonlinear": 35.912032234781464,
+    "nonlinear_share": 0.7411418006959635,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.77372791849384,
+    "memory": 12.149100112468297,
+    "nonlinear": 35.62462780602555,
+    "nonlinear_share": 0.7456949532346373,
+    "nilpotent": 0
+   }
+  },
+  "human_brain": {
+   "domain": "brain",
+   "bio": {
+    "total": 36.96056997910967,
+    "memory": 8.67500809539643,
+    "nonlinear": 28.285561883713246,
+    "nonlinear_share": 0.7652901970857162,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.63100936026787,
+    "memory": 10.774997366992988,
+    "nonlinear": 36.85601199327488,
+    "nonlinear_share": 0.7737818805078459,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.55201485607051,
+    "memory": 12.474709986168351,
+    "nonlinear": 35.07730486990216,
+    "nonlinear_share": 0.7376617999484028,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 42.525106648808354,
+    "memory": 9.417193273720915,
+    "nonlinear": 33.10791337508745,
+    "nonlinear_share": 0.7785498023204889,
+    "nilpotent": 0
+   }
+  },
+  "kegg_apoptosis": {
+   "domain": "signaling",
+   "bio": {
+    "total": 36.48935944281856,
+    "memory": 9.10344247865671,
+    "nonlinear": 27.38591696416185,
+    "nonlinear_share": 0.7505178874701143,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 40.497084022075555,
+    "memory": 9.573550763348885,
+    "nonlinear": 30.92353325872667,
+    "nonlinear_share": 0.7635990097921569,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 45.007457457277475,
+    "memory": 11.23497985772682,
+    "nonlinear": 33.772477599550655,
+    "nonlinear_share": 0.750375149087428,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 36.969314632409564,
+    "memory": 9.22279204409515,
+    "nonlinear": 27.746522588314413,
+    "nonlinear_share": 0.7505284548605106,
+    "nilpotent": 0
+   }
+  },
+  "kegg_ecoli_glycolysis": {
+   "domain": "crn",
+   "bio": {
+    "total": 33.99516296330721,
+    "memory": 8.485308957346723,
+    "nonlinear": 25.509854005960488,
+    "nonlinear_share": 0.7503965794632205,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 37.197964880379146,
+    "memory": 9.428944670381217,
+    "nonlinear": 27.769020209997926,
+    "nonlinear_share": 0.7465198781518632,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 44.83045421536385,
+    "memory": 11.367339762149491,
+    "nonlinear": 33.46311445321437,
+    "nonlinear_share": 0.7464371048408031,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 35.49226953627065,
+    "memory": 8.86259392435765,
+    "nonlinear": 26.629675611912994,
+    "nonlinear_share": 0.7502950912930294,
+    "nilpotent": 0
+   }
+  },
+  "kegg_ecoli_tca": {
+   "domain": "crn",
+   "bio": {
+    "total": 38.90498638745787,
+    "memory": 9.513787977223206,
+    "nonlinear": 29.391198410234654,
+    "nonlinear_share": 0.7554609611612599,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 43.68581075810051,
+    "memory": 10.787704197909568,
+    "nonlinear": 32.89810656019093,
+    "nonlinear_share": 0.7530616003067025,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.00875853474376,
+    "memory": 12.070046683263774,
+    "nonlinear": 34.938711851479994,
+    "nonlinear_share": 0.7432383440983045,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 39.757623625631915,
+    "memory": 9.825554399142097,
+    "nonlinear": 29.932069226489812,
+    "nonlinear_share": 0.7528636396465224,
+    "nilpotent": 0
+   }
+  },
+  "kegg_mapk_human": {
+   "domain": "signaling",
+   "bio": {
+    "total": 29.938791560796624,
+    "memory": 7.412577109963008,
+    "nonlinear": 22.526214450833614,
+    "nonlinear_share": 0.75240894092501,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 34.11326599816354,
+    "memory": 8.50346451265042,
+    "nonlinear": 25.609801485513124,
+    "nonlinear_share": 0.7507285138541647,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 40.720061787600756,
+    "memory": 10.349490886308615,
+    "nonlinear": 30.370570901292144,
+    "nonlinear_share": 0.7458380357993457,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 29.478464091392084,
+    "memory": 7.33574546940274,
+    "nonlinear": 22.142718621989346,
+    "nonlinear_share": 0.7511489931544695,
+    "nilpotent": 0
+   }
+  },
+  "kegg_mtor": {
+   "domain": "signaling",
+   "bio": {
+    "total": 40.230143274476426,
+    "memory": 9.966296930067475,
+    "nonlinear": 30.263846344408954,
+    "nonlinear_share": 0.7522679235301039,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 41.45965390014357,
+    "memory": 9.812743075048365,
+    "nonlinear": 31.646910825095198,
+    "nonlinear_share": 0.763318258790038,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 41.84644211890874,
+    "memory": 10.410740739006831,
+    "nonlinear": 31.43570137990191,
+    "nonlinear_share": 0.7512156300068666,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 40.21326253226939,
+    "memory": 9.921999315014006,
+    "nonlinear": 30.291263217255384,
+    "nonlinear_share": 0.7532654977433867,
+    "nilpotent": 0
+   }
+  },
+  "kegg_nfkb_human": {
+   "domain": "signaling",
+   "bio": {
+    "total": 24.32599593933333,
+    "memory": 6.779177649562381,
+    "nonlinear": 17.546818289770947,
+    "nonlinear_share": 0.7213196258657203,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 25.93436317445461,
+    "memory": 7.70222840057627,
+    "nonlinear": 18.232134773878336,
+    "nonlinear_share": 0.7030106986331177,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 25.79374754632397,
+    "memory": 7.111885562423981,
+    "nonlinear": 18.68186198389999,
+    "nonlinear_share": 0.7242787016639798,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 24.33029892682456,
+    "memory": 6.795636842503418,
+    "nonlinear": 17.53466208432115,
+    "nonlinear_share": 0.7206924229356216,
+    "nilpotent": 0
+   }
+  },
+  "kegg_pi3k_akt": {
+   "domain": "signaling",
+   "bio": {
+    "total": 32.41944916731872,
+    "memory": 8.375635139270983,
+    "nonlinear": 24.04381402804773,
+    "nonlinear_share": 0.7416478270175464,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 35.17251387051181,
+    "memory": 8.6344358733766,
+    "nonlinear": 26.538077997135208,
+    "nonlinear_share": 0.7545118354302335,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 38.86046917382106,
+    "memory": 9.790372814897063,
+    "nonlinear": 29.070096358923998,
+    "nonlinear_share": 0.7480634427982539,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 31.248996576216843,
+    "memory": 8.451018079170524,
+    "nonlinear": 22.79797849704632,
+    "nonlinear_share": 0.7295587377163185,
+    "nilpotent": 0
+   }
+  },
+  "kegg_wnt_human": {
+   "domain": "signaling",
+   "bio": {
+    "total": 32.72323046320635,
+    "memory": 8.13949340390278,
+    "nonlinear": 24.583737059303566,
+    "nonlinear_share": 0.7512625346371367,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 35.01628598362021,
+    "memory": 8.704620797951756,
+    "nonlinear": 26.311665185668453,
+    "nonlinear_share": 0.7514122199589194,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 41.74723097773614,
+    "memory": 10.415547711465234,
+    "nonlinear": 31.331683266270904,
+    "nonlinear_share": 0.7505092561224034,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 32.73238150856013,
+    "memory": 8.208451569992757,
+    "nonlinear": 24.523929938567374,
+    "nonlinear_share": 0.74922534836501,
+    "nilpotent": 0
+   }
+  },
+  "macaque_brain": {
+   "domain": "brain",
+   "bio": {
+    "total": 35.85593027885931,
+    "memory": 8.517604794002533,
+    "nonlinear": 27.338325484856778,
+    "nonlinear_share": 0.7624492035833603,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.49407363952316,
+    "memory": 11.511222148525741,
+    "nonlinear": 36.982851490997426,
+    "nonlinear_share": 0.7626262080168087,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.487026952190845,
+    "memory": 12.663269936520745,
+    "nonlinear": 34.82375701567009,
+    "nonlinear_share": 0.733332011935177,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.30934282260195,
+    "memory": 11.7180212408646,
+    "nonlinear": 36.59132158173735,
+    "nonlinear_share": 0.7574377841591705,
+    "nilpotent": 0
+   }
+  },
+  "mapk_cascade": {
+   "domain": "signaling",
+   "bio": {
+    "total": 47.38031810340268,
+    "memory": 10.720303745415496,
+    "nonlinear": 36.66001435798719,
+    "nonlinear_share": 0.773739304113165,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 46.984563617545234,
+    "memory": 10.637532860204121,
+    "nonlinear": 36.3470307573411,
+    "nonlinear_share": 0.77359515463858,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.03510641434206,
+    "memory": 12.273892549223683,
+    "nonlinear": 34.76121386511838,
+    "nonlinear_share": 0.7390482666053648,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.61127872335121,
+    "memory": 10.584758058873096,
+    "nonlinear": 37.02652066447812,
+    "nonlinear_share": 0.7776838105866344,
+    "nilpotent": 0
+   }
+  },
+  "mouse_brain": {
+   "domain": "brain",
+   "bio": {
+    "total": 38.021259741194164,
+    "memory": 8.82328314349338,
+    "nonlinear": 29.197976597700784,
+    "nonlinear_share": 0.7679381692360449,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.24339012671205,
+    "memory": 11.990319468844959,
+    "nonlinear": 36.25307065786709,
+    "nonlinear_share": 0.7514619217813634,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.985271328314,
+    "memory": 12.45543359455581,
+    "nonlinear": 35.52983773375819,
+    "nonlinear_share": 0.7404321524132677,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 44.21458836534958,
+    "memory": 10.05877099545589,
+    "nonlinear": 34.15581736989368,
+    "nonlinear_share": 0.7725010823952659,
+    "nilpotent": 0
+   }
+  },
+  "nfkb_signaling": {
+   "domain": "signaling",
+   "bio": {
+    "total": 47.248695539904,
+    "memory": 10.692278822348053,
+    "nonlinear": 36.55641671755594,
+    "nonlinear_share": 0.7737021371665622,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.477383673857126,
+    "memory": 10.69989896454392,
+    "nonlinear": 36.777484709313214,
+    "nonlinear_share": 0.7746316638244813,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.78750724480518,
+    "memory": 12.358200672991801,
+    "nonlinear": 35.42930657181337,
+    "nonlinear_share": 0.7413926487170928,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.52159791986209,
+    "memory": 10.912268245415623,
+    "nonlinear": 37.60932967444647,
+    "nonlinear_share": 0.7751049282540481,
+    "nilpotent": 0
+   }
+  },
+  "rat_brain": {
+   "domain": "brain",
+   "bio": {
+    "total": 37.85540101122132,
+    "memory": 8.70879524075829,
+    "nonlinear": 29.146605770463026,
+    "nonlinear_share": 0.769945767100003,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 48.06522506622659,
+    "memory": 12.064073002834624,
+    "nonlinear": 36.00115206339196,
+    "nonlinear_share": 0.7490062100778232,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.959815977001696,
+    "memory": 12.470416102751875,
+    "nonlinear": 35.48939987424983,
+    "nonlinear_share": 0.7399819859873557,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.49208003434158,
+    "memory": 11.495335889231873,
+    "nonlinear": 35.99674414510972,
+    "nonlinear_share": 0.7579525705987279,
+    "nilpotent": 0
+   }
+  },
+  "regulondb_full": {
+   "domain": "grn",
+   "bio": {
+    "total": 10.650423482479866,
+    "memory": 4.21209569816444,
+    "nonlinear": 6.438327784315426,
+    "nonlinear_share": 0.6045137824713345,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 10.97558691325342,
+    "memory": 4.404405003814651,
+    "nonlinear": 6.571181909438766,
+    "nonlinear_share": 0.5987089311373249,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 10.23870703534001,
+    "memory": 3.6240884938009827,
+    "nonlinear": 6.614618541539028,
+    "nonlinear_share": 0.6460404149379363,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 10.083402102537292,
+    "memory": 4.421902421286033,
+    "nonlinear": 5.661499681251258,
+    "nonlinear_share": 0.5614672135138449,
+    "nilpotent": 0
+   }
+  },
+  "regulondb_global_regs": {
+   "domain": "grn",
+   "bio": {
+    "total": 13.413722841765727,
+    "memory": 4.766827491503322,
+    "nonlinear": 8.646895350262406,
+    "nonlinear_share": 0.644630536374208,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 13.912191632696269,
+    "memory": 4.961555409881422,
+    "nonlinear": 8.950636222814847,
+    "nonlinear_share": 0.6433663695214755,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 14.036856667592014,
+    "memory": 4.458499716903556,
+    "nonlinear": 9.578356950688462,
+    "nonlinear_share": 0.682371928239658,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 13.827570243809301,
+    "memory": 5.092792055707942,
+    "nonlinear": 8.73477818810136,
+    "nonlinear_share": 0.6316929174170698,
+    "nilpotent": 0
+   }
+  },
+  "regulondb_nap": {
+   "domain": "grn",
+   "bio": {
+    "total": 22.87236730417696,
+    "memory": 6.2910114436806435,
+    "nonlinear": 16.58135586049632,
+    "nonlinear_share": 0.7249514508044922,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 24.650521419055533,
+    "memory": 6.423678445424969,
+    "nonlinear": 18.22684297363056,
+    "nonlinear_share": 0.7394100377747267,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 32.64549350063964,
+    "memory": 8.176004467672332,
+    "nonlinear": 24.469489032967306,
+    "nonlinear_share": 0.7495518189206686,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 23.242325291605496,
+    "memory": 6.465145942589656,
+    "nonlinear": 16.777179349015842,
+    "nonlinear_share": 0.721837386686749,
+    "nilpotent": 0
+   }
+  },
+  "regulondb_sigma": {
+   "domain": "grn",
+   "bio": {
+    "total": 15.210100137599175,
+    "memory": 5.1230921350016345,
+    "nonlinear": 10.087008002597544,
+    "nonlinear_share": 0.6631782770228177,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 15.109617419190002,
+    "memory": 5.201011053993167,
+    "nonlinear": 9.908606365196835,
+    "nonlinear_share": 0.6557814198930271,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 14.899117498650025,
+    "memory": 4.3701858972759835,
+    "nonlinear": 10.528931601374044,
+    "nonlinear_share": 0.7066815603224853,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 14.908064416841864,
+    "memory": 5.344909138007243,
+    "nonlinear": 9.563155278834623,
+    "nonlinear_share": 0.641475312384013,
+    "nilpotent": 0
+   }
+  },
+  "regulondb_stress_iron": {
+   "domain": "grn",
+   "bio": {
+    "total": 19.11891174600874,
+    "memory": 5.25850896227756,
+    "nonlinear": 13.86040278373118,
+    "nonlinear_share": 0.7249577260392278,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 18.960804114482332,
+    "memory": 5.503545307603046,
+    "nonlinear": 13.457258806879286,
+    "nonlinear_share": 0.709740933223427,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 24.724075363721923,
+    "memory": 6.550628086985465,
+    "nonlinear": 18.173447276736454,
+    "nonlinear_share": 0.735050634225241,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 18.146417210062197,
+    "memory": 5.363290694754456,
+    "nonlinear": 12.783126515307742,
+    "nonlinear_share": 0.7044435475791603,
+    "nilpotent": 0
+   }
+  },
+  "regulondb_two_component": {
+   "domain": "grn",
+   "bio": {
+    "total": 20.41324017396316,
+    "memory": 6.543003637481982,
+    "nonlinear": 13.870236536481178,
+    "nonlinear_share": 0.6794725589018688,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 22.932399566747925,
+    "memory": 6.2111278149619835,
+    "nonlinear": 16.72127175178594,
+    "nonlinear_share": 0.7291549104190499,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 27.082235251423345,
+    "memory": 7.223779567758667,
+    "nonlinear": 19.85845568366468,
+    "nonlinear_share": 0.7332650166910056,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 22.949459231242873,
+    "memory": 6.42192005464949,
+    "nonlinear": 16.52753917659338,
+    "nonlinear_share": 0.7201711818156117,
+    "nilpotent": 0
+   }
+  },
+  "repressilator": {
+   "domain": "synthetic",
+   "bio": {
+    "total": 48.46376382301057,
+    "memory": 11.206235880325522,
+    "nonlinear": 37.25752794268504,
+    "nonlinear_share": 0.7687708300731522,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.9081166005309,
+    "memory": 12.060482505727254,
+    "nonlinear": 35.847634094803645,
+    "nonlinear_share": 0.7482580539266366,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 48.33028962597532,
+    "memory": 12.636142398256732,
+    "nonlinear": 35.69414722771859,
+    "nonlinear_share": 0.7385461064676636,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.644472532599806,
+    "memory": 11.260361025059089,
+    "nonlinear": 37.384111507540716,
+    "nonlinear_share": 0.7685171523339513,
+    "nilpotent": 0
+   }
+  },
+  "string_ecoli_global_regulators": {
+   "domain": "grn",
+   "bio": {
+    "total": 47.519523480348134,
+    "memory": 10.624590498380275,
+    "nonlinear": 36.89493298196786,
+    "nonlinear_share": 0.7764163080723209,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.692518671913454,
+    "memory": 12.082680105126734,
+    "nonlinear": 35.60983856678672,
+    "nonlinear_share": 0.7466546024074352,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 48.0252628695507,
+    "memory": 12.403619786973136,
+    "nonlinear": 35.62164308257756,
+    "nonlinear_share": 0.7417271859465997,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.01036997502172,
+    "memory": 10.8690905066191,
+    "nonlinear": 37.141279468402615,
+    "nonlinear_share": 0.7736095241033563,
+    "nilpotent": 0
+   }
+  },
+  "string_human_mapk_proteins": {
+   "domain": "grn",
+   "bio": {
+    "total": 48.32385689410394,
+    "memory": 10.994068651597367,
+    "nonlinear": 37.329788242506574,
+    "nonlinear_share": 0.7724919044502268,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.8393314769026,
+    "memory": 12.59613258040512,
+    "nonlinear": 35.243198896497475,
+    "nonlinear_share": 0.7366992348861169,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.408039641150665,
+    "memory": 12.600685807165743,
+    "nonlinear": 34.80735383398492,
+    "nonlinear_share": 0.7342078284074792,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.86091869101983,
+    "memory": 11.003489307817118,
+    "nonlinear": 36.85742938320271,
+    "nonlinear_share": 0.7700944819121971,
+    "nilpotent": 0
+   }
+  },
+  "tca_cycle": {
+   "domain": "crn",
+   "bio": {
+    "total": 48.42415498626023,
+    "memory": 11.362069906890905,
+    "nonlinear": 37.062085079369325,
+    "nonlinear_share": 0.7653635895119956,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.14949403649315,
+    "memory": 11.721583161036222,
+    "nonlinear": 35.42791087545693,
+    "nonlinear_share": 0.7513953563963198,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.92731171495963,
+    "memory": 12.357715477318358,
+    "nonlinear": 35.569596237641264,
+    "nonlinear_share": 0.7421571326425735,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 48.233195620545814,
+    "memory": 11.950648671400133,
+    "nonlinear": 36.28254694914568,
+    "nonlinear_share": 0.7522318702369052,
+    "nilpotent": 0
+   }
+  },
+  "wnt_pathway": {
+   "domain": "signaling",
+   "bio": {
+    "total": 46.92664137869699,
+    "memory": 10.649404200732125,
+    "nonlinear": 36.277237177964864,
+    "nonlinear_share": 0.7730627232664775,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.10265075367905,
+    "memory": 11.014134420930514,
+    "nonlinear": 36.08851633274854,
+    "nonlinear_share": 0.7661674185062668,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.31797320010633,
+    "memory": 12.178867907645643,
+    "nonlinear": 35.13910529246069,
+    "nonlinear_share": 0.7426164502832452,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.72209738873973,
+    "memory": 10.999912829701563,
+    "nonlinear": 36.72218455903818,
+    "nonlinear_share": 0.769500641598015,
+    "nilpotent": 0
+   }
+  },
+  "yeast_cell_cycle": {
+   "domain": "grn",
+   "bio": {
+    "total": 44.51428411230784,
+    "memory": 10.170306677565206,
+    "nonlinear": 34.343977434742634,
+    "nonlinear_share": 0.7715271203305009,
+    "nilpotent": 0
+   },
+   "bio_topo": {
+    "total": 47.79397064253307,
+    "memory": 11.725038213872907,
+    "nonlinear": 36.068932428660155,
+    "nonlinear_share": 0.7546753689588095,
+    "nilpotent": 0
+   },
+   "rnd": {
+    "total": 47.844608617837835,
+    "memory": 12.336894425018675,
+    "nonlinear": 35.507714192819165,
+    "nonlinear_share": 0.7421466120966632,
+    "nilpotent": 0
+   },
+   "bio_ei50": {
+    "total": 47.699078889299685,
+    "memory": 11.678333066886687,
+    "nonlinear": 36.020745822413,
+    "nonlinear_share": 0.7551664866738866,
+    "nilpotent": 0
+   }
+  }
+ }
+}

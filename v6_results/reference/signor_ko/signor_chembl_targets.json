@@ -1,0 +1,2257 @@
+{
+"source": "ChEMBL web services (EMBL-EBI)",
+"licence": "CC BY-SA 3.0",
+"release": "ChEMBL_37",
+"release_date": "2026-05-01",
+"fetched": "Mon Nov  2 00:47:27 2026",
+"queried": [
+"O00141",
+"O00206",
+"O00253",
+"O00327",
+"O00548",
+"O00555",
+"O00755",
+"O14490",
+"O14493",
+"O14543",
+"O14640",
+"O14713",
+"O14727",
+"O14733",
+"O14757",
+"O14775",
+"O15054",
+"O15055",
+"O15105",
+"O15297",
+"O15524",
+"O15530",
+"O15534",
+"O15551",
+"O43318",
+"O43521",
+"O43524",
+"O43541",
+"O43561",
+"O43623",
+"O43683",
+"O43915",
+"O60271",
+"O60315",
+"O60469",
+"O60674",
+"O60825",
+"O75197",
+"O75385",
+"O75581",
+"O75582",
+"O94813",
+"O94907",
+"O95049",
+"O95405",
+"O95429",
+"O95471",
+"O95622",
+"O95631",
+"O95644",
+"O95863",
+"O96014",
+"O96017",
+"P00519",
+"P00533",
+"P01100",
+"P01106",
+"P01111",
+"P01112",
+"P01116",
+"P01133",
+"P01137",
+"P01189",
+"P01303",
+"P01308",
+"P01375",
+"P01579",
+"P01583",
+"P01584",
+"P01730",
+"P01732",
+"P02751",
+"P04049",
+"P04150",
+"P04628",
+"P04637",
+"P04899",
+"P05019",
+"P05106",
+"P05112",
+"P05121",
+"P05231",
+"P05412",
+"P05556",
+"P06213",
+"P06239",
+"P06241",
+"P06400",
+"P06730",
+"P07900",
+"P08069",
+"P08151",
+"P08253",
+"P08575",
+"P08670",
+"P08887",
+"P09874",
+"P0DP23",
+"P10070",
+"P10071",
+"P10415",
+"P10636",
+"P10747",
+"P12755",
+"P12757",
+"P12814",
+"P12830",
+"P12931",
+"P13500",
+"P13807",
+"P14416",
+"P14778",
+"P15056",
+"P15172",
+"P15173",
+"P15336",
+"P15692",
+"P15923",
+"P16144",
+"P16220",
+"P16333",
+"P17252",
+"P17612",
+"P17931",
+"P18031",
+"P18146",
+"P18510",
+"P19022",
+"P19174",
+"P19419",
+"P19438",
+"P19484",
+"P19525",
+"P19838",
+"P20333",
+"P20339",
+"P20393",
+"P21728",
+"P21917",
+"P21918",
+"P22301",
+"P22415",
+"P23443",
+"P23458",
+"P23528",
+"P23560",
+"P23759",
+"P24394",
+"P25445",
+"P25490",
+"P25963",
+"P27361",
+"P27986",
+"P28482",
+"P28562",
+"P29033",
+"P29353",
+"P29375",
+"P29474",
+"P29597",
+"P30304",
+"P31749",
+"P31751",
+"P32019",
+"P32245",
+"P35221",
+"P35222",
+"P35225",
+"P35240",
+"P35398",
+"P35462",
+"P35568",
+"P35638",
+"P35813",
+"P35968",
+"P36402",
+"P36897",
+"P36956",
+"P37173",
+"P37231",
+"P37275",
+"P38398",
+"P38405",
+"P38936",
+"P40189",
+"P40763",
+"P41159",
+"P41221",
+"P41235",
+"P41240",
+"P41279",
+"P42224",
+"P42226",
+"P42229",
+"P42336",
+"P42338",
+"P42345",
+"P42574",
+"P42702",
+"P42771",
+"P42772",
+"P43146",
+"P43351",
+"P43403",
+"P43490",
+"P45983",
+"P45985",
+"P46108",
+"P46527",
+"P46531",
+"P46734",
+"P46937",
+"P48023",
+"P48357",
+"P48729",
+"P48730",
+"P49023",
+"P49137",
+"P49327",
+"P49674",
+"P49757",
+"P49767",
+"P49841",
+"P50148",
+"P50552",
+"P51149",
+"P51449",
+"P51617",
+"P52564",
+"P52565",
+"P52926",
+"P52945",
+"P55210",
+"P55211",
+"P55291",
+"P55957",
+"P56645",
+"P56704",
+"P57764",
+"P58753",
+"P60484",
+"P60709",
+"P60953",
+"P61586",
+"P61812",
+"P62136",
+"P62330",
+"P62753",
+"P62942",
+"P62993",
+"P63000",
+"P63092",
+"P63104",
+"P67775",
+"P78352",
+"P78504",
+"P78527",
+"P78536",
+"P80370",
+"P84022",
+"P98170",
+"P99999",
+"Q00535",
+"Q00987",
+"Q01094",
+"Q01968",
+"Q02078",
+"Q05397",
+"Q06124",
+"Q06413",
+"Q06609",
+"Q07812",
+"Q07817",
+"Q07869",
+"Q07889",
+"Q08828",
+"Q10586",
+"Q12778",
+"Q12851",
+"Q12933",
+"Q12982",
+"Q13077",
+"Q13085",
+"Q13094",
+"Q13114",
+"Q13153",
+"Q13158",
+"Q13191",
+"Q13233",
+"Q13315",
+"Q13418",
+"Q13464",
+"Q13469",
+"Q13480",
+"Q13485",
+"Q13489",
+"Q13535",
+"Q13541",
+"Q13546",
+"Q13591",
+"Q13635",
+"Q13651",
+"Q13976",
+"Q14116",
+"Q14164",
+"Q14247",
+"Q14469",
+"Q14623",
+"Q14643",
+"Q14653",
+"Q14790",
+"Q14814",
+"Q14995",
+"Q15306",
+"Q15382",
+"Q15418",
+"Q15465",
+"Q15628",
+"Q15672",
+"Q15750",
+"Q15788",
+"Q15796",
+"Q15831",
+"Q15910",
+"Q16526",
+"Q16539",
+"Q16619",
+"Q16625",
+"Q16649",
+"Q16658",
+"Q16665",
+"Q2M1P5",
+"Q49AN0",
+"Q4KMG0",
+"Q6ISU1",
+"Q6STE5",
+"Q6SZW1",
+"Q6ZN44",
+"Q70E73",
+"Q7L7X3",
+"Q7RTN6",
+"Q7Z6G8",
+"Q7Z6J0",
+"Q7Z6K4",
+"Q86UR1",
+"Q86XR7",
+"Q86Y01",
+"Q86YT6",
+"Q8IUC6",
+"Q8IX03",
+"Q8N122",
+"Q8N2Q7",
+"Q8N474",
+"Q8N6T7",
+"Q8N726",
+"Q8N8S7",
+"Q92574",
+"Q92753",
+"Q92859",
+"Q92918",
+"Q92934",
+"Q92945",
+"Q96B36",
+"Q96B86",
+"Q96EB6",
+"Q96F81",
+"Q96FA3",
+"Q96MS0",
+"Q96PN6",
+"Q96PU5",
+"Q96PV0",
+"Q96Q42",
+"Q96QV1",
+"Q99683",
+"Q99704",
+"Q99743",
+"Q99835",
+"Q99836",
+"Q99959",
+"Q9BUB5",
+"Q9BXH1",
+"Q9BYB0",
+"Q9GZV5",
+"Q9H0E2",
+"Q9H2X6",
+"Q9H4B6",
+"Q9HCK4",
+"Q9HD67",
+"Q9NPH3",
+"Q9NQ66",
+"Q9NR61",
+"Q9NRD5",
+"Q9NRF2",
+"Q9NWZ3",
+"Q9NYJ7",
+"Q9NYJ8",
+"Q9UBK2",
+"Q9UD71",
+"Q9UDY2",
+"Q9UHD2",
+"Q9UI08",
+"Q9UJM3",
+"Q9UJU2",
+"Q9UL25",
+"Q9UL54",
+"Q9ULL4",
+"Q9UMX1",
+"Q9UNS1",
+"Q9UQB8",
+"Q9UQF2",
+"Q9UQM7",
+"Q9Y219",
+"Q9Y2X7",
+"Q9Y490",
+"Q9Y4D1",
+"Q9Y4K3",
+"Q9Y566",
+"Q9Y5J3",
+"Q9Y6R4",
+"Q9Y6X2"
+],
+"targets": {
+"P15692": [
+{
+"drug": "PEGAPTANIB SODIUM",
+"molecule": "CHEMBL1201421",
+"action": "ANTAGONIST",
+"mechanism": "Vascular endothelial growth factor A antagonist"
+},
+{
+"drug": "RANIBIZUMAB",
+"molecule": "CHEMBL1201825",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor A inhibitor"
+},
+{
+"drug": "AFLIBERCEPT",
+"molecule": "CHEMBL1742982",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor A inhibitor"
+},
+{
+"drug": "BEVACIZUMAB",
+"molecule": "CHEMBL1201583",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor A inhibitor"
+},
+{
+"drug": "BROLUCIZUMAB",
+"molecule": "CHEMBL3707357",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor A inhibitor"
+},
+{
+"drug": "FARICIMAB",
+"molecule": "CHEMBL4297750",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor A inhibitor"
+},
+{
+"drug": "BEVACIZUMAB GAMMA",
+"molecule": "CHEMBL5314727",
+"action": "BINDING AGENT",
+"mechanism": "Vascular endothelial growth factor A binding agent"
+}
+],
+"P01375": [
+{
+"drug": "INFLIXIMAB",
+"molecule": "CHEMBL1201581",
+"action": "INHIBITOR",
+"mechanism": "TNF-alpha inhibitor"
+},
+{
+"drug": "CERTOLIZUMAB PEGOL",
+"molecule": "CHEMBL1201831",
+"action": "INHIBITOR",
+"mechanism": "TNF-alpha inhibitor"
+},
+{
+"drug": "ADALIMUMAB",
+"molecule": "CHEMBL1201580",
+"action": "INHIBITOR",
+"mechanism": "TNF-alpha inhibitor"
+},
+{
+"drug": "ETANERCEPT",
+"molecule": "CHEMBL1201572",
+"action": "INHIBITOR",
+"mechanism": "TNF-alpha inhibitor"
+},
+{
+"drug": "GOLIMUMAB",
+"molecule": "CHEMBL1201833",
+"action": "INHIBITOR",
+"mechanism": "TNF-alpha inhibitor"
+}
+],
+"P00519": [
+{
+"drug": "NILOTINIB HYDROCHLORIDE MONOHYDRATE",
+"molecule": "CHEMBL1201740",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase ABL inhibitor"
+},
+{
+"drug": "DASATINIB ANHYDROUS",
+"molecule": "CHEMBL1421",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase ABL inhibitor"
+},
+{
+"drug": "BOSUTINIB",
+"molecule": "CHEMBL288441",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase ABL inhibitor"
+},
+{
+"drug": "REGORAFENIB",
+"molecule": "CHEMBL1946170",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase ABL inhibitor"
+},
+{
+"drug": "IMATINIB MESYLATE",
+"molecule": "CHEMBL1642",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase ABL inhibitor"
+},
+{
+"drug": "ASCIMINIB",
+"molecule": "CHEMBL4208229",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase ABL inhibitor"
+},
+{
+"drug": "UMBRALISIB TOSYLATE",
+"molecule": "CHEMBL3989869",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase ABL inhibitor"
+}
+],
+"P62942": [
+{
+"drug": "TEMSIROLIMUS",
+"molecule": "CHEMBL1201182",
+"action": "INHIBITOR",
+"mechanism": "FK506-binding protein 1A inhibitor"
+},
+{
+"drug": "SIROLIMUS",
+"molecule": "CHEMBL413",
+"action": "INHIBITOR",
+"mechanism": "FK506-binding protein 1A inhibitor"
+},
+{
+"drug": "EVEROLIMUS",
+"molecule": "CHEMBL1908360",
+"action": "INHIBITOR",
+"mechanism": "FK506-binding protein 1A inhibitor"
+},
+{
+"drug": "PIMECROLIMUS",
+"molecule": "CHEMBL1200686",
+"action": "INHIBITOR",
+"mechanism": "FK506-binding protein 1A inhibitor"
+},
+{
+"drug": "TACROLIMUS",
+"molecule": "CHEMBL3989887",
+"action": "INHIBITOR",
+"mechanism": "FK506-binding protein 1A inhibitor"
+}
+],
+"P04049": [
+{
+"drug": "REGORAFENIB",
+"molecule": "CHEMBL1946170",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase RAF inhibitor"
+},
+{
+"drug": "SORAFENIB TOSYLATE",
+"molecule": "CHEMBL1200485",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase RAF inhibitor"
+}
+],
+"P08069": [
+{
+"drug": "MECASERMIN RINFABATE",
+"molecule": "CHEMBL1201717",
+"action": "AGONIST",
+"mechanism": "Insulin-like growth factor I receptor agonist"
+},
+{
+"drug": "MECASERMIN",
+"molecule": "CHEMBL1201716",
+"action": "AGONIST",
+"mechanism": "Insulin-like growth factor I receptor agonist"
+},
+{
+"drug": "MASOPROCOL",
+"molecule": "CHEMBL313972",
+"action": "INHIBITOR",
+"mechanism": "Insulin-like growth factor I receptor inhibitor"
+},
+{
+"drug": "TEPROTUMUMAB",
+"molecule": "CHEMBL1743079",
+"action": "ANTAGONIST",
+"mechanism": "Insulin-like growth factor I receptor antagonist"
+}
+],
+"P14778": [
+{
+"drug": "ANAKINRA",
+"molecule": "CHEMBL1201570",
+"action": "ANTAGONIST",
+"mechanism": "Interleukin-1 receptor antagonist"
+}
+],
+"P06213": [
+{
+"drug": "INSULIN SUSP ISOPHANE RECOMBINANT HUMAN",
+"molecule": "CHEMBL1201540",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN PURIFIED BEEF",
+"molecule": "CHEMBL1201629",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN ZINC SUSP RECOMBINANT HUMAN",
+"molecule": "CHEMBL1201644",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN HUMAN",
+"molecule": "CHEMBL1201631",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN PURIFIED PORK",
+"molecule": "CHEMBL1201630",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN SUSP ISOPHANE BEEF",
+"molecule": "CHEMBL1201545",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN LISPRO PROTAMINE RECOMBINANT",
+"molecule": "CHEMBL1201611",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN LISPRO",
+"molecule": "CHEMBL1201538",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN GLULISINE",
+"molecule": "CHEMBL1201613",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN GLARGINE",
+"molecule": "CHEMBL1201497",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN PORK",
+"molecule": "CHEMBL1201539",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN SUSP ISOPHANE SEMISYNTHETIC PURIFIED HUMAN",
+"molecule": "CHEMBL1201627",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN ASPART",
+"molecule": "CHEMBL1201496",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN ASPART PROTAMINE RECOMBINANT",
+"molecule": "CHEMBL1201664",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN DETEMIR",
+"molecule": "CHEMBL2104391",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN DEGLUDEC",
+"molecule": "CHEMBL2107869",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN, PROTAMINE ZINC",
+"molecule": "CHEMBL2109046",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN HUMAN, ISOPHANE",
+"molecule": "CHEMBL2108973",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN, NEUTRAL",
+"molecule": "CHEMBL2108966",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN HUMAN ZINC",
+"molecule": "CHEMBL2108974",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+},
+{
+"drug": "INSULIN ICODEC",
+"molecule": "CHEMBL4594581",
+"action": "AGONIST",
+"mechanism": "Insulin receptor agonist"
+}
+],
+"P01584": [
+{
+"drug": "CANAKINUMAB",
+"molecule": "CHEMBL1201834",
+"action": "INHIBITOR",
+"mechanism": "Interleukin-1 beta inhibitor"
+},
+{
+"drug": "RILONACEPT",
+"molecule": "CHEMBL1201830",
+"action": "INHIBITOR",
+"mechanism": "Interleukin-1 beta inhibitor"
+}
+],
+"P05231": [
+{
+"drug": "SILTUXIMAB",
+"molecule": "CHEMBL1743070",
+"action": "ANTAGONIST",
+"mechanism": "Interleukin-6 antagonist"
+}
+],
+"P14416": [
+{
+"drug": "THIETHYLPERAZINE MALATE",
+"molecule": "CHEMBL2359670",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "THIETHYLPERAZINE MALEATE",
+"molecule": "CHEMBL3989478",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "FLUPHENAZINE ENANTHATE",
+"molecule": "CHEMBL1200951",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "PERPHENAZINE",
+"molecule": "CHEMBL567",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "BENZQUINAMIDE HYDROCHLORIDE",
+"molecule": "CHEMBL1200707",
+"action": "MODULATOR",
+"mechanism": "Dopamine D2 receptor modulator"
+},
+{
+"drug": "PROCHLORPERAZINE",
+"molecule": "CHEMBL728",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "FLUPHENAZINE HYDROCHLORIDE",
+"molecule": "CHEMBL1448187",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "CABERGOLINE",
+"molecule": "CHEMBL1201087",
+"action": "AGONIST",
+"mechanism": "Dopamine D2 receptor agonist"
+},
+{
+"drug": "PROCHLORPERAZINE MALEATE",
+"molecule": "CHEMBL1314751",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "FLUPHENAZINE DECANOATE",
+"molecule": "CHEMBL1200854",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "ACETOPHENAZINE MALEATE",
+"molecule": "CHEMBL2360079",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "CHLORPROTHIXENE",
+"molecule": "CHEMBL908",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "TRIFLUPROMAZINE HYDROCHLORIDE",
+"molecule": "CHEMBL1201102",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "ASENAPINE MALEATE",
+"molecule": "CHEMBL3544974",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "ARIPIPRAZOLE",
+"molecule": "CHEMBL1112",
+"action": "PARTIAL AGONIST",
+"mechanism": "Dopamine D2 receptor partial agonist"
+},
+{
+"drug": "PALIPERIDONE PALMITATE",
+"molecule": "CHEMBL2107360",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "ILOPERIDONE",
+"molecule": "CHEMBL14376",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "MESORIDAZINE BESYLATE",
+"molecule": "CHEMBL1201052",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "METOCLOPRAMIDE HYDROCHLORIDE",
+"molecule": "CHEMBL1200940",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "MOLINDONE HYDROCHLORIDE",
+"molecule": "CHEMBL1200419",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "PALIPERIDONE",
+"molecule": "CHEMBL1621",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "THIOTHIXENE",
+"molecule": "CHEMBL1201",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "THIOTHIXENE HYDROCHLORIDE",
+"molecule": "CHEMBL3989824",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "TRIFLUPROMAZINE",
+"molecule": "CHEMBL570",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "TRIMIPRAMINE MALEATE",
+"molecule": "CHEMBL1200948",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "CLOZAPINE",
+"molecule": "CHEMBL42",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "CARPHENAZINE MALEATE",
+"molecule": "CHEMBL2358147",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "RISPERIDONE",
+"molecule": "CHEMBL85",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "LURASIDONE HYDROCHLORIDE",
+"molecule": "CHEMBL1615372",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "QUETIAPINE FUMARATE",
+"molecule": "CHEMBL3188993",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "ZIPRASIDONE HYDROCHLORIDE",
+"molecule": "CHEMBL1375743",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "ZIPRASIDONE MESYLATE",
+"molecule": "CHEMBL3989833",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "PROCHLORPERAZINE EDISYLATE",
+"molecule": "CHEMBL1201154",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "BREXPIPRAZOLE",
+"molecule": "CHEMBL2105760",
+"action": "PARTIAL AGONIST",
+"mechanism": "Dopamine D2 receptor partial agonist"
+},
+{
+"drug": "CARIPRAZINE HYDROCHLORIDE",
+"molecule": "CHEMBL2024517",
+"action": "MODULATOR",
+"mechanism": "Dopamine D2 receptor modulator"
+},
+{
+"drug": "ARIPIPRAZOLE LAUROXIL",
+"molecule": "CHEMBL2219425",
+"action": "PARTIAL AGONIST",
+"mechanism": "Dopamine D2 receptor partial agonist"
+},
+{
+"drug": "LUMATEPERONE",
+"molecule": "CHEMBL3306803",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "REMOXIPRIDE",
+"molecule": "CHEMBL22242",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "REMOXIPRIDE HYDROCHLORIDE",
+"molecule": "CHEMBL3989556",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "SERTINDOLE",
+"molecule": "CHEMBL12713",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "VERALIPRIDE",
+"molecule": "CHEMBL2105581",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "BROMPERIDOL",
+"molecule": "CHEMBL28218",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "BENPERIDOL",
+"molecule": "CHEMBL297302",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "DOMPERIDONE",
+"molecule": "CHEMBL219916",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "BLONANSERIN",
+"molecule": "CHEMBL178803",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "SULPIRIDE",
+"molecule": "CHEMBL26",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+},
+{
+"drug": "QUINAGOLIDE",
+"molecule": "CHEMBL2218861",
+"action": "AGONIST",
+"mechanism": "Dopamine D2 receptor agonist"
+},
+{
+"drug": "FLUSPIRILENE",
+"molecule": "CHEMBL46516",
+"action": "INHIBITOR",
+"mechanism": "Dopamine D2 receptor inhibitor"
+},
+{
+"drug": "PIPERACETAZINE",
+"molecule": "CHEMBL1584",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D2 receptor antagonist"
+}
+],
+"P00533": [
+{
+"drug": "PANITUMUMAB",
+"molecule": "CHEMBL1201827",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "CETUXIMAB",
+"molecule": "CHEMBL1201577",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "ERLOTINIB HYDROCHLORIDE",
+"molecule": "CHEMBL1079742",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "GEFITINIB",
+"molecule": "CHEMBL939",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "LAPATINIB DITOSYLATE",
+"molecule": "CHEMBL1201179",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "AFATINIB DIMALEATE",
+"molecule": "CHEMBL2105712",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "OSIMERTINIB MESYLATE",
+"molecule": "CHEMBL3545063",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "NECITUMUMAB",
+"molecule": "CHEMBL1743047",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "OLMUTINIB",
+"molecule": "CHEMBL3786343",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "BRIGATINIB",
+"molecule": "CHEMBL3545311",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "OSIMERTINIB",
+"molecule": "CHEMBL3353410",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "NERATINIB",
+"molecule": "CHEMBL180022",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "DACOMITINIB",
+"molecule": "CHEMBL2105719",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "DACOMITINIB ANHYDROUS",
+"molecule": "CHEMBL2110732",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "NERATINIB MALEATE",
+"molecule": "CHEMBL3989921",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "AMIVANTAMAB",
+"molecule": "CHEMBL4297774",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "MOBOCERTINIB",
+"molecule": "CHEMBL4650319",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "LAZERTINIB",
+"molecule": "CHEMBL4558324",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "LAZERTINIB",
+"molecule": "CHEMBL4558324",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "MOBOCERTINIB SUCCINATE",
+"molecule": "CHEMBL4802239",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "LAZERTINIB",
+"molecule": "CHEMBL4558324",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "LAZERTINIB MESYLATE",
+"molecule": "CHEMBL6068478",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+},
+{
+"drug": "LAZERTINIB MESYLATE",
+"molecule": "CHEMBL6068478",
+"action": "INHIBITOR",
+"mechanism": "Epidermal growth factor receptor erbB1 inhibitor"
+}
+],
+"P35462": [
+{
+"drug": "LEVODOPA",
+"molecule": "CHEMBL1009",
+"action": "AGONIST",
+"mechanism": "Dopamine D3 receptor agonist"
+},
+{
+"drug": "CHLORPROTHIXENE",
+"molecule": "CHEMBL908",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D3 receptor antagonist"
+},
+{
+"drug": "CARIPRAZINE HYDROCHLORIDE",
+"molecule": "CHEMBL2024517",
+"action": "MODULATOR",
+"mechanism": "Dopamine D3 receptor modulator"
+},
+{
+"drug": "BLONANSERIN",
+"molecule": "CHEMBL178803",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D3 receptor antagonist"
+}
+],
+"P37231": [
+{
+"drug": "PIOGLITAZONE HYDROCHLORIDE",
+"molecule": "CHEMBL1715",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor gamma agonist"
+},
+{
+"drug": "ROSIGLITAZONE MALEATE",
+"molecule": "CHEMBL843",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor gamma agonist"
+},
+{
+"drug": "TROGLITAZONE",
+"molecule": "CHEMBL408",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor gamma agonist"
+},
+{
+"drug": "BALSALAZIDE DISODIUM",
+"molecule": "CHEMBL1200760",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor gamma agonist"
+},
+{
+"drug": "MESALAMINE",
+"molecule": "CHEMBL704",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor gamma agonist"
+},
+{
+"drug": "OLSALAZINE SODIUM",
+"molecule": "CHEMBL1201013",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor gamma agonist"
+},
+{
+"drug": "ROSIGLITAZONE",
+"molecule": "CHEMBL121",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor gamma agonist"
+}
+],
+"Q07869": [
+{
+"drug": "CHOLINE FENOFIBRATE",
+"molecule": "CHEMBL1201745",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+},
+{
+"drug": "GEMFIBROZIL",
+"molecule": "CHEMBL457",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+},
+{
+"drug": "FENOFIBRATE",
+"molecule": "CHEMBL672",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+},
+{
+"drug": "CLOFIBRATE",
+"molecule": "CHEMBL565",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+},
+{
+"drug": "FENOFIBRIC ACID",
+"molecule": "CHEMBL981",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+},
+{
+"drug": "CIPROFIBRATE",
+"molecule": "CHEMBL557555",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+},
+{
+"drug": "PEMAFIBRATE",
+"molecule": "CHEMBL247951",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+},
+{
+"drug": "ELAFIBRANOR",
+"molecule": "CHEMBL3707395",
+"action": "AGONIST",
+"mechanism": "Peroxisome proliferator-activated receptor alpha agonist"
+}
+],
+"P04150": [
+{
+"drug": "PREDNISONE",
+"molecule": "CHEMBL635",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HALCINONIDE",
+"molecule": "CHEMBL1200845",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "MEDRYSONE",
+"molecule": "CHEMBL1201173",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "DIFLUPREDNATE",
+"molecule": "CHEMBL1201749",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BETAMETHASONE",
+"molecule": "CHEMBL632",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE",
+"molecule": "CHEMBL389621",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "TRIAMCINOLONE ACETONIDE",
+"molecule": "CHEMBL1504",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE CYPIONATE",
+"molecule": "CHEMBL1549",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "CLOBETASOL PROPIONATE",
+"molecule": "CHEMBL1159650",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE SODIUM SUCCINATE",
+"molecule": "CHEMBL1200495",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUOROMETHOLONE",
+"molecule": "CHEMBL1200600",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTAMATE HYDROCHLORIDE",
+"molecule": "CHEMBL1200635",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BETAMETHASONE SODIUM PHOSPHATE",
+"molecule": "CHEMBL1200762",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "LOTEPREDNOL ETABONATE",
+"molecule": "CHEMBL1200865",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "PREDNISOLONE TEBUTATE",
+"molecule": "CHEMBL1200909",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "PREDNISOLONE",
+"molecule": "CHEMBL131",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUNISOLIDE",
+"molecule": "CHEMBL1512",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "PARAMETHASONE ACETATE",
+"molecule": "CHEMBL1200342",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BETAMETHASONE DIPROPIONATE",
+"molecule": "CHEMBL1200384",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BETAMETHASONE ACETATE",
+"molecule": "CHEMBL1200538",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "DEXAMETHASONE SODIUM PHOSPHATE",
+"molecule": "CHEMBL2021430",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "METHYLPREDNISOLONE SODIUM SUCCINATE",
+"molecule": "CHEMBL1201081",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "DESONIDE",
+"molecule": "CHEMBL1201109",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "PREDNICARBATE",
+"molecule": "CHEMBL1200386",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BECLOMETHASONE DIPROPIONATE",
+"molecule": "CHEMBL1200500",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "DIFLORASONE DIACETATE",
+"molecule": "CHEMBL1200545",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUMETHASONE PIVALATE",
+"molecule": "CHEMBL1200877",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HALOBETASOL PROPIONATE",
+"molecule": "CHEMBL1200908",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE SODIUM PHOSPHATE",
+"molecule": "CHEMBL1200968",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUOROMETHOLONE ACETATE",
+"molecule": "CHEMBL1201064",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "METHYLPREDNISOLONE",
+"molecule": "CHEMBL650",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "TRIAMCINOLONE",
+"molecule": "CHEMBL1451",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUOCINONIDE",
+"molecule": "CHEMBL1501",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUTICASONE FUROATE",
+"molecule": "CHEMBL1676",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "DESOXIMETASONE",
+"molecule": "CHEMBL1766",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BETAMETHASONE BENZOATE",
+"molecule": "CHEMBL1200376",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "TRIAMCINOLONE DIACETATE",
+"molecule": "CHEMBL1200449",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE VALERATE",
+"molecule": "CHEMBL1200562",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "AMCINONIDE",
+"molecule": "CHEMBL1200732",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "ALCLOMETASONE DIPROPIONATE",
+"molecule": "CHEMBL1200989",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "PREDNISOLONE SODIUM PHOSPHATE",
+"molecule": "CHEMBL1201014",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE ACETATE",
+"molecule": "CHEMBL1091",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "MOMETASONE FUROATE",
+"molecule": "CHEMBL1161",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "DEXAMETHASONE ACETATE",
+"molecule": "CHEMBL1530428",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE BUTYRATE",
+"molecule": "CHEMBL1683",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUPREDNISOLONE",
+"molecule": "CHEMBL1200774",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "TRIAMCINOLONE HEXACETONIDE",
+"molecule": "CHEMBL1200878",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "CLOCORTOLONE PIVALATE",
+"molecule": "CHEMBL1200975",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "MEPREDNISONE",
+"molecule": "CHEMBL1201148",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "CICLESONIDE",
+"molecule": "CHEMBL2040682",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUOCINOLONE ACETONIDE",
+"molecule": "CHEMBL989",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "PREDNISOLONE ACETATE",
+"molecule": "CHEMBL1152",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BUDESONIDE",
+"molecule": "CHEMBL1370",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "DEXAMETHASONE",
+"molecule": "CHEMBL384467",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "BETAMETHASONE VALERATE",
+"molecule": "CHEMBL1497",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "CORTISONE ACETATE",
+"molecule": "CHEMBL1650",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "RIMEXOLONE",
+"molecule": "CHEMBL1200617",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "METHYLPREDNISOLONE ACETATE",
+"molecule": "CHEMBL1364144",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "HYDROCORTISONE PROBUTATE",
+"molecule": "CHEMBL1200953",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLURANDRENOLIDE",
+"molecule": "CHEMBL1201012",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "FLUTICASONE PROPIONATE",
+"molecule": "CHEMBL1473",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "MIFEPRISTONE",
+"molecule": "CHEMBL1276308",
+"action": "ANTAGONIST",
+"mechanism": "Glucocorticoid receptor antagonist"
+},
+{
+"drug": "DEFLAZACORT",
+"molecule": "CHEMBL1201891",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "CORTIVAZOL",
+"molecule": "CHEMBL2105842",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+},
+{
+"drug": "VAMOROLONE",
+"molecule": "CHEMBL2348780",
+"action": "AGONIST",
+"mechanism": "Glucocorticoid receptor agonist"
+}
+],
+"P06239": [
+{
+"drug": "PAZOPANIB HYDROCHLORIDE",
+"molecule": "CHEMBL1201733",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase LCK inhibitor"
+}
+],
+"P21728": [
+{
+"drug": "FENOLDOPAM MESYLATE",
+"molecule": "CHEMBL1026",
+"action": "AGONIST",
+"mechanism": "Dopamine D1 receptor agonist"
+},
+{
+"drug": "METHYLERGONOVINE MALEATE",
+"molecule": "CHEMBL1200843",
+"action": "ANTAGONIST",
+"mechanism": "Dopamine D1 receptor antagonist"
+}
+],
+"P08887": [
+{
+"drug": "TOCILIZUMAB",
+"molecule": "CHEMBL1237022",
+"action": "INHIBITOR",
+"mechanism": "Interleukin-6 receptor alpha subunit inhibitor"
+},
+{
+"drug": "SARILUMAB",
+"molecule": "CHEMBL2108730",
+"action": "ANTAGONIST",
+"mechanism": "Interleukin-6 receptor alpha subunit antagonist"
+}
+],
+"Q15910": [
+{
+"drug": "TAZEMETOSTAT HYDROBROMIDE",
+"molecule": "CHEMBL4594260",
+"action": "INHIBITOR",
+"mechanism": "Histone-lysine N-methyltransferase EZH2 inhibitor"
+}
+],
+"P01116": [
+{
+"drug": "SOTORASIB",
+"molecule": "CHEMBL4535757",
+"action": "INHIBITOR",
+"mechanism": "GTPase KRas inhibitor"
+},
+{
+"drug": "ADAGRASIB",
+"molecule": "CHEMBL4594350",
+"action": "INHIBITOR",
+"mechanism": "GTPase KRas inhibitor"
+}
+],
+"P12931": [
+{
+"drug": "BOSUTINIB",
+"molecule": "CHEMBL288441",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase SRC inhibitor"
+},
+{
+"drug": "VANDETANIB",
+"molecule": "CHEMBL24828",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase SRC inhibitor"
+},
+{
+"drug": "TIRBANIBULIN",
+"molecule": "CHEMBL571546",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase SRC inhibitor"
+}
+],
+"P35968": [
+{
+"drug": "CABOZANTINIB S-MALATE",
+"molecule": "CHEMBL2103868",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor receptor 2 inhibitor"
+},
+{
+"drug": "RAMUCIRUMAB",
+"molecule": "CHEMBL1743062",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor receptor 2 inhibitor"
+},
+{
+"drug": "MIDOSTAURIN",
+"molecule": "CHEMBL608533",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor receptor 2 inhibitor"
+},
+{
+"drug": "SUNITINIB",
+"molecule": "CHEMBL535",
+"action": "INHIBITOR",
+"mechanism": "Vascular endothelial growth factor receptor 2 inhibitor"
+}
+],
+"P23458": [
+{
+"drug": "RUXOLITINIB PHOSPHATE",
+"molecule": "CHEMBL1795071",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "ABROCITINIB",
+"molecule": "CHEMBL3655081",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "FILGOTINIB",
+"molecule": "CHEMBL3301607",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "MOMELOTINIB",
+"molecule": "CHEMBL1078178",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "BARICITINIB",
+"molecule": "CHEMBL2105759",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "FILGOTINIB MALEATE",
+"molecule": "CHEMBL4298167",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "UPADACITINIB HEMIHYDRATE",
+"molecule": "CHEMBL5315119",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "DEURUXOLITINIB PHOSPHATE",
+"molecule": "CHEMBL4594382",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+},
+{
+"drug": "MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE",
+"molecule": "CHEMBL6068336",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK1 inhibitor"
+}
+],
+"O60674": [
+{
+"drug": "RUXOLITINIB PHOSPHATE",
+"molecule": "CHEMBL1795071",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "MOMELOTINIB",
+"molecule": "CHEMBL1078178",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "BARICITINIB",
+"molecule": "CHEMBL2105759",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "FEDRATINIB",
+"molecule": "CHEMBL1287853",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "PACRITINIB",
+"molecule": "CHEMBL2035187",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "FEDRATINIB HYDROCHLORIDE",
+"molecule": "CHEMBL4297216",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "PACRITINIB CITRATE",
+"molecule": "CHEMBL5095049",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "PACRITINIB CITRATE",
+"molecule": "CHEMBL5095049",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "FILGOTINIB",
+"molecule": "CHEMBL3301607",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "FILGOTINIB MALEATE",
+"molecule": "CHEMBL4298167",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "UPADACITINIB HEMIHYDRATE",
+"molecule": "CHEMBL5315119",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "DEURUXOLITINIB PHOSPHATE",
+"molecule": "CHEMBL4594382",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE",
+"molecule": "CHEMBL6068336",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+},
+{
+"drug": "MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE",
+"molecule": "CHEMBL6068336",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase JAK2 inhibitor"
+}
+],
+"P32245": [
+{
+"drug": "SETMELANOTIDE",
+"molecule": "CHEMBL3301624",
+"action": "AGONIST",
+"mechanism": "Melanocortin receptor 4 agonist"
+},
+{
+"drug": "BREMELANOTIDE",
+"molecule": "CHEMBL2070241",
+"action": "AGONIST",
+"mechanism": "Melanocortin receptor 4 agonist"
+},
+{
+"drug": "BREMELANOTIDE ACETATE",
+"molecule": "CHEMBL4297533",
+"action": "AGONIST",
+"mechanism": "Melanocortin receptor 4 agonist"
+},
+{
+"drug": "SETMELANOTIDE ACETATE",
+"molecule": "CHEMBL4650273",
+"action": "AGONIST",
+"mechanism": "Melanocortin receptor 4 agonist"
+}
+],
+"P09874": [
+{
+"drug": "TALAZOPARIB",
+"molecule": "CHEMBL3137320",
+"action": "INHIBITOR",
+"mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+},
+{
+"drug": "TALAZOPARIB TOSYLATE",
+"molecule": "CHEMBL3137318",
+"action": "INHIBITOR",
+"mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+},
+{
+"drug": "NIRAPARIB",
+"molecule": "CHEMBL1094636",
+"action": "INHIBITOR",
+"mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+},
+{
+"drug": "NIRAPARIB TOSYLATE MONOHYDRATE",
+"molecule": "CHEMBL3989922",
+"action": "INHIBITOR",
+"mechanism": "Poly [ADP-ribose] polymerase-1 inhibitor"
+}
+],
+"P01730": [
+{
+"drug": "IBALIZUMAB",
+"molecule": "CHEMBL1743029",
+"action": "INHIBITOR",
+"mechanism": "T-cell surface antigen CD4 inhibitor"
+}
+],
+"P42345": [
+{
+"drug": "PERHEXILINE MALEATE",
+"molecule": "CHEMBL1334033",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase mTOR inhibitor"
+}
+],
+"P01579": [
+{
+"drug": "EMAPALUMAB",
+"molecule": "CHEMBL3989977",
+"action": "INHIBITOR",
+"mechanism": "Interferon gamma inhibitor"
+}
+],
+"P02751": [
+{
+"drug": "OCRIPLASMIN",
+"molecule": "CHEMBL2095222",
+"action": "PROTEOLYTIC ENZYME",
+"mechanism": "Fibronectin proteolytic enzyme"
+}
+],
+"P35225": [
+{
+"drug": "LEBRIKIZUMAB",
+"molecule": "CHEMBL1743035",
+"action": "INHIBITOR",
+"mechanism": "Interleukin-13 inhibitor"
+},
+{
+"drug": "TRALOKINUMAB",
+"molecule": "CHEMBL1743081",
+"action": "INHIBITOR",
+"mechanism": "Interleukin-13 inhibitor"
+},
+{
+"drug": "LEBRIKIZUMAB",
+"molecule": "CHEMBL1743035",
+"action": "INHIBITOR",
+"mechanism": "Interleukin-13 inhibitor"
+}
+],
+"P24394": [
+{
+"drug": "DUPILUMAB",
+"molecule": "CHEMBL2108675",
+"action": "ANTAGONIST",
+"mechanism": "Interleukin-4 receptor subunit alpha antagonist"
+}
+],
+"P29597": [
+{
+"drug": "DEUCRAVACITINIB",
+"molecule": "CHEMBL4435170",
+"action": "NEGATIVE ALLOSTERIC MODULATOR",
+"mechanism": "Tyrosine-protein kinase TYK2 negative allosteric modulator"
+},
+{
+"drug": "FILGOTINIB",
+"molecule": "CHEMBL3301607",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase TYK2 inhibitor"
+},
+{
+"drug": "FILGOTINIB MALEATE",
+"molecule": "CHEMBL4298167",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase TYK2 inhibitor"
+},
+{
+"drug": "UPADACITINIB HEMIHYDRATE",
+"molecule": "CHEMBL5315119",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase TYK2 inhibitor"
+},
+{
+"drug": "DEURUXOLITINIB PHOSPHATE",
+"molecule": "CHEMBL4594382",
+"action": "INHIBITOR",
+"mechanism": "Tyrosine-protein kinase TYK2 inhibitor"
+}
+],
+"P51617": [
+{
+"drug": "PACRITINIB CITRATE",
+"molecule": "CHEMBL5095049",
+"action": "INHIBITOR",
+"mechanism": "Interleukin-1 receptor-associated kinase 1 inhibitor"
+}
+],
+"P42336": [
+{
+"drug": "ALPELISIB",
+"molecule": "CHEMBL2396661",
+"action": "INHIBITOR",
+"mechanism": "PI3-kinase p110-alpha subunit inhibitor"
+},
+{
+"drug": "COPANLISIB HYDROCHLORIDE",
+"molecule": "CHEMBL3545068",
+"action": "INHIBITOR",
+"mechanism": "PI3-kinase p110-alpha subunit inhibitor"
+},
+{
+"drug": "COPANLISIB",
+"molecule": "CHEMBL3218576",
+"action": "INHIBITOR",
+"mechanism": "PI3-kinase p110-alpha subunit inhibitor"
+},
+{
+"drug": "INAVOLISIB",
+"molecule": "CHEMBL4650215",
+"action": "INHIBITOR",
+"mechanism": "PI3-kinase p110-alpha subunit inhibitor"
+}
+],
+"P15056": [
+{
+"drug": "DABRAFENIB MESYLATE",
+"molecule": "CHEMBL2105729",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase B-raf inhibitor"
+},
+{
+"drug": "REGORAFENIB",
+"molecule": "CHEMBL1946170",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase B-raf inhibitor"
+},
+{
+"drug": "SORAFENIB TOSYLATE",
+"molecule": "CHEMBL1200485",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase B-raf inhibitor"
+},
+{
+"drug": "VEMURAFENIB",
+"molecule": "CHEMBL1229517",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase B-raf inhibitor"
+},
+{
+"drug": "ENCORAFENIB",
+"molecule": "CHEMBL3301612",
+"action": "INHIBITOR",
+"mechanism": "Serine/threonine-protein kinase B-raf inhibitor"
+}
+],
+"P10415": [
+{
+"drug": "VENETOCLAX",
+"molecule": "CHEMBL3137309",
+"action": "INHIBITOR",
+"mechanism": "Apoptosis regulator Bcl-2 inhibitor"
+}
+],
+"P49674": [
+{
+"drug": "UMBRALISIB TOSYLATE",
+"molecule": "CHEMBL3989869",
+"action": "INHIBITOR",
+"mechanism": "Casein kinase I epsilon inhibitor"
+}
+],
+"Q9NYJ7": [
+{
+"drug": "TARLATAMAB",
+"molecule": "CHEMBL5095292",
+"action": "BINDING AGENT",
+"mechanism": "Delta-like protein 3 binding agent"
+}
+],
+"Q99835": [
+{
+"drug": "VISMODEGIB",
+"molecule": "CHEMBL473417",
+"action": "INHIBITOR",
+"mechanism": "Smoothened homolog inhibitor"
+},
+{
+"drug": "SONIDEGIB PHOSPHATE",
+"molecule": "CHEMBL3137317",
+"action": "INHIBITOR",
+"mechanism": "Smoothened homolog inhibitor"
+},
+{
+"drug": "GLASDEGIB",
+"molecule": "CHEMBL2043437",
+"action": "ANTAGONIST",
+"mechanism": "Smoothened homolog antagonist"
+},
+{
+"drug": "GLASDEGIB MALEATE",
+"molecule": "CHEMBL4297534",
+"action": "ANTAGONIST",
+"mechanism": "Smoothened homolog antagonist"
+}
+],
+"P48357": [
+{
+"drug": "METRELEPTIN",
+"molecule": "CHEMBL2107857",
+"action": "AGONIST",
+"mechanism": "Leptin receptor agonist"
+}
+],
+"P0DP23": [
+{
+"drug": "BENZIODARONE",
+"molecule": "CHEMBL232201",
+"action": "INHIBITOR",
+"mechanism": "Calmodulin inhibitor"
+},
+{
+"drug": "PRENYLAMINE",
+"molecule": "CHEMBL24072",
+"action": "INHIBITOR",
+"mechanism": "Calmodulin inhibitor"
+}
+]
+}
+}

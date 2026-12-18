@@ -1,0 +1,194 @@
+{
+ "signor_aml": [
+  {
+   "source": "JAK2",
+   "target": "JAK2",
+   "n_up": 9,
+   "n_down": 4,
+   "resolved": 1
+  },
+  {
+   "source": "BCR-ABL",
+   "target": "GRB2",
+   "n_up": 2,
+   "n_down": 4,
+   "resolved": -1
+  }
+ ],
+ "signor_crc": [
+  {
+   "source": "ERBB2",
+   "target": "ERBB2",
+   "n_up": 8,
+   "n_down": 1,
+   "resolved": 1
+  }
+ ],
+ "signor_fapins": [
+  {
+   "source": "PDPK1",
+   "target": "PDPK1",
+   "n_up": 2,
+   "n_down": 1,
+   "resolved": 1
+  }
+ ],
+ "signor_g2-m_trans": [
+  {
+   "source": "ABL1",
+   "target": "RAD51",
+   "n_up": 4,
+   "n_down": 1,
+   "resolved": 1
+  }
+ ],
+ "signor_gbm": [
+  {
+   "source": "PDPK1",
+   "target": "PDPK1",
+   "n_up": 2,
+   "n_down": 1,
+   "resolved": 1
+  }
+ ],
+ "signor_gpcr_crc": [
+  {
+   "source": "ERBB2",
+   "target": "ERBB2",
+   "n_up": 8,
+   "n_down": 1,
+   "resolved": 1
+  }
+ ],
+ "signor_kbm": [
+  {
+   "source": "ACAT1",
+   "target": "acetyl-CoA(4-)",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  }
+ ],
+ "signor_m1m2": [
+  {
+   "source": "STAT6",
+   "target": "PPARG",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  }
+ ],
+ "signor_nfkbnc": [
+  {
+   "source": "TRAF2",
+   "target": "MAP3K14",
+   "n_up": 1,
+   "n_down": 2,
+   "resolved": -1
+  }
+ ],
+ "signor_notch_myogenesis": [
+  {
+   "source": "PAX7",
+   "target": "MYOD1",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  }
+ ],
+ "signor_p38_myogenesis": [
+  {
+   "source": "MAPK14",
+   "target": "AKT2",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  },
+  {
+   "source": "MAPK14",
+   "target": "EZH2",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  }
+ ],
+ "signor_rms": [
+  {
+   "source": "AKT",
+   "target": "CDKN1A",
+   "n_up": 2,
+   "n_down": 1,
+   "resolved": 1
+  },
+  {
+   "source": "PAX7",
+   "target": "MYOD1",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  }
+ ],
+ "signor_sapk-jnk": [
+  {
+   "source": "MAPK8",
+   "target": "BCL2L11",
+   "n_up": 4,
+   "n_down": 3,
+   "resolved": 1
+  }
+ ],
+ "signor_tca": [
+  {
+   "source": "PTPRC",
+   "target": "LCK",
+   "n_up": 2,
+   "n_down": 1,
+   "resolved": 1
+  }
+ ],
+ "signor_ti": [
+  {
+   "source": "TFIIH",
+   "target": "POLR2A",
+   "n_up": 23,
+   "n_down": 23,
+   "resolved": 0
+  }
+ ],
+ "signor_upr": [
+  {
+   "source": "MAPK8",
+   "target": "BCL2",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  }
+ ],
+ "signor_aml-bcrabl": [
+  {
+   "source": "BCR-ABL",
+   "target": "GRB2",
+   "n_up": 2,
+   "n_down": 4,
+   "resolved": -1
+  }
+ ],
+ "signor_aml-fusionproteins": [
+  {
+   "source": "JAK2",
+   "target": "JAK2",
+   "n_up": 9,
+   "n_down": 4,
+   "resolved": 1
+  }
+ ],
+ "signor_aml_tf": [
+  {
+   "source": "EGR2",
+   "target": "NAB2",
+   "n_up": 1,
+   "n_down": 1,
+   "resolved": 0
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "ReservoirRx: Feedback Cycles and Memory in Biological Networks"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/mehmetazizyirik/ReservoirRx"
+authors:
+  - family-names: Yirik
+    given-names: Mehmet Aziz
+    affiliation: "Bahçeşehir University, Faculty of Pharmacy"
+keywords:
+  - reservoir computing
+  - echo state network
+  - network biology
+  - connectome
+  - gene regulatory network

@@ -1,0 +1,948 @@
+{
+ "rows": [
+  {
+   "name": "biomodel_glycolysis_yeast",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.799566779000188,
+   "ratio_sr": 0.5102764292824551,
+   "cyc_frac": 0.375,
+   "scc_frac": 0.375,
+   "reciprocity": 0.06451612903225806,
+   "density": 0.11328125
+  },
+  {
+   "name": "biomodel_mapk_kholodenko",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 1.029176440671328,
+   "ratio_sr": 0.9134403691794779,
+   "cyc_frac": 0.6875,
+   "scc_frac": 0.6875,
+   "reciprocity": 0.06896551724137931,
+   "density": 0.11328125
+  },
+  {
+   "name": "biomodel_nfkb_proctor",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 1.0581466490491644,
+   "ratio_sr": 0.6743850569031025,
+   "cyc_frac": 0.75,
+   "scc_frac": 0.3125,
+   "reciprocity": 0.6350806451612903,
+   "density": 0.12109375
+  },
+  {
+   "name": "biomodel_egfr_signaling",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 1.271937372050019,
+   "ratio_sr": 1.54347954988508,
+   "cyc_frac": 0.59375,
+   "scc_frac": 0.1875,
+   "reciprocity": 0.45454545454545453,
+   "density": 0.0859375
+  },
+  {
+   "name": "biomodel_egfr_signaling",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 1.3348999895488016,
+   "ratio_sr": 1.0049062240918725,
+   "cyc_frac": 0.71875,
+   "scc_frac": 0.40625,
+   "reciprocity": 0.4583333333333333,
+   "density": 0.046875
+  },
+  {
+   "name": "kegg_mapk_human",
+   "domain": "signaling",
+   "n": 16,
+   "ratio": 0.5097060485932337,
+   "ratio_sr": -0.402507027487989,
+   "cyc_frac": 0.25,
+   "scc_frac": 0.25,
+   "reciprocity": 0.0,
+   "density": 0.0859375
+  },
+  {
+   "name": "kegg_mapk_human",
+   "domain": "signaling",
+   "n": 32,
+   "ratio": 0.5113105142969195,
+   "ratio_sr": 0.6046023315366935,
+   "cyc_frac": 0.125,
+   "scc_frac": 0.125,
+   "reciprocity": 0.0,
+   "density": 0.04345703125
+  },
+  {
+   "name": "kegg_mapk_human",
+   "domain": "signaling",
+   "n": 64,
+   "ratio": 0.6398706567948275,
+   "ratio_sr": 0.7436407115092812,
+   "cyc_frac": 0.125,
+   "scc_frac": 0.0625,
+   "reciprocity": 0.0,
+   "density": 0.024169921875
+  },
+  {
+   "name": "kegg_wnt_human",
+   "domain": "signaling",
+   "n": 16,
+   "ratio": 0.29140423987015296,
+   "ratio_sr": -0.44681316590017456,
+   "cyc_frac": 0.1875,
+   "scc_frac": 0.1875,
+   "reciprocity": 0.0,
+   "density": 0.083984375
+  },
+  {
+   "name": "kegg_wnt_human",
+   "domain": "signaling",
+   "n": 32,
+   "ratio": 0.4290019446334556,
+   "ratio_sr": -0.04503597145523635,
+   "cyc_frac": 0.09375,
+   "scc_frac": 0.09375,
+   "reciprocity": 0.0,
+   "density": 0.041015625
+  },
+  {
+   "name": "kegg_wnt_human",
+   "domain": "signaling",
+   "n": 64,
+   "ratio": 0.6975518034177293,
+   "ratio_sr": 0.9451644533937517,
+   "cyc_frac": 0.09375,
+   "scc_frac": 0.046875,
+   "reciprocity": 0.0,
+   "density": 0.020263671875
+  },
+  {
+   "name": "kegg_mtor",
+   "domain": "signaling",
+   "n": 16,
+   "ratio": 2.6026928542110404,
+   "ratio_sr": NaN,
+   "cyc_frac": 0.375,
+   "scc_frac": 0.375,
+   "reciprocity": 0.0,
+   "density": 0.06640625
+  },
+  {
+   "name": "kegg_mtor",
+   "domain": "signaling",
+   "n": 32,
+   "ratio": 0.707469410548762,
+   "ratio_sr": 0.7444802141578288,
+   "cyc_frac": 0.34375,
+   "scc_frac": 0.34375,
+   "reciprocity": 0.0,
+   "density": 0.0361328125
+  },
+  {
+   "name": "kegg_apoptosis",
+   "domain": "signaling",
+   "n": 16,
+   "ratio": 0.8373850109581183,
+   "ratio_sr": 0.4554015428679692,
+   "cyc_frac": 0.5,
+   "scc_frac": 0.5,
+   "reciprocity": 0.0,
+   "density": 0.09375
+  },
+  {
+   "name": "kegg_apoptosis",
+   "domain": "signaling",
+   "n": 32,
+   "ratio": 0.7219765305657689,
+   "ratio_sr": 0.9636694745808297,
+   "cyc_frac": 0.25,
+   "scc_frac": 0.25,
+   "reciprocity": 0.0,
+   "density": 0.0576171875
+  },
+  {
+   "name": "kegg_apoptosis",
+   "domain": "signaling",
+   "n": 64,
+   "ratio": 0.638333684805114,
+   "ratio_sr": 0.5251490528924647,
+   "cyc_frac": 0.125,
+   "scc_frac": 0.125,
+   "reciprocity": 0.0,
+   "density": 0.027587890625
+  },
+  {
+   "name": "kegg_ecoli_glycolysis",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.80352410687761,
+   "ratio_sr": 0.7486303130750137,
+   "cyc_frac": 0.5,
+   "scc_frac": 0.3125,
+   "reciprocity": 0.26666666666666666,
+   "density": 0.1171875
+  },
+  {
+   "name": "kegg_ecoli_tca",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.7670466255428405,
+   "ratio_sr": 0.7025583233253812,
+   "cyc_frac": 0.0625,
+   "scc_frac": 0.0625,
+   "reciprocity": 0.0,
+   "density": 0.1171875
+  },
+  {
+   "name": "regulondb_full",
+   "domain": "grn",
+   "n": 16,
+   "ratio": 0.02093469152259969,
+   "ratio_sr": -0.10678328756610583,
+   "cyc_frac": 0.1875,
+   "scc_frac": 0.0625,
+   "reciprocity": 0.0,
+   "density": 0.099609375
+  },
+  {
+   "name": "regulondb_full",
+   "domain": "grn",
+   "n": 32,
+   "ratio": 0.1492502735715282,
+   "ratio_sr": -0.030183001705673475,
+   "cyc_frac": 0.140625,
+   "scc_frac": 0.03125,
+   "reciprocity": 0.0,
+   "density": 0.0517578125
+  },
+  {
+   "name": "regulondb_full",
+   "domain": "grn",
+   "n": 64,
+   "ratio": 0.3455252133720589,
+   "ratio_sr": 0.08092003423078811,
+   "cyc_frac": 0.1171875,
+   "scc_frac": 0.015625,
+   "reciprocity": 0.0,
+   "density": 0.0213623046875
+  },
+  {
+   "name": "regulondb_full",
+   "domain": "grn",
+   "n": 128,
+   "ratio": 0.5180511614789762,
+   "ratio_sr": 0.5040190800248923,
+   "cyc_frac": 0.11328125,
+   "scc_frac": 0.0078125,
+   "reciprocity": 0.0,
+   "density": 0.0113525390625
+  },
+  {
+   "name": "macaque_brain",
+   "domain": "brain",
+   "n": 16,
+   "ratio": 0.8820238820357734,
+   "ratio_sr": 1.0667569607606384,
+   "cyc_frac": 0.9375,
+   "scc_frac": 0.9375,
+   "reciprocity": 0.5899802241265656,
+   "density": 0.32421875
+  },
+  {
+   "name": "macaque_brain",
+   "domain": "brain",
+   "n": 32,
+   "ratio": 0.9247075167450246,
+   "ratio_sr": 0.7891421171805371,
+   "cyc_frac": 0.96875,
+   "scc_frac": 0.96875,
+   "reciprocity": 0.5580990503591123,
+   "density": 0.28515625
+  },
+  {
+   "name": "macaque_brain",
+   "domain": "brain",
+   "n": 64,
+   "ratio": 0.7973278988270716,
+   "ratio_sr": 0.8544761867468635,
+   "cyc_frac": 0.984375,
+   "scc_frac": 0.984375,
+   "reciprocity": 0.5372935900817726,
+   "density": 0.197509765625
+  },
+  {
+   "name": "macaque_brain",
+   "domain": "brain",
+   "n": 128,
+   "ratio": 0.8425446908240469,
+   "ratio_sr": 0.9341886626937069,
+   "cyc_frac": 0.9921875,
+   "scc_frac": 0.9921875,
+   "reciprocity": 0.5114295927668924,
+   "density": 0.13043212890625
+  },
+  {
+   "name": "mouse_brain",
+   "domain": "brain",
+   "n": 16,
+   "ratio": 0.9824753471956,
+   "ratio_sr": 0.9698744181733333,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.6907232381343744,
+   "density": 0.5546875
+  },
+  {
+   "name": "mouse_brain",
+   "domain": "brain",
+   "n": 32,
+   "ratio": 1.0116976638086503,
+   "ratio_sr": 0.8657090662250648,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.7164466113500091,
+   "density": 0.6103515625
+  },
+  {
+   "name": "mouse_brain",
+   "domain": "brain",
+   "n": 64,
+   "ratio": 0.894059956210964,
+   "ratio_sr": 0.9220784218527294,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.6997395767601067,
+   "density": 0.5869140625
+  },
+  {
+   "name": "fly_brain",
+   "domain": "brain",
+   "n": 16,
+   "ratio": 0.9703729860547411,
+   "ratio_sr": 1.0080338904897375,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.9275091634954358,
+   "density": 0.82421875
+  },
+  {
+   "name": "fly_brain",
+   "domain": "brain",
+   "n": 32,
+   "ratio": 1.0393919570307273,
+   "ratio_sr": 1.0978451677019574,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.9276584793983931,
+   "density": 0.83447265625
+  },
+  {
+   "name": "rat_brain",
+   "domain": "brain",
+   "n": 16,
+   "ratio": 1.0571387295936656,
+   "ratio_sr": 0.9768598244414375,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.721473770157175,
+   "density": 0.552734375
+  },
+  {
+   "name": "rat_brain",
+   "domain": "brain",
+   "n": 32,
+   "ratio": 0.9593505794733665,
+   "ratio_sr": 1.0567669758720324,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.7078284547311096,
+   "density": 0.51904296875
+  },
+  {
+   "name": "rat_brain",
+   "domain": "brain",
+   "n": 64,
+   "ratio": 0.9366157893112219,
+   "ratio_sr": 0.8902940823132109,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.6708439930495445,
+   "density": 0.3992919921875
+  },
+  {
+   "name": "human_brain",
+   "domain": "brain",
+   "n": 16,
+   "ratio": 0.9475712475817359,
+   "ratio_sr": 0.9771629385050009,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 1.0,
+   "density": 0.30859375
+  },
+  {
+   "name": "human_brain",
+   "domain": "brain",
+   "n": 32,
+   "ratio": 0.7917533535077164,
+   "ratio_sr": 0.6052977935176833,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 1.0,
+   "density": 0.232421875
+  },
+  {
+   "name": "human_brain",
+   "domain": "brain",
+   "n": 64,
+   "ratio": 0.7336250864929351,
+   "ratio_sr": 0.9046302806478408,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 1.0,
+   "density": 0.182861328125
+  },
+  {
+   "name": "human_brain",
+   "domain": "brain",
+   "n": 128,
+   "ratio": 0.6710738738859346,
+   "ratio_sr": 0.6527216419632061,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 1.0,
+   "density": 0.0948486328125
+  },
+  {
+   "name": "trrust_human",
+   "domain": "grn",
+   "n": 16,
+   "ratio": 0.20313918981082085,
+   "ratio_sr": -0.09446274082800304,
+   "cyc_frac": 0.25,
+   "scc_frac": 0.25,
+   "reciprocity": 0.08120300751879699,
+   "density": 0.140625
+  },
+  {
+   "name": "trrust_human",
+   "domain": "grn",
+   "n": 32,
+   "ratio": 0.3214690614924626,
+   "ratio_sr": 0.0029037767049168673,
+   "cyc_frac": 0.171875,
+   "scc_frac": 0.171875,
+   "reciprocity": 0.05204216073781291,
+   "density": 0.0810546875
+  },
+  {
+   "name": "trrust_human",
+   "domain": "grn",
+   "n": 64,
+   "ratio": 0.36587965038900894,
+   "ratio_sr": 0.19663912724091046,
+   "cyc_frac": 0.1171875,
+   "scc_frac": 0.09375,
+   "reciprocity": 0.039221647917300095,
+   "density": 0.03076171875
+  },
+  {
+   "name": "trrust_human",
+   "domain": "grn",
+   "n": 128,
+   "ratio": 0.44733613546737483,
+   "ratio_sr": 0.4548858706703109,
+   "cyc_frac": 0.09765625,
+   "scc_frac": 0.09765625,
+   "reciprocity": 0.04600652425549827,
+   "density": 0.01654052734375
+  },
+  {
+   "name": "trrust_mouse",
+   "domain": "grn",
+   "n": 16,
+   "ratio": 0.24422489331536087,
+   "ratio_sr": -0.058866083143567074,
+   "cyc_frac": 0.25,
+   "scc_frac": 0.125,
+   "reciprocity": 0.03125,
+   "density": 0.11328125
+  },
+  {
+   "name": "trrust_mouse",
+   "domain": "grn",
+   "n": 32,
+   "ratio": 0.32290834965009624,
+   "ratio_sr": 0.06489786378399776,
+   "cyc_frac": 0.140625,
+   "scc_frac": 0.109375,
+   "reciprocity": 0.025,
+   "density": 0.052734375
+  },
+  {
+   "name": "trrust_mouse",
+   "domain": "grn",
+   "n": 64,
+   "ratio": 0.4000776423448577,
+   "ratio_sr": 0.48004801576839884,
+   "cyc_frac": 0.171875,
+   "scc_frac": 0.1640625,
+   "reciprocity": 0.051634233474604475,
+   "density": 0.034423828125
+  },
+  {
+   "name": "trrust_mouse",
+   "domain": "grn",
+   "n": 128,
+   "ratio": 0.5311971781496969,
+   "ratio_sr": 0.3972945600868526,
+   "cyc_frac": 0.19921875,
+   "scc_frac": 0.1875,
+   "reciprocity": 0.046526893897635827,
+   "density": 0.024627685546875
+  },
+  {
+   "name": "schoeberl2002_egf_mapk",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 1.153425329344576,
+   "ratio_sr": 1.0883416513615587,
+   "cyc_frac": 0.875,
+   "scc_frac": 0.875,
+   "reciprocity": 0.24014336917562723,
+   "density": 0.11328125
+  },
+  {
+   "name": "schoeberl2002_egf_mapk",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 1.114672224948763,
+   "ratio_sr": 1.0088739580780481,
+   "cyc_frac": 0.765625,
+   "scc_frac": 0.765625,
+   "reciprocity": 0.18935574229691876,
+   "density": 0.0576171875
+  },
+  {
+   "name": "schoeberl2002_egf_mapk",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 1.008097297419799,
+   "ratio_sr": 0.9946813210686769,
+   "cyc_frac": 0.859375,
+   "scc_frac": 0.859375,
+   "reciprocity": 0.15,
+   "density": 0.0380859375
+  },
+  {
+   "name": "birtwistle2007_erbb",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.34663814857997166,
+   "ratio_sr": -0.06075566827463533,
+   "cyc_frac": 0.3125,
+   "scc_frac": 0.25,
+   "reciprocity": 0.16931637519872816,
+   "density": 0.130859375
+  },
+  {
+   "name": "birtwistle2007_erbb",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 0.5935830845764748,
+   "ratio_sr": 0.8921965146071799,
+   "cyc_frac": 0.390625,
+   "scc_frac": 0.34375,
+   "reciprocity": 0.1524767801857585,
+   "density": 0.09130859375
+  },
+  {
+   "name": "birtwistle2007_erbb",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 0.5965464205897729,
+   "ratio_sr": 0.5079749437584298,
+   "cyc_frac": 0.4453125,
+   "scc_frac": 0.421875,
+   "reciprocity": 0.15544145776703916,
+   "density": 0.052734375
+  },
+  {
+   "name": "levchenko2000_mapk_scaffold",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.9284017288319905,
+   "ratio_sr": 0.959651233456347,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.9496503496503497,
+   "density": 0.2265625
+  },
+  {
+   "name": "levchenko2000_mapk_scaffold",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 0.8369265806236861,
+   "ratio_sr": 0.8177552494075236,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.9360924169360394,
+   "density": 0.138671875
+  },
+  {
+   "name": "levchenko2000_mapk_scaffold",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 0.888341726829666,
+   "ratio_sr": 0.9358197919446218,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 0.9410333642261353,
+   "density": 0.096923828125
+  },
+  {
+   "name": "sasagawa2005_mapk",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.7829915711864931,
+   "ratio_sr": 0.4414577216231436,
+   "cyc_frac": 0.71875,
+   "scc_frac": 0.5625,
+   "reciprocity": 0.21052631578947367,
+   "density": 0.12890625
+  },
+  {
+   "name": "sasagawa2005_mapk",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 0.8106251111815322,
+   "ratio_sr": 0.9282830914271281,
+   "cyc_frac": 0.71875,
+   "scc_frac": 0.515625,
+   "reciprocity": 0.16375598086124402,
+   "density": 0.08447265625
+  },
+  {
+   "name": "sasagawa2005_mapk",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 0.9120898893203242,
+   "ratio_sr": 0.9788277097318097,
+   "cyc_frac": 0.7890625,
+   "scc_frac": 0.6328125,
+   "reciprocity": 0.24234042553191487,
+   "density": 0.047607421875
+  },
+  {
+   "name": "singh2006_il6",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 1.2833393720523911,
+   "ratio_sr": 1.5258871399937044,
+   "cyc_frac": 0.71875,
+   "scc_frac": 0.6875,
+   "reciprocity": 0.2403846153846154,
+   "density": 0.09765625
+  },
+  {
+   "name": "singh2006_il6",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 1.2200154834780046,
+   "ratio_sr": 1.0610113076762897,
+   "cyc_frac": 0.859375,
+   "scc_frac": 0.859375,
+   "reciprocity": 0.26666666666666666,
+   "density": 0.056640625
+  },
+  {
+   "name": "singh2006_il6",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 1.135556134589022,
+   "ratio_sr": 1.0817091303300643,
+   "cyc_frac": 0.828125,
+   "scc_frac": 0.828125,
+   "reciprocity": 0.27586206896551724,
+   "density": 0.0283203125
+  },
+  {
+   "name": "calzone2007",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.8317726685411514,
+   "ratio_sr": 1.02644215659378,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 1.0,
+   "density": 0.28125
+  },
+  {
+   "name": "calzone2007",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 0.7589598097976183,
+   "ratio_sr": 0.6856644884316265,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 1.0,
+   "density": 0.1630859375
+  },
+  {
+   "name": "calzone2007",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 0.7611512196306031,
+   "ratio_sr": 0.8903292005564206,
+   "cyc_frac": 1.0,
+   "scc_frac": 1.0,
+   "reciprocity": 1.0,
+   "density": 0.1181640625
+  },
+  {
+   "name": "bigg_iJO1366_ecoli",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.5288861017455196,
+   "ratio_sr": -0.08429899748722162,
+   "cyc_frac": 0.53125,
+   "scc_frac": 0.53125,
+   "reciprocity": 0.21215880893300249,
+   "density": 0.146484375
+  },
+  {
+   "name": "bigg_iJO1366_ecoli",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 0.41974859318253427,
+   "ratio_sr": 0.1526609925114509,
+   "cyc_frac": 0.359375,
+   "scc_frac": 0.359375,
+   "reciprocity": 0.1784068466096116,
+   "density": 0.06298828125
+  },
+  {
+   "name": "bigg_iJO1366_ecoli",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 0.5630867601320702,
+   "ratio_sr": 0.4819432047109571,
+   "cyc_frac": 0.671875,
+   "scc_frac": 0.671875,
+   "reciprocity": 0.20353349673202614,
+   "density": 0.056396484375
+  },
+  {
+   "name": "bigg_iJO1366_ecoli",
+   "domain": "crn",
+   "n": 128,
+   "ratio": 0.509663867919018,
+   "ratio_sr": 0.40964470916436,
+   "cyc_frac": 0.64453125,
+   "scc_frac": 0.64453125,
+   "reciprocity": 0.16643054747026187,
+   "density": 0.02410888671875
+  },
+  {
+   "name": "bigg_iMM904_yeast",
+   "domain": "crn",
+   "n": 16,
+   "ratio": 0.6779437962017003,
+   "ratio_sr": 0.2053525799931282,
+   "cyc_frac": 0.5625,
+   "scc_frac": 0.5625,
+   "reciprocity": 0.28498985801217036,
+   "density": 0.138671875
+  },
+  {
+   "name": "bigg_iMM904_yeast",
+   "domain": "crn",
+   "n": 32,
+   "ratio": 0.5896406259927711,
+   "ratio_sr": 0.8681643410811665,
+   "cyc_frac": 0.59375,
+   "scc_frac": 0.59375,
+   "reciprocity": 0.20689245395127748,
+   "density": 0.087890625
+  },
+  {
+   "name": "bigg_iMM904_yeast",
+   "domain": "crn",
+   "n": 64,
+   "ratio": 0.5606602227398892,
+   "ratio_sr": 0.4885419562540109,
+   "cyc_frac": 0.5625,
+   "scc_frac": 0.5625,
+   "reciprocity": 0.2037735849056604,
+   "density": 0.0472412109375
+  },
+  {
+   "name": "bigg_iMM904_yeast",
+   "domain": "crn",
+   "n": 128,
+   "ratio": 0.5644139186162077,
+   "ratio_sr": 0.575596881294672,
+   "cyc_frac": 0.73046875,
+   "scc_frac": 0.73046875,
+   "reciprocity": 0.18780940594059406,
+   "density": 0.032745361328125
+  }
+ ],
+ "by_size": {
+  "16": {
+   "n_networks": 26,
+   "cyc_frac": {
+    "rho": 0.6468233129902836,
+    "p": 0.0003558912115254817,
+    "partial_given_density": [
+     0.8429116695605129,
+     1.2379415401716042e-07
+    ]
+   },
+   "scc_frac": {
+    "rho": 0.5364502270983266,
+    "p": 0.004725229750483071,
+    "partial_given_density": [
+     0.6967572963988533,
+     0.00010904400379930075
+    ]
+   },
+   "reciprocity": {
+    "rho": 0.44892501469999246,
+    "p": 0.021420269456838746,
+    "partial_given_density": [
+     0.6625811395081017,
+     0.00030762517931819865
+    ]
+   },
+   "density": {
+    "rho": 0.02295311460788783,
+    "p": 0.9113811167222308,
+    "partial_given_density": null
+   }
+  },
+  "32": {
+   "n_networks": 21,
+   "cyc_frac": {
+    "rho": 0.7466868116331928,
+    "p": 0.0001009959683700396,
+    "partial_given_density": [
+     0.8075907627811286,
+     1.667482199107376e-05
+    ]
+   },
+   "scc_frac": {
+    "rho": 0.7273833275859909,
+    "p": 0.00018669084618352556,
+    "partial_given_density": [
+     0.7661671389752901,
+     8.187742229514284e-05
+    ]
+   },
+   "reciprocity": {
+    "rho": 0.6322476542832784,
+    "p": 0.00210412229319586,
+    "partial_given_density": [
+     0.5830511448429625,
+     0.006971561548317535
+    ]
+   },
+   "density": {
+    "rho": 0.37999352442588397,
+    "p": 0.08929293433478391,
+    "partial_given_density": null
+   }
+  },
+  "64": {
+   "n_networks": 18,
+   "cyc_frac": {
+    "rho": 0.6858489712284528,
+    "p": 0.0016764797279117045,
+    "partial_given_density": [
+     0.7371170748357716,
+     0.0007354448210080282
+    ]
+   },
+   "scc_frac": {
+    "rho": 0.6684409300127684,
+    "p": 0.002425188503109918,
+    "partial_given_density": [
+     0.7208166951098618,
+     0.0010958053180663405
+    ]
+   },
+   "reciprocity": {
+    "rho": 0.5490489040236667,
+    "p": 0.018281897434157913,
+    "partial_given_density": [
+     0.424451818876333,
+     0.0894800074036661
+    ]
+   },
+   "density": {
+    "rho": 0.4097007223942208,
+    "p": 0.09131835313137276,
+    "partial_given_density": null
+   }
+  },
+  "128": {
+   "n_networks": 7,
+   "cyc_frac": {
+    "rho": 0.8571428571428573,
+    "p": 0.01369732661532562,
+    "partial_given_density": [
+     0.2955974842767294,
+     0.5695181132622781
+    ]
+   },
+   "scc_frac": {
+    "rho": 0.7857142857142859,
+    "p": 0.03623846267982713,
+    "partial_given_density": [
+     -0.25945884301419053,
+     0.6195449762929585
+    ]
+   },
+   "reciprocity": {
+    "rho": 0.7857142857142859,
+    "p": 0.03623846267982713,
+    "partial_given_density": [
+     -0.25945884301419053,
+     0.6195449762929585
+    ]
+   },
+   "density": {
+    "rho": 0.8928571428571429,
+    "p": 0.006807187408935392,
+    "partial_given_density": null
+   }
+  }
+ },
+ "pooled": {
+  "cyc_frac": {
+   "rho": 0.6917798418540823,
+   "p": 1.712757688954695e-11,
+   "n_points": 72
+  },
+  "scc_frac": {
+   "rho": 0.6410656293539144,
+   "p": 1.3110194194741875e-09,
+   "n_points": 72
+  },
+  "reciprocity": {
+   "rho": 0.5561063677607518,
+   "p": 3.946711454681681e-07,
+   "n_points": 72
+  },
+  "density": {
+   "rho": 0.3053247882756409,
+   "p": 0.009106736374140348,
+   "n_points": 72
+  }
+ }
+}

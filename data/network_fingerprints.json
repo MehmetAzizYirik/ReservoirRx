@@ -1,0 +1,1307 @@
+{
+ "grn/athaliana_atrm.npz": {
+  "W": {
+   "shape": [
+    790,
+    790
+   ],
+   "nnz": 1431,
+   "sum": 571.0,
+   "md5": "eee09db985d961168a77efb082358328"
+  }
+ },
+ "grn/bsubtilis_subtiwiki.npz": {
+  "W": {
+   "shape": [
+    1810,
+    1810
+   ],
+   "nnz": 2783,
+   "sum": -843.0,
+   "md5": "3ef03dbeb95c2c281cf6a4692f991646"
+  }
+ },
+ "grn/bsubtilis_subtiwiki_withsigma.npz": {
+  "W": {
+   "shape": [
+    2567,
+    2567
+   ],
+   "nnz": 5268,
+   "sum": 1642.0,
+   "md5": "24df173eed955ffbda9f09527f15b4ef"
+  }
+ },
+ "grn/dmelanogaster_tflink_ss.npz": {
+  "W": {
+   "shape": [
+    378,
+    378
+   ],
+   "nnz": 698,
+   "sum": 698.0,
+   "md5": "57949fee81b24d793372bdcec06fb84d"
+  }
+ },
+ "grn/hsapiens_collectri.npz": {
+  "W": {
+   "shape": [
+    6916,
+    6916
+   ],
+   "nnz": 43062,
+   "sum": 27692.0,
+   "md5": "89cc418c6b9504af56598ce3716550b6"
+  }
+ },
+ "grn/mtuberculosis_chipseq_tfoe.npz": {
+  "W": {
+   "shape": [
+    799,
+    799
+   ],
+   "nnz": 972,
+   "sum": -276.0,
+   "md5": "f4ca271b76796cd6967e4904ff54de9e"
+  }
+ },
+ "grn/scerevisiae_yeastract.npz": {
+  "W": {
+   "shape": [
+    6180,
+    6180
+   ],
+   "nnz": 54564,
+   "sum": 22886.0,
+   "md5": "4e16bb498122e403ba83de9f08b2785a"
+  }
+ },
+ "brain/celegans_cook2019_herm_chem.npz": {
+  "W": {
+   "shape": [
+    302,
+    302
+   ],
+   "nnz": 3671,
+   "sum": 20848.0,
+   "md5": "3a07593b0fd01442c7d0fa7bec98a75c"
+  }
+ },
+ "brain/fly_larva_winding2023.npz": {
+  "W": {
+   "shape": [
+    2952,
+    2952
+   ],
+   "nnz": 110140,
+   "sum": 351828.0,
+   "md5": "d20a7642cc29e8d51785ea2c58358e77"
+  }
+ },
+ "brain/macaque_markov2014.npz": {
+  "W": {
+   "shape": [
+    29,
+    29
+   ],
+   "nnz": 536,
+   "sum": 14.682001,
+   "md5": "1be397c92e5be58e9c915ee2b2bdbdb9"
+  }
+ },
+ "brain/marmoset_majka.npz": {
+  "W": {
+   "shape": [
+    55,
+    55
+   ],
+   "nnz": 1862,
+   "sum": 41.345402,
+   "md5": "aff3a2761c76343a593271833c34be1c"
+  }
+ },
+ "signaling/signor_aaam.npz": {
+  "W": {
+   "shape": [
+    29,
+    29
+   ],
+   "nnz": 40,
+   "sum": 36.0,
+   "md5": "98fe900a5f6d91e7fb6c374941637e27"
+  }
+ },
+ "signaling/signor_ac.npz": {
+  "W": {
+   "shape": [
+    27,
+    27
+   ],
+   "nnz": 46,
+   "sum": 20.0,
+   "md5": "703fed1bc9c95ac629bdaf69aac2c05a"
+  }
+ },
+ "signaling/signor_ad.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 37,
+   "sum": 19.0,
+   "md5": "3d00b849a9f5c2b6ceaa5830daf47eaa"
+  }
+ },
+ "signaling/signor_ag.npz": {
+  "W": {
+   "shape": [
+    36,
+    36
+   ],
+   "nnz": 46,
+   "sum": 26.0,
+   "md5": "c54ebc3506e9d4e59e0e3b2d99f13aa9"
+  }
+ },
+ "signaling/signor_aml.npz": {
+  "W": {
+   "shape": [
+    144,
+    144
+   ],
+   "nnz": 239,
+   "sum": 75.0,
+   "md5": "fbf9e37c735d8c92409f0d8623cd10e7"
+  }
+ },
+ "signaling/signor_ampk.npz": {
+  "W": {
+   "shape": [
+    21,
+    21
+   ],
+   "nnz": 29,
+   "sum": 11.0,
+   "md5": "5aeaf720165f8b8682ecdf8a599096bb"
+  }
+ },
+ "signaling/signor_autophagy.npz": {
+  "W": {
+   "shape": [
+    21,
+    21
+   ],
+   "nnz": 25,
+   "sum": 17.0,
+   "md5": "e1866e806629fa1697c63c03628bcb75"
+  }
+ },
+ "signaling/signor_b-cell.npz": {
+  "W": {
+   "shape": [
+    42,
+    42
+   ],
+   "nnz": 68,
+   "sum": 46.0,
+   "md5": "7b7591b335d7a22c6ec2e3e03c170198"
+  }
+ },
+ "signaling/signor_cac.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 27,
+   "sum": 27.0,
+   "md5": "ce9b62dd24811f213ffb4f1519ed7055"
+  }
+ },
+ "signaling/signor_cc.npz": {
+  "W": {
+   "shape": [
+    36,
+    36
+   ],
+   "nnz": 61,
+   "sum": 15.0,
+   "md5": "ca577f9cf7d178178c75557be1bfd244"
+  }
+ },
+ "signaling/signor_ccn.npz": {
+  "W": {
+   "shape": [
+    142,
+    142
+   ],
+   "nnz": 211,
+   "sum": 93.0,
+   "md5": "6d22ee62aa335b6ac3ade1ff2a02b296"
+  }
+ },
+ "signaling/signor_cm.npz": {
+  "W": {
+   "shape": [
+    21,
+    21
+   ],
+   "nnz": 24,
+   "sum": 24.0,
+   "md5": "948e1f5ffa34a1a3ab9ca5809da3c15f"
+  }
+ },
+ "signaling/signor_crc.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 41,
+   "sum": 19.0,
+   "md5": "42804273e955dd59a812a70d199b51e7"
+  }
+ },
+ "signaling/signor_crohn_dendr.npz": {
+  "W": {
+   "shape": [
+    72,
+    72
+   ],
+   "nnz": 94,
+   "sum": 52.0,
+   "md5": "bab4c092aaf5d59e024f0de1f60db129"
+  }
+ },
+ "signaling/signor_crohn_lymphocyte.npz": {
+  "W": {
+   "shape": [
+    27,
+    27
+   ],
+   "nnz": 27,
+   "sum": 19.0,
+   "md5": "ef946954bf5461b6203a96a8f0002dac"
+  }
+ },
+ "signaling/signor_dr.npz": {
+  "W": {
+   "shape": [
+    18,
+    18
+   ],
+   "nnz": 26,
+   "sum": 12.0,
+   "md5": "b2a41611674442e9ce7714afbc1646e7"
+  }
+ },
+ "signaling/signor_ds.npz": {
+  "W": {
+   "shape": [
+    24,
+    24
+   ],
+   "nnz": 30,
+   "sum": 20.0,
+   "md5": "c16eb15b8e557cdf585007a1268d23d2"
+  }
+ },
+ "signaling/signor_egf.npz": {
+  "W": {
+   "shape": [
+    30,
+    30
+   ],
+   "nnz": 43,
+   "sum": 25.0,
+   "md5": "3a333952be6e5ce4da1c85a3f9a5a31b"
+  }
+ },
+ "signaling/signor_ei.npz": {
+  "W": {
+   "shape": [
+    55,
+    55
+   ],
+   "nnz": 74,
+   "sum": 30.0,
+   "md5": "f8f55a368e3858cdfda84c23a545b79b"
+  }
+ },
+ "signaling/signor_emt.npz": {
+  "W": {
+   "shape": [
+    35,
+    35
+   ],
+   "nnz": 65,
+   "sum": 7.0,
+   "md5": "ac90d5abbe4859024bccbce5410ec1e2"
+  }
+ },
+ "signaling/signor_fabo.npz": {
+  "W": {
+   "shape": [
+    49,
+    49
+   ],
+   "nnz": 74,
+   "sum": 74.0,
+   "md5": "73f0725aa6dbfff9f5b7219d7b80508d"
+  }
+ },
+ "signaling/signor_fattyacidsynthesis.npz": {
+  "W": {
+   "shape": [
+    31,
+    31
+   ],
+   "nnz": 32,
+   "sum": 28.0,
+   "md5": "9455e3f6a0257ae41398f245d6a3c268"
+  }
+ },
+ "signaling/signor_fip.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 24,
+   "sum": 14.0,
+   "md5": "b74cf7dd41b3b3ba72e8c7375956b19c"
+  }
+ },
+ "signaling/signor_fm.npz": {
+  "W": {
+   "shape": [
+    23,
+    23
+   ],
+   "nnz": 30,
+   "sum": 24.0,
+   "md5": "6694cc037fc63e21b907d6a1c5b9a768"
+  }
+ },
+ "signaling/signor_fsgs.npz": {
+  "W": {
+   "shape": [
+    16,
+    16
+   ],
+   "nnz": 15,
+   "sum": 7.0,
+   "md5": "f8f1e5cabbbde1ab133494936b7aae47"
+  }
+ },
+ "signaling/signor_g1-s_trans.npz": {
+  "W": {
+   "shape": [
+    18,
+    18
+   ],
+   "nnz": 31,
+   "sum": -7.0,
+   "md5": "3ed23c63661fc68836bd627f09579a56"
+  }
+ },
+ "signaling/signor_g2-m_trans.npz": {
+  "W": {
+   "shape": [
+    28,
+    28
+   ],
+   "nnz": 48,
+   "sum": 8.0,
+   "md5": "2af6485dd2348ab30e264c223a44806e"
+  }
+ },
+ "signaling/signor_gbm.npz": {
+  "W": {
+   "shape": [
+    22,
+    22
+   ],
+   "nnz": 38,
+   "sum": 18.0,
+   "md5": "fe99b4b1647a02598181d99180eb6f7d"
+  }
+ },
+ "signaling/signor_gcr.npz": {
+  "W": {
+   "shape": [
+    19,
+    19
+   ],
+   "nnz": 27,
+   "sum": 7.0,
+   "md5": "24dff6fa54e460d2d818a678cb44c881"
+  }
+ },
+ "signaling/signor_gip.npz": {
+  "W": {
+   "shape": [
+    31,
+    31
+   ],
+   "nnz": 39,
+   "sum": 25.0,
+   "md5": "c02e6c8000aa5601a47d50ab87f5daab"
+  }
+ },
+ "signaling/signor_glycolysis.npz": {
+  "W": {
+   "shape": [
+    45,
+    45
+   ],
+   "nnz": 57,
+   "sum": 49.0,
+   "md5": "e2e540ecb8e399895eef3f0eb9c72a23"
+  }
+ },
+ "signaling/signor_gm.npz": {
+  "W": {
+   "shape": [
+    17,
+    17
+   ],
+   "nnz": 17,
+   "sum": 15.0,
+   "md5": "9bd538fdbee69d24ae593c3e04d59f53"
+  }
+ },
+ "signaling/signor_gp.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 28,
+   "sum": 24.0,
+   "md5": "17f7e5975dc6d2ba31b479fd4ebdadd7"
+  }
+ },
+ "signaling/signor_gpcr_breast-cancer.npz": {
+  "W": {
+   "shape": [
+    65,
+    65
+   ],
+   "nnz": 85,
+   "sum": 35.0,
+   "md5": "8ed31463231c2db6b7a878b83205fc18"
+  }
+ },
+ "signaling/signor_gpcr_crc.npz": {
+  "W": {
+   "shape": [
+    75,
+    75
+   ],
+   "nnz": 106,
+   "sum": 54.0,
+   "md5": "fe8edb73fd9a97e70c4c77ac2fb3a9f0"
+  }
+ },
+ "signaling/signor_gpcr_hcc.npz": {
+  "W": {
+   "shape": [
+    102,
+    102
+   ],
+   "nnz": 115,
+   "sum": 61.0,
+   "md5": "81f4131a6b938198b3c8f519db9d15ed"
+  }
+ },
+ "signaling/signor_gpcr_pc.npz": {
+  "W": {
+   "shape": [
+    28,
+    28
+   ],
+   "nnz": 62,
+   "sum": 40.0,
+   "md5": "a519b596e303f7035b8d68f7d63f3a8b"
+  }
+ },
+ "signaling/signor_gpcr_prostate_cancer.npz": {
+  "W": {
+   "shape": [
+    65,
+    65
+   ],
+   "nnz": 163,
+   "sum": 89.0,
+   "md5": "a93a0282afb08bf95bad515cf985f77f"
+  }
+ },
+ "signaling/signor_gs.npz": {
+  "W": {
+   "shape": [
+    23,
+    23
+   ],
+   "nnz": 32,
+   "sum": 28.0,
+   "md5": "5d17d90aede18e1ce9c03eca0a03dbea"
+  }
+ },
+ "signaling/signor_gsp.npz": {
+  "W": {
+   "shape": [
+    22,
+    22
+   ],
+   "nnz": 23,
+   "sum": 15.0,
+   "md5": "5488c8674da1b4f37c36d66ae79d47ab"
+  }
+ },
+ "signaling/signor_hedgehog.npz": {
+  "W": {
+   "shape": [
+    17,
+    17
+   ],
+   "nnz": 31,
+   "sum": -1.0,
+   "md5": "85898497d7346f59e9d2ebad11e90c91"
+  }
+ },
+ "signaling/signor_hpp.npz": {
+  "W": {
+   "shape": [
+    17,
+    17
+   ],
+   "nnz": 22,
+   "sum": 0.0,
+   "md5": "af0e8e6c6f61450bf899010b605c8352"
+  }
+ },
+ "signaling/signor_ht.npz": {
+  "W": {
+   "shape": [
+    42,
+    42
+   ],
+   "nnz": 42,
+   "sum": 30.0,
+   "md5": "035a36b0eee84127c9069844c25f5020"
+  }
+ },
+ "signaling/signor_iaip.npz": {
+  "W": {
+   "shape": [
+    37,
+    37
+   ],
+   "nnz": 36,
+   "sum": 36.0,
+   "md5": "f8050bd69582fe27b8aef555b2ea7f69"
+  }
+ },
+ "signaling/signor_ibd_iec.npz": {
+  "W": {
+   "shape": [
+    72,
+    72
+   ],
+   "nnz": 94,
+   "sum": 52.0,
+   "md5": "f2400632b0f958284599c69b521b47eb"
+  }
+ },
+ "signaling/signor_iis.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 31,
+   "sum": 31.0,
+   "md5": "0eb6d1314044cc54dd4071ddadbb681d"
+  }
+ },
+ "signaling/signor_il1r.npz": {
+  "W": {
+   "shape": [
+    17,
+    17
+   ],
+   "nnz": 22,
+   "sum": 12.0,
+   "md5": "8e937486032ef78fab0cb936cba4fe11"
+  }
+ },
+ "signaling/signor_il6.npz": {
+  "W": {
+   "shape": [
+    19,
+    19
+   ],
+   "nnz": 23,
+   "sum": 15.0,
+   "md5": "914fc52f67c468eb1b3ae11f57d1567e"
+  }
+ },
+ "signaling/signor_inflammosome.npz": {
+  "W": {
+   "shape": [
+    29,
+    29
+   ],
+   "nnz": 38,
+   "sum": 38.0,
+   "md5": "4e6c409497b42daddfabb58572daff32"
+  }
+ },
+ "signaling/signor_insr.npz": {
+  "W": {
+   "shape": [
+    29,
+    29
+   ],
+   "nnz": 36,
+   "sum": 2.0,
+   "md5": "ecf609c53c9d258604847cc699503f51"
+  }
+ },
+ "signaling/signor_ioa.npz": {
+  "W": {
+   "shape": [
+    28,
+    28
+   ],
+   "nnz": 37,
+   "sum": 5.0,
+   "md5": "cfc76a987c7481ff70b72d031fecfdf5"
+  }
+ },
+ "signaling/signor_is.npz": {
+  "W": {
+   "shape": [
+    32,
+    32
+   ],
+   "nnz": 59,
+   "sum": 23.0,
+   "md5": "7af96b0e722d47282f7477e4cf3f8e87"
+  }
+ },
+ "signaling/signor_kbm.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 35,
+   "sum": 35.0,
+   "md5": "5d23c319c1fc4e5c57819075fa34c591"
+  }
+ },
+ "signaling/signor_lbc.npz": {
+  "W": {
+   "shape": [
+    30,
+    30
+   ],
+   "nnz": 46,
+   "sum": 14.0,
+   "md5": "e813a4c8103e1e98d9af26104d2f206c"
+  }
+ },
+ "signaling/signor_lip.npz": {
+  "W": {
+   "shape": [
+    24,
+    24
+   ],
+   "nnz": 26,
+   "sum": 18.0,
+   "md5": "884f00922736361ecec08449ceef7f32"
+  }
+ },
+ "signaling/signor_lr.npz": {
+  "W": {
+   "shape": [
+    26,
+    26
+   ],
+   "nnz": 36,
+   "sum": 14.0,
+   "md5": "ff035d2590f41cb8757ef9bf02ef8535"
+  }
+ },
+ "signaling/signor_m.npz": {
+  "W": {
+   "shape": [
+    32,
+    32
+   ],
+   "nnz": 36,
+   "sum": 24.0,
+   "md5": "d4b236f52cda25b4051527178554c1a5"
+  }
+ },
+ "signaling/signor_m1m2.npz": {
+  "W": {
+   "shape": [
+    23,
+    23
+   ],
+   "nnz": 36,
+   "sum": 20.0,
+   "md5": "5126a006e0b99d443b2179a2d28a163b"
+  }
+ },
+ "signaling/signor_mcapo.npz": {
+  "W": {
+   "shape": [
+    22,
+    22
+   ],
+   "nnz": 31,
+   "sum": 9.0,
+   "md5": "778e87762a0360b6bd54e92a9800810a"
+  }
+ },
+ "signaling/signor_md.npz": {
+  "W": {
+   "shape": [
+    57,
+    57
+   ],
+   "nnz": 79,
+   "sum": 45.0,
+   "md5": "ce7a2f4c7404cb7cac2a04d23071f1e8"
+  }
+ },
+ "signaling/signor_mm.npz": {
+  "W": {
+   "shape": [
+    27,
+    27
+   ],
+   "nnz": 47,
+   "sum": 11.0,
+   "md5": "864f697706d386d5c8ade47e08ec97b0"
+  }
+ },
+ "signaling/signor_ms.npz": {
+  "W": {
+   "shape": [
+    30,
+    30
+   ],
+   "nnz": 36,
+   "sum": 10.0,
+   "md5": "01d5845940806d56788d706dff679f90"
+  }
+ },
+ "signaling/signor_msp.npz": {
+  "W": {
+   "shape": [
+    34,
+    34
+   ],
+   "nnz": 34,
+   "sum": 30.0,
+   "md5": "79c7a9d76f20c3fb3f6e135b21e09f21"
+  }
+ },
+ "signaling/signor_nfkbc.npz": {
+  "W": {
+   "shape": [
+    23,
+    23
+   ],
+   "nnz": 27,
+   "sum": 17.0,
+   "md5": "024e40f368084e0850ef5d44daf8d25f"
+  }
+ },
+ "signaling/signor_nm.npz": {
+  "W": {
+   "shape": [
+    60,
+    60
+   ],
+   "nnz": 93,
+   "sum": 93.0,
+   "md5": "fc1794c8cc0d705128be16eec3ea2e62"
+  }
+ },
+ "signaling/signor_notch.npz": {
+  "W": {
+   "shape": [
+    21,
+    21
+   ],
+   "nnz": 30,
+   "sum": 14.0,
+   "md5": "24c566db31722a7f7a2bf2121ce92c74"
+  }
+ },
+ "signaling/signor_notch_myogenesis.npz": {
+  "W": {
+   "shape": [
+    17,
+    17
+   ],
+   "nnz": 29,
+   "sum": 7.0,
+   "md5": "07b8ced1a54ab09f14bd626c71ff2778"
+  }
+ },
+ "signaling/signor_nr.npz": {
+  "W": {
+   "shape": [
+    33,
+    33
+   ],
+   "nnz": 30,
+   "sum": 22.0,
+   "md5": "4712457763a81a137053459717f4cf36"
+  }
+ },
+ "signaling/signor_ns.npz": {
+  "W": {
+   "shape": [
+    37,
+    37
+   ],
+   "nnz": 51,
+   "sum": 39.0,
+   "md5": "93b9f1e69e3c58da0785801275d0ec3d"
+  }
+ },
+ "signaling/signor_nsclcn.npz": {
+  "W": {
+   "shape": [
+    20,
+    20
+   ],
+   "nnz": 22,
+   "sum": 18.0,
+   "md5": "3e66a8cb5f6ebc17bb6b615a6052a9bd"
+  }
+ },
+ "signaling/signor_os.npz": {
+  "W": {
+   "shape": [
+    39,
+    39
+   ],
+   "nnz": 45,
+   "sum": 33.0,
+   "md5": "9cfbf80e932b1a4471fcd1839c1b9325"
+  }
+ },
+ "signaling/signor_p38.npz": {
+  "W": {
+   "shape": [
+    31,
+    31
+   ],
+   "nnz": 54,
+   "sum": 44.0,
+   "md5": "93641afbb87661e4166eee8eb9dc73cb"
+  }
+ },
+ "signaling/signor_p38_myogenesis.npz": {
+  "W": {
+   "shape": [
+    31,
+    31
+   ],
+   "nnz": 56,
+   "sum": 38.0,
+   "md5": "f831eaa5a1cab0607da484062e653abb"
+  }
+ },
+ "signaling/signor_pc.npz": {
+  "W": {
+   "shape": [
+    22,
+    22
+   ],
+   "nnz": 29,
+   "sum": 3.0,
+   "md5": "02ad55b2cf90ab8331b0323332612eb0"
+  }
+ },
+ "signaling/signor_pdap.npz": {
+  "W": {
+   "shape": [
+    38,
+    38
+   ],
+   "nnz": 38,
+   "sum": 18.0,
+   "md5": "7fb306106a0f6662bfed39c3a614ebcb"
+  }
+ },
+ "signaling/signor_pi3k-akt.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 29,
+   "sum": 15.0,
+   "md5": "13377575e5198cc36a0f8d4287e23b68"
+  }
+ },
+ "signaling/signor_ppp.npz": {
+  "W": {
+   "shape": [
+    38,
+    38
+   ],
+   "nnz": 44,
+   "sum": 42.0,
+   "md5": "c0dcc7398cb9c3ae1fa4ee8143b66b58"
+  }
+ },
+ "signaling/signor_rep.npz": {
+  "W": {
+   "shape": [
+    22,
+    22
+   ],
+   "nnz": 33,
+   "sum": 21.0,
+   "md5": "c8a59f4238636187799cd10a45ab20a4"
+  }
+ },
+ "signaling/signor_res.npz": {
+  "W": {
+   "shape": [
+    31,
+    31
+   ],
+   "nnz": 31,
+   "sum": -1.0,
+   "md5": "2b653d1894ddf0d74d23920ade8f61a6"
+  }
+ },
+ "signaling/signor_rms.npz": {
+  "W": {
+   "shape": [
+    34,
+    34
+   ],
+   "nnz": 61,
+   "sum": 31.0,
+   "md5": "213348f852e6dbd850a3806ef3e27676"
+  }
+ },
+ "signaling/signor_sapk-jnk.npz": {
+  "W": {
+   "shape": [
+    23,
+    23
+   ],
+   "nnz": 37,
+   "sum": 27.0,
+   "md5": "54c6652d212991e8eb85c3cdc6407501"
+  }
+ },
+ "signaling/signor_sars-cov-apoptosis.npz": {
+  "W": {
+   "shape": [
+    27,
+    27
+   ],
+   "nnz": 39,
+   "sum": 11.0,
+   "md5": "cc75178334fd73ce803acb4164d61413"
+  }
+ },
+ "signaling/signor_sars-cov-mapk-pathway.npz": {
+  "W": {
+   "shape": [
+    33,
+    33
+   ],
+   "nnz": 41,
+   "sum": 37.0,
+   "md5": "b3f7626d01ef55c69ba9063345de7620"
+  }
+ },
+ "signaling/signor_scaae.npz": {
+  "W": {
+   "shape": [
+    35,
+    35
+   ],
+   "nnz": 37,
+   "sum": 5.0,
+   "md5": "efcaef6d158056cf4f099afe1bd98703"
+  }
+ },
+ "signaling/signor_sccs.npz": {
+  "W": {
+   "shape": [
+    38,
+    38
+   ],
+   "nnz": 48,
+   "sum": 26.0,
+   "md5": "e69aa4e6132a09de9f89c9150276a5c0"
+  }
+ },
+ "signaling/signor_scfi.npz": {
+  "W": {
+   "shape": [
+    27,
+    27
+   ],
+   "nnz": 28,
+   "sum": 10.0,
+   "md5": "5ba02d396e83e1e9a060072080e77170"
+  }
+ },
+ "signaling/signor_scir.npz": {
+  "W": {
+   "shape": [
+    41,
+    41
+   ],
+   "nnz": 50,
+   "sum": 16.0,
+   "md5": "6a6b24b1b2e5536e58cc01572af10283"
+  }
+ },
+ "signaling/signor_scisovg.npz": {
+  "W": {
+   "shape": [
+    28,
+    28
+   ],
+   "nnz": 35,
+   "sum": -1.0,
+   "md5": "42d042999087b45f4e51cc207334853e"
+  }
+ },
+ "signaling/signor_scsg.npz": {
+  "W": {
+   "shape": [
+    31,
+    31
+   ],
+   "nnz": 31,
+   "sum": -13.0,
+   "md5": "c886195fe10221c1890b94a47daa61e4"
+  }
+ },
+ "signaling/signor_scup.npz": {
+  "W": {
+   "shape": [
+    18,
+    18
+   ],
+   "nnz": 23,
+   "sum": 3.0,
+   "md5": "52e841361be65efd322734e528ea5660"
+  }
+ },
+ "signaling/signor_shb.npz": {
+  "W": {
+   "shape": [
+    27,
+    27
+   ],
+   "nnz": 46,
+   "sum": 46.0,
+   "md5": "138eed4458a7e8636a3f9ff9bf77b03a"
+  }
+ },
+ "signaling/signor_ta.npz": {
+  "W": {
+   "shape": [
+    23,
+    23
+   ],
+   "nnz": 34,
+   "sum": 20.0,
+   "md5": "71811973e316f7a0b63480735905722e"
+  }
+ },
+ "signaling/signor_tc.npz": {
+  "W": {
+   "shape": [
+    26,
+    26
+   ],
+   "nnz": 34,
+   "sum": 16.0,
+   "md5": "f00d490a03d45598b8cf74d74a107f39"
+  }
+ },
+ "signaling/signor_tca.npz": {
+  "W": {
+   "shape": [
+    39,
+    39
+   ],
+   "nnz": 54,
+   "sum": 40.0,
+   "md5": "e9e5be90e7c064fc52562b73f0f10f2b"
+  }
+ },
+ "signaling/signor_tcip.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 33,
+   "sum": 29.0,
+   "md5": "ec7aa601fea49c84c15401f76231b36e"
+  }
+ },
+ "signaling/signor_teat.npz": {
+  "W": {
+   "shape": [
+    43,
+    43
+   ],
+   "nnz": 49,
+   "sum": 45.0,
+   "md5": "19587cf9cbfe01340340f7a04e66831f"
+  }
+ },
+ "signaling/signor_tgfb.npz": {
+  "W": {
+   "shape": [
+    27,
+    27
+   ],
+   "nnz": 45,
+   "sum": 13.0,
+   "md5": "5091576a26ea4f28929665d28219cefd"
+  }
+ },
+ "signaling/signor_thm.npz": {
+  "W": {
+   "shape": [
+    61,
+    61
+   ],
+   "nnz": 81,
+   "sum": 55.0,
+   "md5": "9f3a9efa87d8fbdeb5a9503f4152c493"
+  }
+ },
+ "signaling/signor_tlr.npz": {
+  "W": {
+   "shape": [
+    25,
+    25
+   ],
+   "nnz": 38,
+   "sum": 26.0,
+   "md5": "4a0b757a13dfe5d2f26e3fd905e74452"
+  }
+ },
+ "signaling/signor_vegf.npz": {
+  "W": {
+   "shape": [
+    26,
+    26
+   ],
+   "nnz": 28,
+   "sum": 26.0,
+   "md5": "f7c05e0b512e26cae6a40929f9c819d5"
+  }
+ },
+ "signaling/signor_vkc.npz": {
+  "W": {
+   "shape": [
+    16,
+    16
+   ],
+   "nnz": 16,
+   "sum": 12.0,
+   "md5": "39f590e42fed5b35ffbb98d37bd8f681"
+  }
+ },
+ "signaling/signor_wnt.npz": {
+  "W": {
+   "shape": [
+    28,
+    28
+   ],
+   "nnz": 45,
+   "sum": 25.0,
+   "md5": "8857a6c350027cb79b8c99b9962e8ce7"
+  }
+ },
+ "signaling/signor_wnt_myogenesis.npz": {
+  "W": {
+   "shape": [
+    28,
+    28
+   ],
+   "nnz": 52,
+   "sum": 42.0,
+   "md5": "4341553eea21f2ec4942a3196d107972"
+  }
+ },
+ "signaling/signor_xs.npz": {
+  "W": {
+   "shape": [
+    57,
+    57
+   ],
+   "nnz": 80,
+   "sum": 72.0,
+   "md5": "24170cd164560ca6af3373cb6964d2cc"
+  }
+ },
+ "signaling/signor_yts.npz": {
+  "W": {
+   "shape": [
+    55,
+    55
+   ],
+   "nnz": 55,
+   "sum": 9.0,
+   "md5": "e1f36a55e7f2efff32b886ff7fb244c9"
+  }
+ },
+ "fly/fly_hemilineage_graph.npz": {
+  "exc": {
+   "shape": [
+    237,
+    237
+   ],
+   "nnz": 12218,
+   "sum": 15440103.0,
+   "md5": "f078d5bad75866b0cbad63e919e460c0"
+  },
+  "inh": {
+   "shape": [
+    237,
+    237
+   ],
+   "nnz": 9134,
+   "sum": 11742603.0,
+   "md5": "3eaf3af2303e10e91db488d7330ed122"
+  },
+  "unsigned": {
+   "shape": [
+    237,
+    237
+   ],
+   "nnz": 1784,
+   "sum": 401313.0,
+   "md5": "f4826b20820c5770e035f68d74c87885"
+  }
+ }
+}

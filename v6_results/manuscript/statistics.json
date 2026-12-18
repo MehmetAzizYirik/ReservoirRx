@@ -1,0 +1,104 @@
+{
+  "16": {
+    "capacity_medians": {
+      "brain": 0.9703729860547411,
+      "crn": 0.8176483877093808,
+      "grn": 0.13602015627417846,
+      "signaling": 0.9342537749908706
+    },
+    "kruskal_wallis_p": 0.0012448229488473115,
+    "connectome_pairwise_p": {
+      "crn": 0.40287081339712916,
+      "grn": 8.227067050596462e-05,
+      "signaling": 0.8931310971916058
+    },
+    "connectome_pairwise_holm_p": {
+      "grn": 0.00024681201151789385,
+      "crn": 0.8057416267942583,
+      "signaling": 0.8931310971916058
+    },
+    "cycle_spearman_rho": 0.42260026401887446,
+    "cycle_spearman_p": 0.0004534715420093037,
+    "cycle_partial_density": 0.695886201373465,
+    "cycle_partial_density_and_class": 0.6110982509245177,
+    "cycle_spearman_without_grn": {
+      "rho": 0.28531257704748514,
+      "p": 0.031454494338893586
+    }
+  },
+  "32": {
+    "capacity_medians": {
+      "brain": 0.9334909466545818,
+      "crn": 0.8106251111815322,
+      "grn": 0.33064656681711746,
+      "signaling": 0.8100073153243741
+    },
+    "kruskal_wallis_p": 0.0009120493141965859,
+    "connectome_pairwise_p": {
+      "crn": 0.4234471410941999,
+      "grn": 0.0001554001554001554,
+      "signaling": 0.5727605727605728
+    },
+    "connectome_pairwise_holm_p": {
+      "grn": 0.0004662004662004662,
+      "crn": 0.8468942821883998,
+      "signaling": 0.8468942821883998
+    },
+    "cycle_spearman_rho": 0.6052057209627542,
+    "cycle_spearman_p": 0.0003097344650641794,
+    "cycle_partial_density": 0.7262814202851503,
+    "cycle_partial_density_and_class": 0.5031807958017935,
+    "cycle_spearman_without_grn": {
+      "rho": 0.20703941926881123,
+      "p": 0.3431907894857875
+    }
+  },
+  "64": {
+    "capacity_medians": {
+      "brain": 0.8230193833483506,
+      "crn": 0.8247464732301345,
+      "grn": 0.3869086294324491
+    },
+    "kruskal_wallis_p": 0.0027524690961257467,
+    "connectome_pairwise_p": {
+      "crn": 0.8518148518148518,
+      "grn": 0.000666000666000666
+    },
+    "connectome_pairwise_holm_p": {
+      "grn": 0.001332001332001332,
+      "crn": 0.8518148518148518
+    },
+    "cycle_spearman_rho": 0.7944477892702977,
+    "cycle_spearman_p": 1.008208174907298e-05,
+    "cycle_partial_density": 0.7731770947406523,
+    "cycle_partial_density_and_class": 0.5739198524307144,
+    "cycle_spearman_without_grn": {
+      "rho": 0.2764743111283701,
+      "p": 0.33863999154548685
+    }
+  },
+  "128": {
+    "capacity_medians": {
+      "brain": 0.8141955091258737,
+      "crn": 0.5370388932676129,
+      "grn": 0.47435331331802044
+    },
+    "kruskal_wallis_p": 0.018315638888734182,
+    "connectome_pairwise_p": {
+      "crn": 0.13333333333333333,
+      "grn": 0.00404040404040404
+    },
+    "connectome_pairwise_holm_p": {
+      "grn": 0.00808080808080808,
+      "crn": 0.13333333333333333
+    },
+    "cycle_spearman_rho": 0.8593406593406594,
+    "cycle_spearman_p": 8.200994666805756e-05,
+    "cycle_partial_density": 0.6056125577155393,
+    "cycle_partial_density_and_class": 0.8233102198550576,
+    "cycle_spearman_without_grn": {
+      "rho": 0.6,
+      "p": 0.20799999999999982
+    }
+  }
+}

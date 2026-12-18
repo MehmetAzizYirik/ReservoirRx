@@ -1,0 +1,21 @@
+# Versions are those of the environment that produced the paper's results
+# (Linux x86_64, conda-forge, OpenBLAS). Create with:
+#   conda env create -f environment.yml && conda activate reservoirrx
+name: reservoirrx
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.20
+  - numpy=2.2.6
+  - scipy=1.15.2
+  - pandas=2.3.3          # data builders only
+  - matplotlib=3.10.9     # legacy modules (Agg backend) and figures
+  - pillow=12.2.0         # TIFF figure export
+  - networkx=3.4.2        # utils/topology.py
+  - requests=2.33.1       # network downloads on first run (KEGG, BioModels, STRING, RegulonDB)
+  - python-libsbml=5.21.1 # SBML parsing (BioModels, BiGG)
+  - libblas=3.11.0=*openblas
+  - libopenblas=0.3.32
+  - pip=26.1.1
+  - pip:
+      - pyarrow==25.0.1   # fly connectome builder only

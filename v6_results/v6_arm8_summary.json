@@ -1,0 +1,1130 @@
+{
+ "by_size": {
+  "16": {
+   "mc_norank": {
+    "n": {
+     "brain": 5,
+     "crn": 14,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.9703729860547411,
+     "crn": 0.8176483877093808,
+     "grn": 0.20313918981082085,
+     "signaling": 0.673545529775676,
+     "synthetic": null
+    },
+    "kruskal_p": 0.030737087579058096,
+    "brain_vs": {
+     "crn": 0.391296869625043,
+     "grn": 0.03571428571428571,
+     "signaling": 0.2857142857142857
+    },
+    "n_below_1": {
+     "brain": 4,
+     "crn": 9,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   },
+   "mc_rank": {
+    "n": {
+     "brain": 5,
+     "crn": 14,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.6178515952963021,
+     "crn": 0.7530784519415216,
+     "grn": 0.20869173997643847,
+     "signaling": 0.5679216427457305,
+     "synthetic": null
+    },
+    "kruskal_p": 0.0491335284539267,
+    "brain_vs": {
+     "crn": 1.0,
+     "grn": 0.03571428571428571,
+     "signaling": 0.7301587301587302
+    },
+    "n_below_1": {
+     "brain": 5,
+     "crn": 11,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   },
+   "mc_vs_diag": {
+    "n": {
+     "brain": 5,
+     "crn": 14,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.9535695502870059,
+     "crn": 0.8582635921804052,
+     "grn": 0.25286879466788265,
+     "signaling": 0.7844653614102164,
+     "synthetic": null
+    },
+    "kruskal_p": 0.0430905047281048,
+    "brain_vs": {
+     "crn": 0.499828001375989,
+     "grn": 0.03571428571428571,
+     "signaling": 0.7301587301587302
+    },
+    "n_below_1": {
+     "brain": 4,
+     "crn": 9,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   },
+   "sr_norank": {
+    "n": {
+     "brain": 5,
+     "crn": 14,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.9771629385050009,
+     "crn": 0.7255943182001974,
+     "grn": -0.09446274082800304,
+     "signaling": -0.402507027487989,
+     "synthetic": null
+    },
+    "kruskal_p": 0.0071076947592165355,
+    "brain_vs": {
+     "crn": 0.1560027519779842,
+     "grn": 0.03571428571428571,
+     "signaling": 0.03571428571428571
+    },
+    "n_below_1": {
+     "brain": 3,
+     "crn": 10,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   }
+  },
+  "32": {
+   "mc_norank": {
+    "n": {
+     "brain": 5,
+     "crn": 9,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.9593505794733665,
+     "crn": 0.8106251111815322,
+     "grn": 0.3214690614924626,
+     "signaling": 0.6093899624228407,
+     "synthetic": null
+    },
+    "kruskal_p": 0.010363791332798317,
+    "brain_vs": {
+     "crn": 0.5184815184815185,
+     "grn": 0.03571428571428571,
+     "signaling": 0.015873015873015872
+    },
+    "n_below_1": {
+     "brain": 3,
+     "crn": 6,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    }
+   },
+   "mc_rank": {
+    "n": {
+     "brain": 5,
+     "crn": 9,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.5327869085781063,
+     "crn": 0.6744702368443346,
+     "grn": 0.2770360068803422,
+     "signaling": 0.5132078863677805,
+     "synthetic": null
+    },
+    "kruskal_p": 0.11416514568639481,
+    "brain_vs": {
+     "crn": 1.0,
+     "grn": 0.03571428571428571,
+     "signaling": 0.7301587301587302
+    },
+    "n_below_1": {
+     "brain": 5,
+     "crn": 8,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   },
+   "mc_vs_diag": {
+    "n": {
+     "brain": 5,
+     "crn": 9,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.9460733397496237,
+     "crn": 0.8122331348508368,
+     "grn": 0.2507489145450197,
+     "signaling": 0.5733910656252261,
+     "synthetic": null
+    },
+    "kruskal_p": 0.010363791332798317,
+    "brain_vs": {
+     "crn": 0.5184815184815185,
+     "grn": 0.03571428571428571,
+     "signaling": 0.015873015873015872
+    },
+    "n_below_1": {
+     "brain": 4,
+     "crn": 6,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    }
+   },
+   "sr_norank": {
+    "n": {
+     "brain": 5,
+     "crn": 9,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.8657090662250648,
+     "crn": 0.8921965146071799,
+     "grn": 0.0029037767049168673,
+     "signaling": 0.6745412728472612,
+     "synthetic": null
+    },
+    "kruskal_p": 0.039535422130402564,
+    "brain_vs": {
+     "crn": 1.0,
+     "grn": 0.03571428571428571,
+     "signaling": 0.19047619047619047
+    },
+    "n_below_1": {
+     "brain": 3,
+     "crn": 6,
+     "grn": 3,
+     "signaling": 4,
+     "synthetic": 0
+    }
+   }
+  },
+  "64": {
+   "mc_norank": {
+    "n": {
+     "brain": 4,
+     "crn": 8,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.8456939275190178,
+     "crn": 0.8247464732301345,
+     "grn": 0.36587965038900894,
+     "signaling": 0.6398706567948275,
+     "synthetic": null
+    },
+    "kruskal_p": 0.03481888238458789,
+    "brain_vs": {
+     "crn": 0.8080808080808081,
+     "grn": 0.05714285714285714,
+     "signaling": 0.05714285714285714
+    },
+    "n_below_1": {
+     "brain": 4,
+     "crn": 6,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   },
+   "mc_rank": {
+    "n": {
+     "brain": 4,
+     "crn": 8,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.3914211010498382,
+     "crn": 0.4805634673116541,
+     "grn": 0.3376427455512856,
+     "signaling": 0.4813614291715121,
+     "synthetic": null
+    },
+    "kruskal_p": 0.3986657950169481,
+    "brain_vs": {
+     "crn": 1.0,
+     "grn": 0.11428571428571428,
+     "signaling": 1.0
+    },
+    "n_below_1": {
+     "brain": 4,
+     "crn": 8,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   },
+   "mc_vs_diag": {
+    "n": {
+     "brain": 4,
+     "crn": 8,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.8661666145449028,
+     "crn": 0.8222805325095507,
+     "grn": 0.37735758314314793,
+     "signaling": 0.6597262039697642,
+     "synthetic": null
+    },
+    "kruskal_p": 0.029427261952033146,
+    "brain_vs": {
+     "crn": 0.6828282828282828,
+     "grn": 0.05714285714285714,
+     "signaling": 0.05714285714285714
+    },
+    "n_below_1": {
+     "brain": 4,
+     "crn": 7,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   },
+   "sr_norank": {
+    "n": {
+     "brain": 4,
+     "crn": 8,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.8974621814805259,
+     "crn": 0.9130744962505213,
+     "grn": 0.19663912724091046,
+     "signaling": 0.7436407115092812,
+     "synthetic": null
+    },
+    "kruskal_p": 0.06434222056279873,
+    "brain_vs": {
+     "crn": 0.8080808080808081,
+     "grn": 0.05714285714285714,
+     "signaling": 0.6285714285714286
+    },
+    "n_below_1": {
+     "brain": 4,
+     "crn": 7,
+     "grn": 3,
+     "signaling": 3,
+     "synthetic": 0
+    }
+   }
+  },
+  "128": {
+   "mc_norank": {
+    "n": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.7568092823549908,
+     "crn": 0.5370388932676129,
+     "grn": 0.5180511614789762,
+     "signaling": null,
+     "synthetic": null
+    },
+    "kruskal_p": 0.140256033725965,
+    "brain_vs": {
+     "crn": 0.3333333333333333,
+     "grn": 0.2
+    },
+    "n_below_1": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    }
+   },
+   "mc_rank": {
+    "n": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.3355599670368297,
+     "crn": 0.32178035636684765,
+     "grn": 0.44274288928340133,
+     "signaling": null,
+     "synthetic": null
+    },
+    "kruskal_p": 0.06866117151308508,
+    "brain_vs": {
+     "crn": 0.3333333333333333,
+     "grn": 0.2
+    },
+    "n_below_1": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    }
+   },
+   "mc_vs_diag": {
+    "n": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.7632158931470914,
+     "crn": 0.512933624220492,
+     "grn": 0.5332813072841138,
+     "signaling": null,
+     "synthetic": null
+    },
+    "kruskal_p": 0.140256033725965,
+    "brain_vs": {
+     "crn": 0.3333333333333333,
+     "grn": 0.2
+    },
+    "n_below_1": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    }
+   },
+   "sr_norank": {
+    "n": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    },
+    "median": {
+     "brain": 0.7934551523284565,
+     "crn": 0.492620795229516,
+     "grn": 0.4548858706703109,
+     "signaling": null,
+     "synthetic": null
+    },
+    "kruskal_p": 0.140256033725965,
+    "brain_vs": {
+     "crn": 0.3333333333333333,
+     "grn": 0.2
+    },
+    "n_below_1": {
+     "brain": 2,
+     "crn": 2,
+     "grn": 3,
+     "signaling": 0,
+     "synthetic": 0
+    }
+   }
+  }
+ },
+ "per_network": {
+  "16": {
+   "bigg_iJO1366_ecoli": {
+    "domain": "crn",
+    "mc_norank": 0.5288861017455196,
+    "mc_rank": 0.3585161022059819,
+    "mc_vs_diag": 0.6008552633763481,
+    "mc_vs_deg": 1.1613653273006697,
+    "sr_norank": -0.08429899748722162,
+    "n_fail": 0
+   },
+   "bigg_iMM904_yeast": {
+    "domain": "crn",
+    "mc_norank": 0.6779437962017003,
+    "mc_rank": 0.5809952799376603,
+    "mc_vs_diag": 0.7362904271503661,
+    "mc_vs_deg": 1.025187210088155,
+    "sr_norank": 0.2053525799931282,
+    "n_fail": 0
+   },
+   "biomodel_egfr_signaling": {
+    "domain": "crn",
+    "mc_norank": 1.271937372050019,
+    "mc_rank": 1.0412305871897907,
+    "mc_vs_diag": 1.348966176014406,
+    "mc_vs_deg": 1.0339230864942013,
+    "sr_norank": 1.54347954988508,
+    "n_fail": 0
+   },
+   "biomodel_glycolysis_yeast": {
+    "domain": "crn",
+    "mc_norank": 0.799566779000188,
+    "mc_rank": 0.559981923356964,
+    "mc_vs_diag": 0.8920052821676989,
+    "mc_vs_deg": 1.3643533657230442,
+    "sr_norank": 0.5102764292824551,
+    "n_fail": 0
+   },
+   "biomodel_mapk_kholodenko": {
+    "domain": "crn",
+    "mc_norank": 1.029176440671328,
+    "mc_rank": 1.1318583793784995,
+    "mc_vs_diag": 1.0101273868006653,
+    "mc_vs_deg": 1.042578481156067,
+    "sr_norank": 0.9134403691794779,
+    "n_fail": 0
+   },
+   "biomodel_nfkb_proctor": {
+    "domain": "crn",
+    "mc_norank": 1.0581466490491644,
+    "mc_rank": 0.7638581580192271,
+    "mc_vs_diag": 1.055368542895322,
+    "mc_vs_deg": 1.0113610247191873,
+    "sr_norank": 0.6743850569031025,
+    "n_fail": 0
+   },
+   "birtwistle2007_erbb": {
+    "domain": "crn",
+    "mc_norank": 0.34663814857997166,
+    "mc_rank": 0.3251818606786753,
+    "mc_vs_diag": 0.3872716506416065,
+    "mc_vs_deg": 0.9551398240177923,
+    "sr_norank": -0.06075566827463533,
+    "n_fail": 0
+   },
+   "calzone2007": {
+    "domain": "crn",
+    "mc_norank": 0.8317726685411514,
+    "mc_rank": 0.4913362562313975,
+    "mc_vs_diag": 0.8245219021931115,
+    "mc_vs_deg": 0.9461710512630604,
+    "sr_norank": 1.02644215659378,
+    "n_fail": 0
+   },
+   "fly_brain": {
+    "domain": "brain",
+    "mc_norank": 0.9703729860547411,
+    "mc_rank": 0.6178515952963021,
+    "mc_vs_diag": 1.022400624127696,
+    "mc_vs_deg": 1.0092953742636286,
+    "sr_norank": 1.0080338904897375,
+    "n_fail": 0
+   },
+   "human_brain": {
+    "domain": "brain",
+    "mc_norank": 0.9475712475817359,
+    "mc_rank": 0.6046753420861015,
+    "mc_vs_diag": 0.8950085749927524,
+    "mc_vs_deg": 1.0388512853593885,
+    "sr_norank": 0.9771629385050009,
+    "n_fail": 0
+   },
+   "kegg_apoptosis": {
+    "domain": "signaling",
+    "mc_norank": 0.8373850109581183,
+    "mc_rank": 0.658913903745214,
+    "mc_vs_diag": 0.9547373594995064,
+    "mc_vs_deg": 1.1025722120176076,
+    "sr_norank": 0.4554015428679692,
+    "n_fail": 0
+   },
+   "kegg_ecoli_glycolysis": {
+    "domain": "crn",
+    "mc_norank": 0.80352410687761,
+    "mc_rank": 0.7998710106270784,
+    "mc_vs_diag": 0.8038730357611159,
+    "mc_vs_deg": 0.9821557750628792,
+    "sr_norank": 0.7486303130750137,
+    "n_fail": 0
+   },
+   "kegg_ecoli_tca": {
+    "domain": "crn",
+    "mc_norank": 0.7670466255428405,
+    "mc_rank": 0.6389411932329613,
+    "mc_vs_diag": 0.6285569537989374,
+    "mc_vs_deg": 0.6654249377329639,
+    "sr_norank": 0.7025583233253812,
+    "n_fail": 0
+   },
+   "kegg_mapk_human": {
+    "domain": "signaling",
+    "mc_norank": 0.5097060485932337,
+    "mc_rank": 0.3953175636639658,
+    "mc_vs_diag": 0.6141933633209262,
+    "mc_vs_deg": 1.0042622631332332,
+    "sr_norank": -0.402507027487989,
+    "n_fail": 0
+   },
+   "kegg_mtor": {
+    "domain": "signaling",
+    "mc_norank": 2.6026928542110404,
+    "mc_rank": 3.160622279412486,
+    "mc_vs_diag": 1.9786495651171505,
+    "mc_vs_deg": 1.0132417430851373,
+    "sr_norank": NaN,
+    "n_fail": 0
+   },
+   "kegg_wnt_human": {
+    "domain": "signaling",
+    "mc_norank": 0.29140423987015296,
+    "mc_rank": 0.47692938174624705,
+    "mc_vs_diag": 0.30363847293290075,
+    "mc_vs_deg": 0.9864980132107569,
+    "sr_norank": -0.44681316590017456,
+    "n_fail": 0
+   },
+   "levchenko2000_mapk_scaffold": {
+    "domain": "crn",
+    "mc_norank": 0.9284017288319905,
+    "mc_rank": 0.7839558146282545,
+    "mc_vs_diag": 0.9040272896525223,
+    "mc_vs_deg": 1.0130564509713966,
+    "sr_norank": 0.959651233456347,
+    "n_fail": 0
+   },
+   "macaque_brain": {
+    "domain": "brain",
+    "mc_norank": 0.8820238820357734,
+    "mc_rank": 0.613439585388602,
+    "mc_vs_diag": 0.8440352379948449,
+    "mc_vs_deg": 0.9864617776956921,
+    "sr_norank": 1.0667569607606384,
+    "n_fail": 0
+   },
+   "mouse_brain": {
+    "domain": "brain",
+    "mc_norank": 0.9824753471956,
+    "mc_rank": 0.830642380242217,
+    "mc_vs_diag": 0.9594970395480091,
+    "mc_vs_deg": 0.996378692331081,
+    "sr_norank": 0.9698744181733333,
+    "n_fail": 0
+   },
+   "rat_brain": {
+    "domain": "brain",
+    "mc_norank": 1.0571387295936656,
+    "mc_rank": 0.9111431550851726,
+    "mc_vs_diag": 0.9535695502870059,
+    "mc_vs_deg": 1.0496035297734734,
+    "sr_norank": 0.9768598244414375,
+    "n_fail": 0
+   },
+   "regulondb_full": {
+    "domain": "grn",
+    "mc_norank": 0.02093469152259969,
+    "mc_rank": 0.10385256098477372,
+    "mc_vs_diag": 0.018443800169500188,
+    "mc_vs_deg": 0.6958444731660608,
+    "sr_norank": -0.10678328756610583,
+    "n_fail": 0
+   },
+   "sasagawa2005_mapk": {
+    "domain": "crn",
+    "mc_norank": 0.7829915711864931,
+    "mc_rank": 0.7422987458638161,
+    "mc_vs_diag": 0.6990895717479733,
+    "mc_vs_deg": 1.0492209760568039,
+    "sr_norank": 0.4414577216231436,
+    "n_fail": 0
+   },
+   "schoeberl2002_egf_mapk": {
+    "domain": "crn",
+    "mc_norank": 1.153425329344576,
+    "mc_rank": 0.924808848852688,
+    "mc_vs_diag": 1.2142765887096072,
+    "mc_vs_deg": 0.9424158803357977,
+    "sr_norank": 1.0883416513615587,
+    "n_fail": 0
+   },
+   "singh2006_il6": {
+    "domain": "crn",
+    "mc_norank": 1.2833393720523911,
+    "mc_rank": 1.1523164724888713,
+    "mc_vs_diag": 1.10970363774606,
+    "mc_vs_deg": 1.0102461046319702,
+    "sr_norank": 1.5258871399937044,
+    "n_fail": 0
+   },
+   "trrust_human": {
+    "domain": "grn",
+    "mc_norank": 0.20313918981082085,
+    "mc_rank": 0.20869173997643847,
+    "mc_vs_diag": 0.25286879466788265,
+    "mc_vs_deg": 1.0693436270321852,
+    "sr_norank": -0.09446274082800304,
+    "n_fail": 0
+   },
+   "trrust_mouse": {
+    "domain": "grn",
+    "mc_norank": 0.24422489331536087,
+    "mc_rank": 0.21702069712649608,
+    "mc_vs_diag": 0.29851814212786637,
+    "mc_vs_deg": 1.1550984765529562,
+    "sr_norank": -0.058866083143567074,
+    "n_fail": 0
+   }
+  },
+  "32": {
+   "bigg_iJO1366_ecoli": {
+    "domain": "crn",
+    "mc_norank": 0.41974859318253427,
+    "mc_rank": 0.15101695403639476,
+    "mc_vs_diag": 0.3889966525267443,
+    "mc_vs_deg": 1.0317166708135228,
+    "sr_norank": 0.1526609925114509,
+    "n_fail": 0
+   },
+   "bigg_iMM904_yeast": {
+    "domain": "crn",
+    "mc_norank": 0.5896406259927711,
+    "mc_rank": 0.4016242276148656,
+    "mc_vs_diag": 0.6797884105052716,
+    "mc_vs_deg": 1.0677100225993323,
+    "sr_norank": 0.8681643410811665,
+    "n_fail": 0
+   },
+   "biomodel_egfr_signaling": {
+    "domain": "crn",
+    "mc_norank": 1.3348999895488016,
+    "mc_rank": 1.306797524472276,
+    "mc_vs_diag": 1.1665912451466016,
+    "mc_vs_deg": 0.9495038392213874,
+    "sr_norank": 1.0049062240918725,
+    "n_fail": 0
+   },
+   "birtwistle2007_erbb": {
+    "domain": "crn",
+    "mc_norank": 0.5935830845764748,
+    "mc_rank": 0.3993788027972062,
+    "mc_vs_diag": 0.59686094704377,
+    "mc_vs_deg": 0.9570258059488754,
+    "sr_norank": 0.8921965146071799,
+    "n_fail": 0
+   },
+   "calzone2007": {
+    "domain": "crn",
+    "mc_norank": 0.7589598097976183,
+    "mc_rank": 0.3995357591627231,
+    "mc_vs_diag": 0.7574343398804361,
+    "mc_vs_deg": 0.9222094574019929,
+    "sr_norank": 0.6856644884316265,
+    "n_fail": 0
+   },
+   "fly_brain": {
+    "domain": "brain",
+    "mc_norank": 1.0393919570307273,
+    "mc_rank": 0.4328439616487247,
+    "mc_vs_diag": 0.9793484313311606,
+    "mc_vs_deg": 1.002179253870502,
+    "sr_norank": 1.0978451677019574,
+    "n_fail": 0
+   },
+   "human_brain": {
+    "domain": "brain",
+    "mc_norank": 0.7917533535077164,
+    "mc_rank": 0.4338146008725036,
+    "mc_vs_diag": 0.7969207794083364,
+    "mc_vs_deg": 0.9643912980179762,
+    "sr_norank": 0.6052977935176833,
+    "n_fail": 0
+   },
+   "kegg_apoptosis": {
+    "domain": "signaling",
+    "mc_norank": 0.7219765305657689,
+    "mc_rank": 0.31293881391069694,
+    "mc_vs_diag": 0.7398725323283375,
+    "mc_vs_deg": 0.9632832002824049,
+    "sr_norank": 0.9636694745808297,
+    "n_fail": 0
+   },
+   "kegg_mapk_human": {
+    "domain": "signaling",
+    "mc_norank": 0.5113105142969195,
+    "mc_rank": 0.4286980302757935,
+    "mc_vs_diag": 0.4405756244874902,
+    "mc_vs_deg": 0.7541890240744782,
+    "sr_norank": 0.6046023315366935,
+    "n_fail": 0
+   },
+   "kegg_mtor": {
+    "domain": "signaling",
+    "mc_norank": 0.707469410548762,
+    "mc_rank": 1.0504954278178693,
+    "mc_vs_diag": 0.7062065067629619,
+    "mc_vs_deg": 1.1609659905388123,
+    "sr_norank": 0.7444802141578288,
+    "n_fail": 0
+   },
+   "kegg_wnt_human": {
+    "domain": "signaling",
+    "mc_norank": 0.4290019446334556,
+    "mc_rank": 0.5977177424597674,
+    "mc_vs_diag": 0.3981433087209794,
+    "mc_vs_deg": 0.7228299146307718,
+    "sr_norank": -0.04503597145523635,
+    "n_fail": 0
+   },
+   "levchenko2000_mapk_scaffold": {
+    "domain": "crn",
+    "mc_norank": 0.8369265806236861,
+    "mc_rank": 0.7319345793665415,
+    "mc_vs_diag": 0.8161821102752245,
+    "mc_vs_deg": 0.9608033230376312,
+    "sr_norank": 0.8177552494075236,
+    "n_fail": 0
+   },
+   "macaque_brain": {
+    "domain": "brain",
+    "mc_norank": 0.9247075167450246,
+    "mc_rank": 0.5327869085781063,
+    "mc_vs_diag": 0.8297122809914143,
+    "mc_vs_deg": 0.9374680536058286,
+    "sr_norank": 0.7891421171805371,
+    "n_fail": 0
+   },
+   "mouse_brain": {
+    "domain": "brain",
+    "mc_norank": 1.0116976638086503,
+    "mc_rank": 0.6062635242665536,
+    "mc_vs_diag": 0.9460733397496237,
+    "mc_vs_deg": 0.9778932221318019,
+    "sr_norank": 0.8657090662250648,
+    "n_fail": 0
+   },
+   "rat_brain": {
+    "domain": "brain",
+    "mc_norank": 0.9593505794733665,
+    "mc_rank": 0.778337256012272,
+    "mc_vs_diag": 1.023085533030676,
+    "mc_vs_deg": 0.9981925732050406,
+    "sr_norank": 1.0567669758720324,
+    "n_fail": 0
+   },
+   "regulondb_full": {
+    "domain": "grn",
+    "mc_norank": 0.1492502735715282,
+    "mc_rank": 0.14814337626962024,
+    "mc_vs_diag": 0.14258365141699325,
+    "mc_vs_deg": 0.9777893793600326,
+    "sr_norank": -0.030183001705673475,
+    "n_fail": 0
+   },
+   "sasagawa2005_mapk": {
+    "domain": "crn",
+    "mc_norank": 0.8106251111815322,
+    "mc_rank": 0.7014265049826492,
+    "mc_vs_diag": 0.8122331348508368,
+    "mc_vs_deg": 0.8971745143274935,
+    "sr_norank": 0.9282830914271281,
+    "n_fail": 0
+   },
+   "schoeberl2002_egf_mapk": {
+    "domain": "crn",
+    "mc_norank": 1.114672224948763,
+    "mc_rank": 0.6744702368443346,
+    "mc_vs_diag": 1.0968646923697847,
+    "mc_vs_deg": 0.9574140952940532,
+    "sr_norank": 1.0088739580780481,
+    "n_fail": 0
+   },
+   "singh2006_il6": {
+    "domain": "crn",
+    "mc_norank": 1.2200154834780046,
+    "mc_rank": 0.9135270110495475,
+    "mc_vs_diag": 1.1733368118064116,
+    "mc_vs_deg": 0.9720014002804627,
+    "sr_norank": 1.0610113076762897,
+    "n_fail": 0
+   },
+   "trrust_human": {
+    "domain": "grn",
+    "mc_norank": 0.3214690614924626,
+    "mc_rank": 0.2770360068803422,
+    "mc_vs_diag": 0.3498914284429165,
+    "mc_vs_deg": 1.6995897855754565,
+    "sr_norank": 0.0029037767049168673,
+    "n_fail": 0
+   },
+   "trrust_mouse": {
+    "domain": "grn",
+    "mc_norank": 0.32290834965009624,
+    "mc_rank": 0.3242730227051441,
+    "mc_vs_diag": 0.2507489145450197,
+    "mc_vs_deg": 1.7203468248562719,
+    "sr_norank": 0.06489786378399776,
+    "n_fail": 0
+   }
+  },
+  "64": {
+   "bigg_iJO1366_ecoli": {
+    "domain": "crn",
+    "mc_norank": 0.5630867601320702,
+    "mc_rank": 0.3632955233537459,
+    "mc_vs_diag": 0.5606874819165122,
+    "mc_vs_deg": 1.0465034038016807,
+    "sr_norank": 0.4819432047109571,
+    "n_fail": 0
+   },
+   "bigg_iMM904_yeast": {
+    "domain": "crn",
+    "mc_norank": 0.5606602227398892,
+    "mc_rank": 0.3675357460324908,
+    "mc_vs_diag": 0.5637416701856117,
+    "mc_vs_deg": 1.0611012263820125,
+    "sr_norank": 0.4885419562540109,
+    "n_fail": 0
+   },
+   "birtwistle2007_erbb": {
+    "domain": "crn",
+    "mc_norank": 0.5965464205897729,
+    "mc_rank": 0.3381009889605415,
+    "mc_vs_diag": 0.6161978333941808,
+    "mc_vs_deg": 0.8645144407519442,
+    "sr_norank": 0.5079749437584298,
+    "n_fail": 0
+   },
+   "calzone2007": {
+    "domain": "crn",
+    "mc_norank": 0.7611512196306031,
+    "mc_rank": 0.2948114476794573,
+    "mc_vs_diag": 0.8000701988335781,
+    "mc_vs_deg": 0.98351469712001,
+    "sr_norank": 0.8903292005564206,
+    "n_fail": 0
+   },
+   "human_brain": {
+    "domain": "brain",
+    "mc_norank": 0.7336250864929351,
+    "mc_rank": 0.3824723257272888,
+    "mc_vs_diag": 0.7058153718629098,
+    "mc_vs_deg": 0.9458229374886763,
+    "sr_norank": 0.9046302806478408,
+    "n_fail": 0
+   },
+   "kegg_apoptosis": {
+    "domain": "signaling",
+    "mc_norank": 0.638333684805114,
+    "mc_rank": 0.1923032231397094,
+    "mc_vs_diag": 0.6597262039697642,
+    "mc_vs_deg": 0.7714817723732555,
+    "sr_norank": 0.5251490528924647,
+    "n_fail": 0
+   },
+   "kegg_mapk_human": {
+    "domain": "signaling",
+    "mc_norank": 0.6398706567948275,
+    "mc_rank": 0.4813614291715121,
+    "mc_vs_diag": 0.5726643570806753,
+    "mc_vs_deg": 0.8516928003659775,
+    "sr_norank": 0.7436407115092812,
+    "n_fail": 0
+   },
+   "kegg_wnt_human": {
+    "domain": "signaling",
+    "mc_norank": 0.6975518034177293,
+    "mc_rank": 0.5031509307435118,
+    "mc_vs_diag": 0.6927092928338158,
+    "mc_vs_deg": 1.0257808776975759,
+    "sr_norank": 0.9451644533937517,
+    "n_fail": 0
+   },
+   "levchenko2000_mapk_scaffold": {
+    "domain": "crn",
+    "mc_norank": 0.888341726829666,
+    "mc_rank": 0.5935911885908174,
+    "mc_vs_diag": 0.8444908661855233,
+    "mc_vs_deg": 1.0494218166904317,
+    "sr_norank": 0.9358197919446218,
+    "n_fail": 0
+   },
+   "macaque_brain": {
+    "domain": "brain",
+    "mc_norank": 0.7973278988270716,
+    "mc_rank": 0.3596346300547134,
+    "mc_vs_diag": 0.8251649054257796,
+    "mc_vs_deg": 1.0150377291895611,
+    "sr_norank": 0.8544761867468635,
+    "n_fail": 0
+   },
+   "mouse_brain": {
+    "domain": "brain",
+    "mc_norank": 0.894059956210964,
+    "mc_rank": 0.40036987637238763,
+    "mc_vs_diag": 0.9293396824720345,
+    "mc_vs_deg": 0.9689963414299116,
+    "sr_norank": 0.9220784218527294,
+    "n_fail": 0
+   },
+   "rat_brain": {
+    "domain": "brain",
+    "mc_norank": 0.9366157893112219,
+    "mc_rank": 0.6791961367915258,
+    "mc_vs_diag": 0.9071683236640261,
+    "mc_vs_deg": 1.003058577268178,
+    "sr_norank": 0.8902940823132109,
+    "n_fail": 0
+   },
+   "regulondb_full": {
+    "domain": "grn",
+    "mc_norank": 0.3455252133720589,
+    "mc_rank": 0.3376427455512856,
+    "mc_vs_diag": 0.33824936155505936,
+    "mc_vs_deg": 2.65337879978082,
+    "sr_norank": 0.08092003423078811,
+    "n_fail": 0
+   },
+   "sasagawa2005_mapk": {
+    "domain": "crn",
+    "mc_norank": 0.9120898893203242,
+    "mc_rank": 0.736270345966665,
+    "mc_vs_diag": 0.862404485538585,
+    "mc_vs_deg": 0.9362776348761642,
+    "sr_norank": 0.9788277097318097,
+    "n_fail": 0
+   },
+   "schoeberl2002_egf_mapk": {
+    "domain": "crn",
+    "mc_norank": 1.008097297419799,
+    "mc_rank": 0.6543911813226772,
+    "mc_vs_diag": 0.9855582661611275,
+    "mc_vs_deg": 0.9965955893358214,
+    "sr_norank": 0.9946813210686769,
+    "n_fail": 0
+   },
+   "singh2006_il6": {
+    "domain": "crn",
+    "mc_norank": 1.135556134589022,
+    "mc_rank": 0.8346146062833522,
+    "mc_vs_diag": 1.161742565129271,
+    "mc_vs_deg": 0.9498293487819117,
+    "sr_norank": 1.0817091303300643,
+    "n_fail": 0
+   },
+   "trrust_human": {
+    "domain": "grn",
+    "mc_norank": 0.36587965038900894,
+    "mc_rank": 0.36682047083124175,
+    "mc_vs_diag": 0.37735758314314793,
+    "mc_vs_deg": 1.446688011021049,
+    "sr_norank": 0.19663912724091046,
+    "n_fail": 0
+   },
+   "trrust_mouse": {
+    "domain": "grn",
+    "mc_norank": 0.4000776423448577,
+    "mc_rank": 0.3164645681792319,
+    "mc_vs_diag": 0.4786889214796131,
+    "mc_vs_deg": 1.034565025642539,
+    "sr_norank": 0.48004801576839884,
+    "n_fail": 0
+   }
+  },
+  "128": {
+   "bigg_iJO1366_ecoli": {
+    "domain": "crn",
+    "mc_norank": 0.509663867919018,
+    "mc_rank": 0.3315890359805838,
+    "mc_vs_diag": 0.46732450541737375,
+    "mc_vs_deg": 1.0749283033234012,
+    "sr_norank": 0.40964470916436,
+    "n_fail": 0
+   },
+   "bigg_iMM904_yeast": {
+    "domain": "crn",
+    "mc_norank": 0.5644139186162077,
+    "mc_rank": 0.31197167675311144,
+    "mc_vs_diag": 0.5585427430236104,
+    "mc_vs_deg": 1.071718987491422,
+    "sr_norank": 0.575596881294672,
+    "n_fail": 0
+   },
+   "human_brain": {
+    "domain": "brain",
+    "mc_norank": 0.6710738738859346,
+    "mc_rank": 0.3320170876753368,
+    "mc_vs_diag": 0.680060956069419,
+    "mc_vs_deg": 0.9546911761722269,
+    "sr_norank": 0.6527216419632061,
+    "n_fail": 0
+   },
+   "macaque_brain": {
+    "domain": "brain",
+    "mc_norank": 0.8425446908240469,
+    "mc_rank": 0.33910284639832267,
+    "mc_vs_diag": 0.8463708302247639,
+    "mc_vs_deg": 0.9640389099441075,
+    "sr_norank": 0.9341886626937069,
+    "n_fail": 0
+   },
+   "regulondb_full": {
+    "domain": "grn",
+    "mc_norank": 0.5180511614789762,
+    "mc_rank": 0.6021353596341684,
+    "mc_vs_diag": 0.5332813072841138,
+    "mc_vs_deg": 1.9319449387335457,
+    "sr_norank": 0.5040190800248923,
+    "n_fail": 0
+   },
+   "trrust_human": {
+    "domain": "grn",
+    "mc_norank": 0.44733613546737483,
+    "mc_rank": 0.42668887568268954,
+    "mc_vs_diag": 0.42975644496578513,
+    "mc_vs_deg": 1.0760898008549056,
+    "sr_norank": 0.4548858706703109,
+    "n_fail": 0
+   },
+   "trrust_mouse": {
+    "domain": "grn",
+    "mc_norank": 0.5311971781496969,
+    "mc_rank": 0.44274288928340133,
+    "mc_vs_diag": 0.5353247863515543,
+    "mc_vs_deg": 1.0673418138250685,
+    "sr_norank": 0.3972945600868526,
+    "n_fail": 0
+   }
+  }
+ }
+}

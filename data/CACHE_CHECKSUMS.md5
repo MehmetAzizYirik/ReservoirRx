@@ -1,0 +1,25 @@
+# MD5 of the download cache used for the paper (~/.biorc_cache, JSON written by
+# networks/quantitative.py and run_crossorg_grn_v3_5.py). A fresh download
+# may differ (live databases). Check from the cache folder: md5sum -c CACHE_CHECKSUMS.md5
+470aeef5af10151a697cc342f7699bcd  biomodel_BIOMD0000000006.json
+5bb694742b8e17b6b9e4c5b544ffc14d  biomodel_BIOMD0000000010.json
+a97848ac7767caa07b217c0c8f58280c  biomodel_BIOMD0000000033.json
+020f54a77752c07e18df384a734da7e0  biomodel_BIOMD0000000051.json
+9aa7fa8ebbbb3a4fdfb01d0235b30cf3  biomodel_BIOMD0000000064.json
+a337525a367e677fc9e7ffd18a85e31d  biomodel_BIOMD0000000297.json
+87ddddccb61588dfbba00f734235178a  kegg_eco00010.json
+2b98950ae1af864781308a9a2588da26  kegg_eco00020.json
+b5a8191c2828cb904309752936591cf1  kegg_eco01200.json
+78d16738cc97543f87d47bfe3d63b4e8  kegg_hsa04010.json
+f177f95896d4e74486969e94f8df8950  kegg_hsa04064.json
+07250308f5dfebd7a030145a31947a46  kegg_hsa04150.json
+a3f3ec174403569bb9ac4d7c2067f372  kegg_hsa04151.json
+f1c9bfe5ea87e82bfc665143481b1458  kegg_hsa04210.json
+62047de2af9b32799ca447dd11c971a4  kegg_hsa04310.json
+97876ce34217ad3de508d8f38f31b0a1  regulondb_ecoli_grn.json
+9a98484cb72cc6b8b98b474cd2bf59ab  regulondb_network_regulator_gene.tsv
+914fa3d6d8a6815b59fca0055839254c  regulondb_network_sigma_gene.tsv
+3ffc9e7a7e7585bf033186c3c176ea9e  string_511145_crp_fnr_arcA_fis_ihf_400.json
+6b5acc9c9ec660e062ee277bbf4215ed  string_9606_HRAS_KRAS_NRAS_BRAF_RAF1_400.json
+63bed867f32fa6519a4ee481bcee0785  trrust_rawdata.human.tsv
+c5eb4ddd26e02d3706bb8a172cf8c6c9  trrust_rawdata.mouse.tsv

@@ -1,0 +1,190 @@
+{
+ "counts": {
+  "pathways": 34,
+  "nodes": 887,
+  "protein_nodes": 680,
+  "target_nodes": 79,
+  "unique_targets": 43,
+  "pathways_with_a_target": 29
+ },
+ "descriptive": {
+  "target_median_loss": 0.009732471548494659,
+  "other_median_loss": 0.0067500895438935005,
+  "target_median_degree": 2.0,
+  "other_median_degree": 2.0,
+  "target_share_on_cycle": 0.3670886075949367,
+  "other_share_on_cycle": 0.31281198003327787
+ },
+ "primary_degree_matched": {
+  "pathways": 28,
+  "median": -0.00024582974797574914,
+  "mean": 0.010151561211426397,
+  "above_zero": 13,
+  "below_zero": 15,
+  "p": 0.7113664001226425
+ },
+ "secondary_permutation": {
+  "strata": 51,
+  "pathways": 28,
+  "observed": 0.010979767462865369,
+  "p": 0.6791320867913209
+ },
+ "secondary_cycle_vs_noncycle": {
+  "pathways": 34,
+  "median": 0.15286950974453511,
+  "mean": 0.17295277221471636,
+  "above_zero": 33,
+  "below_zero": 1,
+  "p": 2.3283064365386963e-10
+ },
+ "secondary_cycle_medians": {
+  "on_cycle": 0.1174648791798028,
+  "off_cycle": 0.0013618395439942699,
+  "n_on": 283,
+  "n_off": 604
+ },
+ "secondary_are_targets_on_cycles": {
+  "pathways": 28,
+  "median": 0.0,
+  "mean": 0.016209802102659255,
+  "above_zero": 10,
+  "below_zero": 6,
+  "p": 0.5347886585626409
+ },
+ "secondary_other_arms": {
+  "signor/fixed": {
+   "pathways": 28,
+   "median": -0.003572330149867807,
+   "mean": -0.01545000165513224,
+   "above_zero": 10,
+   "below_zero": 18,
+   "p": 0.3272097110748291
+  },
+  "random/rescaled": {
+   "pathways": 28,
+   "median": 0.0015936685343415427,
+   "mean": 0.009796835670995286,
+   "above_zero": 14,
+   "below_zero": 14,
+   "p": 0.5221440717577934
+  },
+  "signor/rescaled": {
+   "pathways": 28,
+   "median": -0.002029954106521245,
+   "mean": 0.004036239622241123,
+   "above_zero": 12,
+   "below_zero": 16,
+   "p": 0.7450922578573227
+  }
+ },
+ "largest_losses": [
+  {
+   "pathway": "signor_notch",
+   "name": "NOTCH1",
+   "type": "protein",
+   "degree": 13,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.9430427703249009
+  },
+  {
+   "pathway": "signor_notch",
+   "name": "RBPJ/NOTCH",
+   "type": "complex",
+   "degree": 8,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.934097284920802
+  },
+  {
+   "pathway": "signor_hpp",
+   "name": "LATS1/2",
+   "type": "proteinfamily",
+   "degree": 5,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.9314782890998896
+  },
+  {
+   "pathway": "signor_gcr",
+   "name": "NR3C1",
+   "type": "protein",
+   "degree": 20,
+   "on_cycle": true,
+   "is_target": true,
+   "loss": 0.6049742539174392
+  },
+  {
+   "pathway": "signor_is",
+   "name": "PTK2",
+   "type": "protein",
+   "degree": 12,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.5857277048081262
+  },
+  {
+   "pathway": "signor_inflammosome",
+   "name": "Interferon-type-I",
+   "type": "proteinfamily",
+   "degree": 3,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.5422503720830376
+  },
+  {
+   "pathway": "signor_inflammosome",
+   "name": "IFNAR",
+   "type": "complex",
+   "degree": 4,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.5136044712671506
+  },
+  {
+   "pathway": "signor_tgfb",
+   "name": "MAP3K7",
+   "type": "protein",
+   "degree": 5,
+   "on_cycle": false,
+   "is_target": false,
+   "loss": 0.5000976514427371
+  },
+  {
+   "pathway": "signor_ag",
+   "name": "UNC5A",
+   "type": "protein",
+   "degree": 3,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.49048385207815703
+  },
+  {
+   "pathway": "signor_ag",
+   "name": "PRKCA",
+   "type": "protein",
+   "degree": 3,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.48989211638308283
+  },
+  {
+   "pathway": "signor_ds",
+   "name": "PKA",
+   "type": "proteinfamily",
+   "degree": 4,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.48904216705911296
+  },
+  {
+   "pathway": "signor_gcr",
+   "name": "MAPK3",
+   "type": "protein",
+   "degree": 4,
+   "on_cycle": true,
+   "is_target": false,
+   "loss": 0.4673890797491632
+  }
+ ]
+}

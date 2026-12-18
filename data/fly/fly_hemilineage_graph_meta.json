@@ -1,0 +1,1202 @@
+{
+ "source": "male-cns v1.0 (Berg et al. 2026 Cell)",
+ "min_pair_synapses": 5,
+ "n_hemilineages": 237,
+ "n_neurons": 47840,
+ "edge_rows_total": 151856684,
+ "edge_rows_kept": 1791505,
+ "sign_map": {
+  "acetylcholine": 1,
+  "gaba": -1,
+  "glutamate": -1,
+  "histamine": -1
+ },
+ "purity": {
+  "00A": {
+   "dominant": "gaba",
+   "frac": 0.9663865546218487,
+   "n": 238
+  },
+  "00B": {
+   "dominant": "octopamine",
+   "frac": 0.7692307692307693,
+   "n": 65
+  },
+  "01A": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 399
+  },
+  "01B": {
+   "dominant": "gaba",
+   "frac": 0.9840319361277445,
+   "n": 501
+  },
+  "02A": {
+   "dominant": "glutamate",
+   "frac": 0.9804560260586319,
+   "n": 307
+  },
+  "03A": {
+   "dominant": "acetylcholine",
+   "frac": 0.9948275862068966,
+   "n": 580
+  },
+  "03B": {
+   "dominant": "gaba",
+   "frac": 0.852882703777336,
+   "n": 503
+  },
+  "04A": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 12
+  },
+  "04B": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 568
+  },
+  "05B": {
+   "dominant": "gaba",
+   "frac": 0.8290598290598291,
+   "n": 351
+  },
+  "05B_put1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 4
+  },
+  "05B_put2": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 4
+  },
+  "06A": {
+   "dominant": "gaba",
+   "frac": 0.9378068739770867,
+   "n": 611
+  },
+  "06B": {
+   "dominant": "gaba",
+   "frac": 0.9910514541387024,
+   "n": 447
+  },
+  "07B": {
+   "dominant": "acetylcholine",
+   "frac": 0.9272151898734177,
+   "n": 632
+  },
+  "08A": {
+   "dominant": "glutamate",
+   "frac": 0.9829545454545454,
+   "n": 352
+  },
+  "08B": {
+   "dominant": "acetylcholine",
+   "frac": 0.9881188118811881,
+   "n": 505
+  },
+  "09A": {
+   "dominant": "gaba",
+   "frac": 0.9655172413793104,
+   "n": 551
+  },
+  "09B": {
+   "dominant": "glutamate",
+   "frac": 0.5066079295154186,
+   "n": 227
+  },
+  "10B": {
+   "dominant": "acetylcholine",
+   "frac": 0.9956043956043956,
+   "n": 455
+  },
+  "11A": {
+   "dominant": "acetylcholine",
+   "frac": 0.9903381642512077,
+   "n": 207
+  },
+  "11B": {
+   "dominant": "gaba",
+   "frac": 0.9425287356321839,
+   "n": 174
+  },
+  "12A": {
+   "dominant": "acetylcholine",
+   "frac": 0.9937106918238994,
+   "n": 318
+  },
+  "12B": {
+   "dominant": "gaba",
+   "frac": 0.9964285714285714,
+   "n": 560
+  },
+  "12B_put1": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 2
+  },
+  "13A": {
+   "dominant": "gaba",
+   "frac": 0.993103448275862,
+   "n": 435
+  },
+  "13B": {
+   "dominant": "gaba",
+   "frac": 0.9648351648351648,
+   "n": 455
+  },
+  "14A": {
+   "dominant": "glutamate",
+   "frac": 0.9671814671814671,
+   "n": 518
+  },
+  "14B": {
+   "dominant": "glutamate",
+   "frac": 0.5384615384615384,
+   "n": 39
+  },
+  "15B": {
+   "dominant": "glutamate",
+   "frac": 0.9937888198757764,
+   "n": 161
+  },
+  "16B": {
+   "dominant": "glutamate",
+   "frac": 0.9884169884169884,
+   "n": 518
+  },
+  "17A": {
+   "dominant": "acetylcholine",
+   "frac": 0.9741602067183462,
+   "n": 387
+  },
+  "17A_put1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 2
+  },
+  "17B": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 46
+  },
+  "17X": {
+   "dominant": "unclear",
+   "frac": 1.0,
+   "n": 14
+  },
+  "18B": {
+   "dominant": "acetylcholine",
+   "frac": 0.9891304347826086,
+   "n": 184
+  },
+  "18X": {
+   "dominant": "unclear",
+   "frac": 1.0,
+   "n": 2
+  },
+  "19A": {
+   "dominant": "gaba",
+   "frac": 0.8333333333333334,
+   "n": 642
+  },
+  "19B": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 442
+  },
+  "20A.22A": {
+   "dominant": "acetylcholine",
+   "frac": 0.9975520195838433,
+   "n": 817
+  },
+  "20B.21B.22B": {
+   "dominant": "unclear",
+   "frac": 0.7333333333333333,
+   "n": 30
+  },
+  "21A": {
+   "dominant": "glutamate",
+   "frac": 0.8591885441527446,
+   "n": 419
+  },
+  "21X": {
+   "dominant": "unclear",
+   "frac": 1.0,
+   "n": 4
+  },
+  "23B": {
+   "dominant": "acetylcholine",
+   "frac": 0.9977728285077951,
+   "n": 449
+  },
+  "24B.25B": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 43
+  },
+  "26X": {
+   "dominant": "gaba",
+   "frac": 0.8888888888888888,
+   "n": 18
+  },
+  "27X": {
+   "dominant": "unclear",
+   "frac": 0.42424242424242425,
+   "n": 66
+  },
+  "27X_put1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 3
+  },
+  "ALad1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 132
+  },
+  "ALl1_dorsal": {
+   "dominant": "gaba",
+   "frac": 0.47478991596638653,
+   "n": 238
+  },
+  "ALl1_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 0.9937106918238994,
+   "n": 318
+  },
+  "ALlv1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9375,
+   "n": 160
+  },
+  "ALv1": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 207
+  },
+  "ALv2": {
+   "dominant": "glutamate",
+   "frac": 0.5674157303370787,
+   "n": 178
+  },
+  "AOTUv1_medial": {
+   "dominant": "gaba",
+   "frac": 0.896551724137931,
+   "n": 58
+  },
+  "AOTUv1_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 121
+  },
+  "AOTUv2": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 95
+  },
+  "AOTUv3_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 212
+  },
+  "AOTUv3_ventral": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 182
+  },
+  "AOTUv4_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 208
+  },
+  "AOTUv4_ventral": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 157
+  },
+  "CLp1": {
+   "dominant": "acetylcholine",
+   "frac": 0.6758620689655173,
+   "n": 145
+  },
+  "CLp1_or_SLPpm2": {
+   "dominant": "acetylcholine",
+   "frac": 0.8313253012048193,
+   "n": 83
+  },
+  "CLp2": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 85
+  },
+  "CREa1_dorsal": {
+   "dominant": "dopamine",
+   "frac": 0.9463087248322147,
+   "n": 149
+  },
+  "CREa1_ventral": {
+   "dominant": "gaba",
+   "frac": 0.6770186335403726,
+   "n": 161
+  },
+  "CREa2_medial": {
+   "dominant": "dopamine",
+   "frac": 0.9776536312849162,
+   "n": 179
+  },
+  "CREa2_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 175
+  },
+  "CREl1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9862068965517241,
+   "n": 145
+  },
+  "DL1_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 0.6191860465116279,
+   "n": 344
+  },
+  "DL1_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 0.7052631578947368,
+   "n": 380
+  },
+  "DL2_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 105
+  },
+  "DL2_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 41
+  },
+  "DM1_CX_d2": {
+   "dominant": "acetylcholine",
+   "frac": 0.891156462585034,
+   "n": 147
+  },
+  "DM1_CX_p": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 109
+  },
+  "DM1_CX_v": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 98
+  },
+  "DM1_antero_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 129
+  },
+  "DM1_antero_ventral": {
+   "dominant": "glutamate",
+   "frac": 0.9591836734693877,
+   "n": 147
+  },
+  "DM1_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 0.9694656488549618,
+   "n": 131
+  },
+  "DM1_posterior": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 34
+  },
+  "DM2_CX_d1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9090909090909091,
+   "n": 88
+  },
+  "DM2_CX_d2": {
+   "dominant": "acetylcholine",
+   "frac": 0.9298245614035088,
+   "n": 114
+  },
+  "DM2_CX_p": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 211
+  },
+  "DM2_CX_v": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 88
+  },
+  "DM2_central": {
+   "dominant": "gaba",
+   "frac": 0.5416666666666666,
+   "n": 120
+  },
+  "DM2_or_DM3_posterior": {
+   "dominant": "glutamate",
+   "frac": 0.9520958083832335,
+   "n": 167
+  },
+  "DM3_CX_d1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9047619047619048,
+   "n": 84
+  },
+  "DM3_CX_d2": {
+   "dominant": "acetylcholine",
+   "frac": 0.9238095238095239,
+   "n": 105
+  },
+  "DM3_CX_p": {
+   "dominant": "acetylcholine",
+   "frac": 0.9953703703703703,
+   "n": 216
+  },
+  "DM3_CX_v": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 89
+  },
+  "DM3_dorso_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 121
+  },
+  "DM3_dorso_medial": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 54
+  },
+  "DM4_CX_d1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9454545454545454,
+   "n": 110
+  },
+  "DM4_CX_d2": {
+   "dominant": "acetylcholine",
+   "frac": 0.926829268292683,
+   "n": 123
+  },
+  "DM4_CX_d3": {
+   "dominant": "acetylcholine",
+   "frac": 0.9907407407407407,
+   "n": 108
+  },
+  "DM4_CX_p": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 130
+  },
+  "DM4_CX_v": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 115
+  },
+  "DM4_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 0.994269340974212,
+   "n": 349
+  },
+  "DM4_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 139
+  },
+  "DM5_central": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 101
+  },
+  "DM5_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 102
+  },
+  "DM6_IbSpsP": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 31
+  },
+  "DM6_central1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 151
+  },
+  "DM6_central2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 28
+  },
+  "DM6_dorso_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 172
+  },
+  "DM6_dorso_medial": {
+   "dominant": "glutamate",
+   "frac": 0.953125,
+   "n": 64
+  },
+  "DM6_posterior": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 306
+  },
+  "DM6_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 131
+  },
+  "EBa1": {
+   "dominant": "gaba",
+   "frac": 0.9688195991091314,
+   "n": 449
+  },
+  "FLAa1": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 20
+  },
+  "FLAa2": {
+   "dominant": "acetylcholine",
+   "frac": 0.79,
+   "n": 200
+  },
+  "FLAa3": {
+   "dominant": "acetylcholine",
+   "frac": 0.751937984496124,
+   "n": 129
+  },
+  "LALa1_anterior": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 186
+  },
+  "LALa1_posterior": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 173
+  },
+  "LALv1_dorsal": {
+   "dominant": "glutamate",
+   "frac": 0.9488636363636364,
+   "n": 176
+  },
+  "LALv1_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 0.6387434554973822,
+   "n": 191
+  },
+  "LB0": {
+   "dominant": "gaba",
+   "frac": 0.9649122807017544,
+   "n": 57
+  },
+  "LB0_anterior": {
+   "dominant": "unclear",
+   "frac": 1.0,
+   "n": 3
+  },
+  "LB0_posterior": {
+   "dominant": "unclear",
+   "frac": 1.0,
+   "n": 3
+  },
+  "LB12": {
+   "dominant": "acetylcholine",
+   "frac": 0.8861788617886179,
+   "n": 123
+  },
+  "LB19": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 126
+  },
+  "LB23": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 43
+  },
+  "LB3": {
+   "dominant": "glutamate",
+   "frac": 0.5153061224489796,
+   "n": 392
+  },
+  "LB5": {
+   "dominant": "acetylcholine",
+   "frac": 0.6049382716049383,
+   "n": 162
+  },
+  "LB6": {
+   "dominant": "gaba",
+   "frac": 0.8947368421052632,
+   "n": 114
+  },
+  "LB7": {
+   "dominant": "acetylcholine",
+   "frac": 0.963855421686747,
+   "n": 166
+  },
+  "LHa1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 149
+  },
+  "LHa2": {
+   "dominant": "acetylcholine",
+   "frac": 0.9947089947089947,
+   "n": 189
+  },
+  "LHa3": {
+   "dominant": "acetylcholine",
+   "frac": 0.9781420765027322,
+   "n": 183
+  },
+  "LHd1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 122
+  },
+  "LHd2": {
+   "dominant": "glutamate",
+   "frac": 0.9822485207100592,
+   "n": 169
+  },
+  "LHl1": {
+   "dominant": "gaba",
+   "frac": 0.8324873096446701,
+   "n": 197
+  },
+  "LHl2_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 153
+  },
+  "LHl2_ventral": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 96
+  },
+  "LHl3": {
+   "dominant": "gaba",
+   "frac": 0.5714285714285714,
+   "n": 28
+  },
+  "LHl4_dorsal": {
+   "dominant": "gaba",
+   "frac": 0.8526315789473684,
+   "n": 190
+  },
+  "LHl4_posterior": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 169
+  },
+  "LHp1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 204
+  },
+  "LHp2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 369
+  },
+  "LHp3": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 70
+  },
+  "MBp1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 996
+  },
+  "MBp2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 1012
+  },
+  "MBp3": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 1038
+  },
+  "MBp4": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 1018
+  },
+  "MD3": {
+   "dominant": "gaba",
+   "frac": 0.955719557195572,
+   "n": 271
+  },
+  "MD_SA1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 90
+  },
+  "MX12": {
+   "dominant": "acetylcholine",
+   "frac": 0.96875,
+   "n": 96
+  },
+  "MX3": {
+   "dominant": "gaba",
+   "frac": 0.9,
+   "n": 250
+  },
+  "MX7": {
+   "dominant": "acetylcholine",
+   "frac": 0.9428571428571428,
+   "n": 140
+  },
+  "PBp1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 50
+  },
+  "PSa1": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 152
+  },
+  "PSp1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 63
+  },
+  "PSp2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 151
+  },
+  "PSp3": {
+   "dominant": "acetylcholine",
+   "frac": 0.9690721649484536,
+   "n": 194
+  },
+  "SIPa1_dorsal": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 8
+  },
+  "SIPa1_ventral": {
+   "dominant": "glutamate",
+   "frac": 0.9842931937172775,
+   "n": 191
+  },
+  "SIPp1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 77
+  },
+  "SLPa&l1_anterior": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 222
+  },
+  "SLPa&l1_lateral": {
+   "dominant": "glutamate",
+   "frac": 0.9650655021834061,
+   "n": 229
+  },
+  "SLPad1_anterior": {
+   "dominant": "acetylcholine",
+   "frac": 0.9949238578680203,
+   "n": 197
+  },
+  "SLPad1_posterior": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 197
+  },
+  "SLPal1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 185
+  },
+  "SLPal2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 194
+  },
+  "SLPal3_and_SLPal4_dorsal": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 182
+  },
+  "SLPal5": {
+   "dominant": "glutamate",
+   "frac": 0.98,
+   "n": 100
+  },
+  "SLPav1_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 10
+  },
+  "SLPav1_medial": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 174
+  },
+  "SLPav2": {
+   "dominant": "glutamate",
+   "frac": 0.9651741293532339,
+   "n": 201
+  },
+  "SLPav3": {
+   "dominant": "gaba",
+   "frac": 0.5212765957446809,
+   "n": 94
+  },
+  "SLPp&v1_posterior": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 130
+  },
+  "SLPp&v1_ventral": {
+   "dominant": "glutamate",
+   "frac": 0.8888888888888888,
+   "n": 18
+  },
+  "SLPpl1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 262
+  },
+  "SLPpl2": {
+   "dominant": "acetylcholine",
+   "frac": 0.5647058823529412,
+   "n": 85
+  },
+  "SLPpl3": {
+   "dominant": "glutamate",
+   "frac": 0.9180327868852459,
+   "n": 122
+  },
+  "SLPpm1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 180
+  },
+  "SLPpm2": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 92
+  },
+  "SLPpm3": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 116
+  },
+  "SLPpm4": {
+   "dominant": "unclear",
+   "frac": 1.0,
+   "n": 4
+  },
+  "SMPad1": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 279
+  },
+  "SMPad2": {
+   "dominant": "glutamate",
+   "frac": 0.9116719242902208,
+   "n": 317
+  },
+  "SMPad3": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 143
+  },
+  "SMPp&v1_posterior": {
+   "dominant": "glutamate",
+   "frac": 0.9895833333333334,
+   "n": 192
+  },
+  "SMPp&v1_ventral": {
+   "dominant": "unclear",
+   "frac": 0.9148936170212766,
+   "n": 47
+  },
+  "SMPpd1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9651162790697675,
+   "n": 172
+  },
+  "SMPpd2": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 28
+  },
+  "SMPpm1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9411764705882353,
+   "n": 102
+  },
+  "SMPpv1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9481481481481482,
+   "n": 135
+  },
+  "SMPpv2_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 0.9279279279279279,
+   "n": 111
+  },
+  "SMPpv2_ventral": {
+   "dominant": "acetylcholine",
+   "frac": 0.9863013698630136,
+   "n": 146
+  },
+  "TRdl_a": {
+   "dominant": "unclear",
+   "frac": 0.5428571428571428,
+   "n": 35
+  },
+  "TRdl_b": {
+   "dominant": "acetylcholine",
+   "frac": 0.9888888888888889,
+   "n": 180
+  },
+  "TRdm": {
+   "dominant": "gaba",
+   "frac": 0.8313253012048193,
+   "n": 166
+  },
+  "VESa1": {
+   "dominant": "gaba",
+   "frac": 0.9714285714285714,
+   "n": 70
+  },
+  "VESa2": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 76
+  },
+  "VLPa1_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 171
+  },
+  "VLPa1_medial": {
+   "dominant": "acetylcholine",
+   "frac": 0.8260869565217391,
+   "n": 92
+  },
+  "VLPa2": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 238
+  },
+  "VLPd&p1_dorsal": {
+   "dominant": "glutamate",
+   "frac": 0.9508196721311475,
+   "n": 122
+  },
+  "VLPd&p1_posterior": {
+   "dominant": "acetylcholine",
+   "frac": 0.9904761904761905,
+   "n": 210
+  },
+  "VLPd1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9849624060150376,
+   "n": 133
+  },
+  "VLPl&d1_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 208
+  },
+  "VLPl&d1_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 0.9906103286384976,
+   "n": 213
+  },
+  "VLPl&p1_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 134
+  },
+  "VLPl&p1_posterior": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 230
+  },
+  "VLPl&p2_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 356
+  },
+  "VLPl&p2_posterior": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 170
+  },
+  "VLPl1_or_VLPl5": {
+   "dominant": "acetylcholine",
+   "frac": 0.9960238568588469,
+   "n": 503
+  },
+  "VLPl2_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 14
+  },
+  "VLPl2_medial": {
+   "dominant": "acetylcholine",
+   "frac": 0.9548387096774194,
+   "n": 310
+  },
+  "VLPl2_posterior": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 199
+  },
+  "VLPl4_anterior": {
+   "dominant": "gaba",
+   "frac": 0.8787878787878788,
+   "n": 99
+  },
+  "VLPl4_dorsal": {
+   "dominant": "gaba",
+   "frac": 0.6869565217391305,
+   "n": 115
+  },
+  "VLPp&l1_anterior": {
+   "dominant": "gaba",
+   "frac": 0.9069767441860465,
+   "n": 215
+  },
+  "VLPp&l1_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 100
+  },
+  "VLPp&l1_posterior": {
+   "dominant": "gaba",
+   "frac": 0.9318181818181818,
+   "n": 88
+  },
+  "VLPp1": {
+   "dominant": "glutamate",
+   "frac": 0.8508771929824561,
+   "n": 114
+  },
+  "VLPp2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 123
+  },
+  "VPNd1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 529
+  },
+  "VPNd2": {
+   "dominant": "acetylcholine",
+   "frac": 0.9958027282266527,
+   "n": 953
+  },
+  "VPNd3": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 343
+  },
+  "VPNl&d1_dorsal": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 153
+  },
+  "VPNl&d1_lateral": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 71
+  },
+  "VPNl&d1_medial": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 22
+  },
+  "VPNp&v1_posterior": {
+   "dominant": "gaba",
+   "frac": 0.5962566844919787,
+   "n": 374
+  },
+  "VPNp&v1_ventral": {
+   "dominant": "glutamate",
+   "frac": 1.0,
+   "n": 121
+  },
+  "VPNp1_lateral": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 149
+  },
+  "VPNp1_medial": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 99
+  },
+  "VPNp2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 208
+  },
+  "VPNp3": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 296
+  },
+  "VPNv1": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 353
+  },
+  "VPNv2": {
+   "dominant": "acetylcholine",
+   "frac": 1.0,
+   "n": 182
+  },
+  "WEDa1": {
+   "dominant": "gaba",
+   "frac": 1.0,
+   "n": 175
+  },
+  "WEDa2": {
+   "dominant": "gaba",
+   "frac": 0.9014778325123153,
+   "n": 203
+  },
+  "WEDd1": {
+   "dominant": "acetylcholine",
+   "frac": 0.9899497487437185,
+   "n": 199
+  },
+  "WEDd2": {
+   "dominant": "gaba",
+   "frac": 0.7866666666666666,
+   "n": 75
+  },
+  "no_lineage": {
+   "dominant": "gaba",
+   "frac": 0.7788461538461539,
+   "n": 208
+  },
+  "primary": {
+   "dominant": "gaba",
+   "frac": 0.47619047619047616,
+   "n": 42
+  }
+ },
+ "seconds": 10
+}
