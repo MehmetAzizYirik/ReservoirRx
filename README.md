@@ -1,4 +1,4 @@
-# <img align="left" src="logo/ReservoirRx_mark.png" width="80" alt=""> ReservoirRx: Feedback Cycles and Memory in Biological Networks
+# <img align="left" src="logo/ReservoirRx_mark.png" width="80" alt=""> ReservoirRx: Memory and Information Processing in Biological Networks
 
 **Mehmet Aziz Yirik** · 2026
 
